@@ -4,6 +4,36 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 10.0.0: runs and analyses of the seventh UMUAI version (fourth revision)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r24/run_list_r24.csv`.
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| sim-DBE-mix, the intermediate rungs of the ladder on subsamples 3-4, so that every rung of Table S17.2 rests on five subsamples | `uni_emb`, `er_emb`, `true_er_emb` | 5%, 10%, 25%, subsamples 3-4 (18 runs) | `src/r21_controls.py`, `jobs_r24_sim.txt` |
+| Two further worlds for the positive control: sim-DBE-mix with a softer prerequisite gate (learning floor 0.3), and a world with a random acyclic prerequisite graph of 50 edges | `empty`, `true_dp_emb`, `true_emb` | 10%, subsamples 0-4 (30 runs) | `src/r24_sim.py world`, `src/r21_controls.py`, `jobs_r24_sim2.txt` |
+| Junyi, the log-built graph against its degree-preserving rewiring at the embedding entry point | `dp_emb` | 10%, subsamples 2-4 (3 runs; 0-1 archived) | `src/r24_controls.py`, `jobs_r24.txt` |
+| XES3G5M without multi-KC questions | `empty`, `support` on `xes3g5m1` | 10%, subsamples 2-4 (6 runs; 0-1 from release 5.0.0) | as above |
+| Decision models for the gain rule on the real corpora, with weights saved | `empty` (seeds 0 and 100), `support` (seed 0) | 25%, subsample 0, ten corpora (30 runs, `runs_r24/dec`) | `src/r24_controls.py --save` |
+| Early stopping on the validation AUC of first attempts | `empty`, `support` with `--es_first` | 10%, subsample 0, ten corpora (20 runs) | `src/r24_controls.py` |
+| Entry point (B) alone, attention biases at ten times the learning rate | `battn_lr10` | 10%, subsample 0, ten corpora (10 runs) | `src/r24_controls.py` |
+| Reproduction of archived runs | `empty` on Statics 2011; `dp_emb` on Junyi subsample 1; `empty` on sim-DBE-mix subsample 3 | 3 runs, each reproduces the archived test AUC to the last digit | `runs_r24/repro`, `runs_r24_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r24_runq.sh <script> <jobs file> 2`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Intervals (mixed, t, cluster bootstrap with 10,000 draws), 95% and 90%, largest upper bound and two one-sided tests at 0.001, 0.002 and 0.003 for every term of the embedding and state-channel ladders | `src/r24_stats.py` | `results_r24/stats_r24.json` |
+| Positive control with balanced sim-DBE-mix ladder and the two further worlds; Junyi log-built edges; early stopping on first attempts; entry point (B) at a higher learning rate; H1 on XES3G5M under both rules for multi-KC questions | `src/r24_analyse.py` | `results_r24/positive_control_r24.json`, `junyi_edges.json`, `es_first.json`, `attention_bias.json`, `xes_rules.json` |
+| Out-of-order shares on Junyi for learners whose logged history is more likely complete (left censoring) | `src/r24_order.py` | `results_r24/prereq_order_junyi.json` |
+| Share of first attempts before the true prerequisites are mastered in the two further worlds | `src/r24_sim.py share` | `results_r24/prereq_share_r24.json` |
+| Online Resource 5 (Sections S17-S25) as built for the manuscript | assembled from the outputs above | `results_r24/online_resource_5.md` |
+| Gain rule on the real corpora: one-step rollout of the probe at the decision points of Section 6.6, agreement of seeds and of graph and control for the target and gain rules, over all unattempted KCs and within the curriculum window | `src/r24_gain_real.py` | `results_r24/gain_real.json` |
+
+Earlier content is unchanged.
+
 # Release 9.0.0: runs and analyses of the sixth UMUAI version (third revision)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r23/run_list_r23.csv` (34 runs).
