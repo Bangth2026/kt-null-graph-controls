@@ -223,3 +223,47 @@ def test_order_stats_counts_unattempted_and_not_passed_prerequisites():
     r = O.order_stats(df, A)
     assert r['with_prerequisites'] == 2 and r['share_unattempted'] == 0.5 and r['share_not_passed'] == 0.5
     assert r['correct_if_unattempted'] == 0.0 and r['correct_if_passed'] == 1.0
+
+
+# ------------------------------------------------------------------------------------------- release 11.0.0
+def test_simplekt_empty_graph_keeps_refinement_parameters_and_differs_only_by_graph():
+    import r25_controls as R25
+    K = 7; A = np.zeros((K, K), np.float32); A[0, 1] = A[2, 3] = 1
+    torch.manual_seed(0); m0 = R25.SimpleKTE(K, np.zeros((K, K), np.float32))
+    torch.manual_seed(0); m1 = R25.SimpleKTE(K, A)
+    assert sum(p.numel() for p in m0.parameters()) == sum(p.numel() for p in m1.parameters())
+    for (n0, p0), (n1, p1) in zip(m0.named_parameters(), m1.named_parameters()):
+        assert n0 == n1 and torch.equal(p0, p1)                     # same initial weights; only the buffers differ
+    assert torch.count_nonzero(m0.Ain) == 0 and torch.count_nonzero(m1.Ain) == 2
+    q = torch.tensor([[0, 2, 1, K]]); r = torch.tensor([[1, 0, 1, 0]]); qn = torch.tensor([[2, 1, 3, K]])
+    m0.eval(); m1.eval()
+    assert m0(q, r, qn).shape == (1, 4)
+    # causal: the prediction at step t does not depend on answers after t
+    r2 = r.clone(); r2[0, 3] = 1
+    assert torch.allclose(m1(q, r, qn)[0, :3], m1(q, r2, qn)[0, :3])
+
+
+def test_matched_random_graph_has_the_distances_of_the_true_graph_and_no_shared_edge():
+    import r25_sim as RS
+    K = 20; order = np.arange(K)[::-1].copy(); A = np.zeros((K, K), np.float32)
+    pos = np.empty(K, int); pos[order] = np.arange(K)
+    for a, b in ((19, 18), (19, 16), (15, 12), (10, 9), (8, 3)): A[a, b] = 1
+    W = dict(A=A, order=order, K=K); B = RS.matched_graph(W, seed=1)
+    da = sorted(pos[j] - pos[i] for i, j in zip(*np.nonzero(A))); db = sorted(pos[j] - pos[i] for i, j in zip(*np.nonzero(B)))
+    assert da == db and B.sum() == A.sum()
+    assert not np.any((B > 0) & ((A > 0) | (A.T > 0)))
+
+
+def test_first_encounter_succession_graph_counts_new_kcs_only():
+    import r25_overlap as O
+    tr = pd.DataFrame(dict(user=['a'] * 5 + ['b'] * 4, kc=[0, 0, 1, 0, 2, 0, 1, 1, 2], correct=1, order=range(9)))
+    F = O.first_succession(tr, 3, 2)
+    assert F[0, 1] == 1 and F[1, 2] == 1 and F.sum() == 2          # 0 -> 1 (twice), 1 -> 2 (twice); repeats and reviews ignored
+
+
+def test_oracle_gate_opens_only_kcs_with_all_prerequisites_mastered():
+    import r21_sim as X
+    G = np.zeros((3, 3), np.float32); G[0, 2] = G[1, 2] = 1
+    M = np.array([[True, False, False], [True, True, False]])
+    O = X.open_set(G, M)
+    assert O[0].tolist() == [True, True, False] and O[1].tolist() == [True, True, True]

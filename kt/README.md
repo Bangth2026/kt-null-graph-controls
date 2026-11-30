@@ -4,6 +4,35 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 11.0.0: runs and analyses of the eighth UMUAI version (fifth revision)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r25/run_list_r25.csv` (259 runs: 248 new training runs and 11 reproductions).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Two further worlds for the positive control: sim-RNDloc-mix (a random prerequisite graph with the curriculum distances of the DBE-KT22 graph, no shared edge) and sim-PFA-mix (the DBE-KT22 graph with a graded, PFA-style learning model) | `empty`, `true_dp_emb`, `true_emb` | 10%, subsamples 0-4 (30 runs) | `src/r25_sim.py world`, `src/r21_controls.py`, `jobs_r25_a.txt` |
+| Junyi, the published prerequisite map against its degree-preserving rewiring at the embedding entry point | `map_emb` (`src/r24_controls.py`), `map_dp_emb` (`src/r20_controls.py`) | 10%, subsamples 5-19 (30 runs; 0-4 archived) | `jobs_r25_a.txt` |
+| Junyi, the log-built graph and its rewiring on the same 15 subsamples | `support_emb`, `dp_emb` | 10%, subsamples 5-19 (30 runs) | `src/r24_controls.py`, `jobs_r25_c.txt` |
+| simpleKT-E: simpleKT at KC level with the refined KC table of Eq. (2); the core ladder | `skt_empty`, `skt_er`, `skt_dp`, `skt_support` | 10%, the 32 units of the primary design (128 runs, `runs_r25/skt`) | `src/r25_controls.py`, `jobs_r25_b.txt` |
+| A second learner split (hash with the salt `split2`) | `empty`, `dp_emb`, `support_emb` with `--split2` | 10%, subsample 0, ten corpora (30 runs, `runs_r25/split2`) | `src/r25_controls.py --split2` |
+| Reproduction of archived runs | `empty` on subsample 0 of nine corpora, `dp_emb` on Junyi subsample 1, `true_emb` on sim-RND-mix subsample 0 | 11 runs, each reproducing the archived test AUC to the last digit | `runs_r25/repro`, `runs_r25_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r25_runq.sh <jobs file> 2` (each line of a jobs file names its script).
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Positive control in the two new worlds; out-of-order share, contrast and edge term across all seven worlds with Spearman correlations; the Junyi map, the log-built graph and the map against the log-built graph over 20 subsamples; the ladder in simpleKT-E with three interval methods and TOST; the second learner split; the 100% gain with a *t* interval; decision-derived smallest effects of interest; reproduction checks | `src/r25_analyse.py` | `results_r25/positive_control_r25.json`, `junyi_map_r25.json`, `simplekt_r25.json`, `split2_r25.json`, `curve100_r25.json`, `sesoi_r25.json`, `repro_r25.json` |
+| Shares of out-of-order first attempts in the two new worlds | `src/r25_sim.py share` | `results_r25/prereq_share_r25.json` |
+| Overlap of the log-built graph with first-encounter succession, curriculum units and authored maps | `src/r25_overlap.py` | `results_r25/overlap.json` |
+| Next-KC decisions under the causal PFA simulator (fitted to training learners, applied with answers before the decision only): regret of the target rule, shortfall of the gain rule, acceptable choices; the KC-rate rule under it | `src/r25_pfa_sim.py`, `src/r25_pfa_kcrate.py` | `results_r25/pfa_sim.json` |
+| Oracle gate (true mastery of the gate graph's prerequisites) in the closed loop of sim-DBE, sim-DBE-mix and sim-A09, on *G*\* and on DP(*G*\*), target and gain rules, 24 tracers per world | `src/r25_oracle_gate.py <world> [dp]` | `results_r25/oracle_gate_<world>.json` |
+| Fig. 7 of the manuscript | `src/r25_fig7.py` | `results_r25/fig7_summary.png` |
+| Run list | `src/r25_runlist.py` | `results_r25/run_list_r25.csv` |
+
+Data: the corpora were rebuilt from the public copies listed in the top-level README (Junyi with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe`); the simulated worlds of releases 6.0.0 to 10.0.0 were regenerated from the archived world files in `graphs_r20/` (`sim_dbe`, `sim_a09`) with `src/r20_sim.py`'s log generator, then `src/r22_sim.py world` and `src/r24_sim.py world`. Unit tests: `tests/test_kt_graphs.py` adds tests of simpleKT-E (empty-graph control keeps every parameter; causal), of the distance-matched random graph, of the first-encounter succession graph and of the oracle gate (27 tests pass). Earlier content is unchanged.
+
 # Release 10.0.0: runs and analyses of the seventh UMUAI version (fourth revision)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r24/run_list_r24.csv`.
