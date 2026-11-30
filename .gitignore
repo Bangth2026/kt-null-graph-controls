@@ -5,3 +5,5 @@ kt/graphs_r5/
 kt/runs_r6/*_pred.npz
 kt/runs_r7/*_pred.npz
 kt/graphs_r25_split2/
+kt/graphs_r26_cf*/
+kt/logs26/

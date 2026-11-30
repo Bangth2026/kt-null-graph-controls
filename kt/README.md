@@ -4,6 +4,36 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 12.0.0: decision-calibrated audit (revision after the review of the eighth UMUAI version)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r26/run_list_r26.csv` (168 runs: 166 new training runs and 2 reproductions). One CMPC run (alpha = 6, subsample 5, `map_emb`) failed on a race over the shared graph cache with its parallel `map_dp_emb` run and was rerun alone.
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Junyi, cross-fitted learner splits: five folds, each learner a test learner once (hash `cf` + learner id, band = h // 20; test band f, validation half of band f + 1, training the rest) | `empty`, `support_emb`, `dp_emb`, `map_emb`, `map_dp_emb` | 10%, folds 0-4, subsamples 0-2 (75 runs, `runs_r26/cf/cf<f>`) | `src/r26_controls.py --fold f`, `jobs_r26_cf.txt` |
+| Corpus-matched positive control: Junyi's learners, KC sequences and split with answers drawn from PA-PFA fitted with the published map at prerequisite strength alpha = 0, alpha_match (contrast of the real corpus) and 6 (contrast of the DBE-based worlds) | `empty`, `map_emb`, `map_dp_emb`; at alpha = 6 also `support_emb`, `dp_emb`; at alpha = 0 and 6, `map_emb` and `map_dp_emb` on subsamples 5-9 | 10%, subsamples 0-4 (75 runs, `runs_r26/cmpc`) | `src/r26_papfa.py gen`, `src/r24_controls.py`, `src/r20_controls.py`, `jobs_r26_b.txt`, `jobs_r26_c.txt` |
+| sim-PFA-mix tracers for the closed loop | `empty`, `support_emb`, `true_emb`, `true_dp_emb` (those not archived in `runs_r25_sim`) | 10% and 25%, subsamples 0-2 (15 runs, `runs_r26_sim`) | `src/r21_controls.py` |
+| Junyi decision model with the published map as tracer input, weights saved | `map_emb --save` | 25%, subsample 0 (1 run, `runs_r26/dec`) | `src/r24_controls.py` |
+| Reproduction of archived runs | `empty` on Junyi subsample 0; `empty` on sim-PFA-mix subsample 0 | 2 runs, both reproduce the archived test AUC to the last digit | `runs_r26/repro`, `runs_r26_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r26_runq.sh <jobs file> 2`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| PA-PFA (prerequisite-aware PFA) fitted on Junyi with no graph, the map, DP(map), G100, DP(G100); held-out log-likelihood and AUC; generation of the corpus-matched corpora (`data/junyi_cmpc_a*.parquet`) | `src/r26_papfa.py fit`, `src/r26_papfa.py gen` | `results_r26/papfa_fit.json`, `papfa_map.npz`, `cmpc_corpora.json` |
+| Cross-fitted edge terms with fold variance components; corpus-matched control; Figs. 3 and 4 of the article | `src/r26_analyse.py` | `results_r26/crossfit.json`, `cmpc.json`, `fig3_sensitivity.png`, `fig4_decision.png` |
+| Next-KC decisions on Junyi judged by PA-PFA: graph and map as tracer input, passed gate on the map and on its rewiring, target and gain rules | `src/r26_papfa_dec.py` | `results_r26/papfa_dec_junyi.json` |
+| Closed loop in sim-PFA-mix (graded success probabilities): 24 tracers, target and gain rules with no gate, passed gate on G* and DP(G*), oracle gate; references | `src/r26_pfaloop.py` | `results_r26/pfaloop_sim_pfa_mix.json` |
+| Properties of every true graph and their correlation with the edge term | `src/r26_graphdiag.py` | `results_r26/graphdiag.json` |
+| Absolute AUC; estimates with and without the four small corpora and edges at 10%; mixed-model intervals with t quantiles; seeds at 100% | `src/r26_stats.py` | `results_r26/absolute.json`, `small.json`, `mixed_t.json`, `seeds100.json` |
+| Agreement of target-rule choices within the near-tie band | `src/r26_neartie.py` | `results_r26/neartie.json` |
+| Within-KC edge terms of the map in the corpus-matched worlds and on cross-fitted real Junyi; difficulty correlation of map neighbours; paired alpha = 6 minus alpha = 0 | `src/r26_withinkc.py` | `results_r26/withinkc.json` |
+| Run list | `src/r26_runlist.py` | `results_r26/run_list_r26.csv` |
+
+Data: Junyi rebuilt with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe`; the simulated worlds regenerated with `src/r20_sim.py world sim_dbe`, `src/r22_sim.py world`, `src/r24_sim.py world` and `src/r25_sim.py world`. Unit tests: `tests/test_r26.py` (folds partition the learners; with alpha = 0 the generator ignores the graph; alpha raises success after prerequisites; the PA-PFA judge credits successors only when alpha > 0); 31 tests pass. Earlier content is unchanged.
+
 # Release 11.0.0: runs and analyses of the eighth UMUAI version (fifth revision)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r25/run_list_r25.csv` (259 runs: 248 new training runs and 11 reproductions).
