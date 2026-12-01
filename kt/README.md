@@ -4,6 +4,28 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 15.0.0: decisions under four judges, anchored seed regimes, learner-independent policies, calibrated learning-level control (revision after the review of UMUAI 30.11 V3)
+
+New training runs, CPU, one thread, update budget of release 3.10.0 (67 runs):
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Neural judge: empty-graph probe on the Junyi training learners not in subsample 0 of the 25% design, weights saved | `empty` with `--save`, `--frac 0.75` (patched to mean the complement) | 1 run, `runs_r29/judge` | `src/r29_judge_train.py` |
+| Junyi anchored decision models, seeds 3 to 9, weights saved | `anc_empty`, `anc_map_emb`, `anc_map_dp_emb` with `--save` | 25%, subsample 0 (21 runs, `runs_r29/dec_anc`) | `src/r27_controls.py` |
+| Calibrated learning-level control on DBE-KT22 (free, learnonly, gated) | `empty`, `true_emb`, `true_dp_emb` | 50%, subsamples 0-4 (45 runs, `runs_r29/bkc`) | `src/r29_bktcal.py`, `src/r24_controls.py`, `src/r20_controls.py` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r29_runq.sh jobs_r29.txt 2` and `jobs_r29_b.txt`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Decision ladder on Junyi under PA-PFA (alpha 0, 1, 6) and the neural judge; probe (3 seeds) and anchored (10 seeds for empty, map, DP(map)); learner-independent policies; share of V_J explained by KC; seed SD with chi-square interval propagated into seed-SD intervals; anchored seed diagnostics | `src/r29_decision.py` | `results_r29/decision_junyi_r29.json` (`judge_scores.npz` is a cache, not committed) |
+| Calibrated learning-level control: edge terms, totals, paired changes | `src/r29_analyse.py` | `results_r29/controls_r29.json`, `bktcal.json` |
+| Figs. 3 and 5; Section S30 of Online Resource 6 | `src/r29_figs.py`, `src/r29_or6.py` | `results_r29/fig*.png`, `online_resource_6_s30.md` |
+
+Earlier content is unchanged.
+
 # Release 14.0.0: decision ladder with anchored decision models and roots gates (revision after the review of UMUAI 30.11 V2)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r28/run_list_r28.csv` (73 run files: 72 new training runs and 1 reproduction, `expert_emb` on DBE-KT22 subsample 0 through `r27_controls.py`, matching the archived test AUC to the last digit).
