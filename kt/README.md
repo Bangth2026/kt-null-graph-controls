@@ -4,6 +4,26 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 16.0.0: positive control of the decision ladder, orientation of the DBE-KT22 relations (revision after the review of UMUAI 30.11 V5)
+
+New training runs (44), CPU, one thread, update budget of release 3.10.0, `jobs_r30.txt`, run with `bash src/r30_runq.sh jobs_r30.txt 2` after `python src/r20_sim.py world sim_dbe`, `python src/r22_sim.py world` (both reproduce the archived world parameters exactly) and `python src/r30_orient_data.py`:
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Neural judge of sim_dbe_mix (training learners outside subsample 0 of 25%) | `empty` with `--save` | 1 run, `runs_r30/judge` | `src/r30_judge_train.py` |
+| sim_dbe_mix decision models, weights saved | `empty`, `true_emb`, `true_dp_emb` (3 seeds); `anc_empty`, `anc_true_emb`, `anc_true_dp_emb` (5 seeds) | 25%, subsample 0 (24 runs, `runs_r30/simdec`) | `src/r30_controls.py` |
+| Calibrated free form of the DBE-KT22 learning-level control, relations reversed or randomly oriented | `true_emb`, `true_dp_emb` | 50%, subsamples 0-4 (20 runs, `runs_r30/bkc`) | `src/r20_controls.py` |
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Positive control of the decision ladder: offline judges (PA-PFA alpha 0, 1; neural) and the truth (replayed hidden states; one-step gain, with successors), effects, KC-identity shares, rank agreement with the truth | `src/r30_simdec.py` | `results_r30/simdec.json` (`dec_scores/` is a cache, not committed) |
+| Orientation of the relations; correlations along edges | `src/r30_analyse.py` | `results_r30/orientation.json` |
+| Held-out quality of the Junyi judges | `src/r30_judgefit.py` | `results_r30/judge_fit.json` |
+| Probe seeds under the neural judge; P_J shares; DBE-KT22 learner-independent gain policies | `src/r30_extra.py` | `results_r30/extra.json` |
+| Section S30 of Online Resource 6 | `src/r30_or6.py` | `results_r30/online_resource_6_s30.md` |
+
 # Release 15.0.0: decisions under four judges, anchored seed regimes, learner-independent policies, calibrated learning-level control (revision after the review of UMUAI 30.11 V3)
 
 New training runs, CPU, one thread, update budget of release 3.10.0 (67 runs):
