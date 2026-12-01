@@ -4,6 +4,35 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 13.0.0: null-graph audit in decision units (revision after the review of the first UMUAI 30.11 version)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r27/run_list_r27.csv` (93 run files: 90 new training runs and 3 reproductions, each matching the archived test AUC to the last digit).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Junyi decision models, five inputs at entry point (E) only, three seeds each, weights saved | `empty` (rep 2), `support_emb`, `dp_emb`, `map_emb` (rep 1, 2), `map_dp_emb` (rep 0-2) with `--save` | 25%, subsample 0 (12 runs, `runs_r27/dec`; control rep 0, 1 in `runs_r24/dec`, map rep 0 in `runs_r26/dec`) | `src/r27_controls.py`, `jobs_r27_dec.txt` |
+| Corpus-matched control, first version, balanced: alpha_match = 2.27 on subsamples 5-9 | `empty`, `map_emb`, `map_dp_emb` | 10% (15 runs, `runs_r26/cmpc`) | `src/r24_controls.py`, `src/r20_controls.py` |
+| Calibrated corpus-matched control on Junyi, threshold form, alpha = 0 and alpha_strong = 2.13 | `empty`, `map_emb`, `map_dp_emb` | 10%, subsamples 0-3 (24 runs, `runs_r27/cmpc2`) | `src/r27_cmpc.py gen junyi threshold`, `src/r24_controls.py`, `src/r27_controls.py` |
+| Calibrated corpus-matched control on DBE-KT22 (instructor relations oriented by first encounter), threshold form, alpha = 0 and alpha_strong = 7.44 | `empty`, `true_emb`, `true_dp_emb` | 50%, subsamples 0-3 (24 runs, `runs_r27/cmpc2`) | `src/r27_cmpc.py gen dbe_kt22 threshold`, `src/r24_controls.py`, `src/r20_controls.py` |
+| Anchored probe on Junyi (probe + fixed PFA reference fitted on the subsample) | `anc_empty`, `anc_support_emb`, `anc_dp_emb`, `anc_map_emb`, `anc_map_dp_emb` | 10%, subsamples 0-2 (15 runs, `runs_r27/anc`) | `src/r27_controls.py` |
+| Reproduction of archived runs | `empty` on Junyi subsample 0; `expert_emb` on DBE-KT22 subsample 0; `map_dp_emb` on Junyi subsample 0 through `r27_controls.py` | 3 runs (`runs_r27/repro`) | |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r27_runq.sh <jobs file> 2` (`jobs_r27_dec.txt`, `jobs_r27_main3.txt`).
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Decision ladder on Junyi: 15 decision models x judges PA-PFA alpha = 0, 1, 6 x gain and target rules x gates (none, passed gate on the map and on DP(map), random and easy gates of the same size); seed SD; two-level bootstrap; AUC translations (fixed-size slope, noise injection); gate fallback | `src/r27_decision.py` | `results_r27/decision_ladder_junyi.json`, cached candidate scores `results_r27/dec_scores/` |
+| Calibrated corpus-matched controls: edge terms pooled and within KC, paired changes from alpha = 0, calibration statistics | `src/r27_analyse.py cmpc` | `results_r27/cmpc2.json`, `results_r27/cmpc2_<corpus>_<form>.json` |
+| Anchored tracer: reference AUC, ladder terms against the probe | `src/r27_analyse.py anchored` | `results_r27/anchored.json` |
+| Within-KC edge terms on cross-fitted Junyi with fold-mean intervals; within-KC map - G | `src/r27_withinkc_cf.py` | `results_r27/withinkc_cf.json` |
+| The 100% gain by corpus and seed from the run files, with a name/content check | `src/r27_seedcheck.py` | `results_r27/seeds100_check.json` |
+| Intervals for the near-tie agreement | `src/r27_neartie_ci.py` | `results_r27/neartie_ci.json` |
+| Figs. 3, 4 and 5 of the article; Section S28 of Online Resource 6; run list | `src/r27_figs.py`, `src/r27_or6.py` | `results_r27/fig*.png`, `online_resource_6_s28.md`, `run_list_r27.csv` |
+
+Data: Junyi rebuilt with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe` (both reproduce the archived runs to the last digit); the corpus-matched corpora of release 12.0.0 regenerated with `src/r26_papfa.py gen` (identical statistics). Unit tests: `tests/test_r27.py` (the anchored offset equals the PFA reference computed from the interaction features; threshold and linear forms coincide at alpha = 0; the threshold effect raises success; the first-attempt offset acts on first attempts). Earlier content is unchanged.
+
 # Release 12.0.0: decision-calibrated audit (revision after the review of the eighth UMUAI version)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r26/run_list_r26.csv` (168 runs: 166 new training runs and 2 reproductions). One CMPC run (alpha = 6, subsample 5, `map_emb`) failed on a race over the shared graph cache with its parallel `map_dp_emb` run and was rerun alone.
