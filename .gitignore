@@ -12,3 +12,5 @@ kt/results_r28/dec_scores/
 kt/results_r29/judge_scores.npz
 kt/results_r29/test/
 kt/results_r30/dec_scores/
+kt/results_r31/dec_scores/
+kt/results_r31/dec_scores_*.npz
