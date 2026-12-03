@@ -128,15 +128,27 @@ def s6():
     s += table(['Judge', 'Pooled inputs', 'Seed SD', 'df', '95% χ² interval'], rows, '**Table S33.6a** Seed SD of the anchored tracer\'s gain-rule shortfall on Junyi, by the inputs pooled')
     s += R['seed_sd']['note'] + '\n\n'
     rows = [[k, str(v['cells']), str(v['resolved']), f"{v['expected_by_chance']}", str(v['survive_bh'])] for k, v in R['multiplicity'].items()]
-    s += table(['Analysis', 'Effects', 'Resolved (unadjusted)', 'Expected by chance', 'Surviving BH at 5%'], rows, '**Table S33.6b** Resolved cells and Benjamini--Hochberg adjustment within each decision analysis of V8 (normal-approximation p from each interval in seed SDs)')
+    s += table(['Analysis', 'Effects', 'Resolved (unadjusted)', 'Expected by chance', 'Surviving BH at 5%'], rows, '**Table S33.6b** Resolved cells and Benjamini--Hochberg adjustment within each decision analysis (normal-approximation p from each interval in seed SDs)')
     return s
 
 
 def s7():
-    return ('# S33.7 GKT: what was and was not checked\n\nGKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). Its first-attempt AUC on DBE-KT22 at 50% is 0.793 to 0.798 against 0.813 to 0.819 for the probe. '
-            'The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b). '
-            'A reproduction against a public implementation on a standard benchmark was prepared (`r33_pykt_gkt.py`: the GKT of pyKT, trained with the same data, budget, early stopping and evaluation as every tracer here) '
-            'but not run for this version; the article states GKT\'s results as those of this implementation.\n\n')
+    ours = {c: [jl(p)['test_auc_first'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
+    oursall = {c: [jl(p)['test_auc'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
+    rows = []
+    for c, pc in (('gkt_empty', 'pykt_empty'), ('gkt_auth', 'pykt_auth'), ('gkt_authdp', 'pykt_authdp')):
+        p = f'{REPO}/runs_r33/pykt/dbe_kt22__f50__s0__{pc}__steps.json'
+        py = jl(p) if os.path.exists(p) else None
+        rows.append([c.replace('gkt_', ''), f"{min(ours[c]):.4f} to {max(ours[c]):.4f}", f"{py['test_auc_first']:.4f}" if py else '---',
+                     f"{min(oursall[c]):.4f} to {max(oursall[c]):.4f}", f"{py['test_auc']:.4f}" if py else '---', f"{py['steps']} ({py['best_step']})" if py else '---'])
+    return ('# S33.7 GKT: re-implementation against the GKT of pyKT\n\nGKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_pykt_gkt.py` trains the GKT of pyKT '
+            '(pykt-toolkit 0.0.38, installed from PyPI; module `pykt/models/gkt.py` loaded on its own because the package initialiser needs a GUI toolkit; two-layer MLPs with batch norm, erase-add gate, '
+            'GRU cell; hidden and embedding size 32, dropout 0.2) with the same data, subsample, batch size (64), learning rate, update budget, early stopping and evaluation as every tracer here, '
+            'and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), one seed each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; '
+            'the wrapper maps the padding and returns logits.\n\n'
+            + table(['Graph', 'Ours, first attempts (3 seeds)', 'pyKT, first attempts', 'Ours, all (3 seeds)', 'pyKT, all', 'pyKT steps (best)'], rows,
+                    '**Table S33.7** DBE-KT22, 50%, subsample 0: test AUC of the re-implemented GKT and of the GKT of pyKT')
+            + 'The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b).\n\n')
 
 
 def s12():
