@@ -9,3 +9,5 @@ kt/graphs_r26_cf*/
 kt/logs26/
 kt/results_r27/dec_scores/
 kt/results_r28/dec_scores/
+kt/results_r29/judge_scores.npz
+kt/results_r29/test/
