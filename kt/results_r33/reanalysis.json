@@ -354,7 +354,16 @@
    }
   },
   "note": "same scripts and commands (r24_controls.py, r27_controls.py; frac 0.1; seed = sub), same generated corpora; batches differ only in the subsamples of training learners (12345 + sub). Reproduction: runs_r33/repro",
-  "reproduction": {}
+  "reproduction": {
+   "0": {
+    "archived": 0.7290206937572974,
+    "rerun": 0.7290206937572974
+   },
+   "5": {
+    "archived": 0.7173725674643364,
+    "rerun": 0.7173725674643364
+   }
+  }
  },
  "mde": {
   "r31 Junyi (10 subsamples) | junyi_c2t_a0p64 - a0 | pooled": {
@@ -1011,6 +1020,12 @@
    "resolved": 97,
    "expected_by_chance": 18.0,
    "survive_bh": 47
+  },
+  "DBE-KT22 subsample 1 (release 19)": {
+   "cells": 360,
+   "resolved": 100,
+   "expected_by_chance": 18.0,
+   "survive_bh": 36
   }
  }
 }

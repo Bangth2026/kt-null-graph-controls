@@ -52,11 +52,11 @@ def ladder_tables(D, title, sec):
 
 
 def s2():
-    s = ('# S33.2 Decision ladders with refitted and graph-fed judges, and a second Junyi subsample\n\n`r33_ladder.py`, `results_r33/ladder_<corpus>_s<sub>.json`. Judges: PA-PFA fitted on all training learners and refitted on the '
+    s = ('# S33.2 Decision ladders with refitted and graph-fed judges, and second subsamples of Junyi and DBE-KT22\n\n`r33_ladder.py`, `results_r33/ladder_<corpus>_s<sub>.json`. Judges: PA-PFA fitted on all training learners and refitted on the '
          'learners outside the decision models\' subsample (`results_r33/papfa_out_*.npz`), at α = 0, 1 and 6; neural judges trained outside the subsample without a graph, with the authored graph, '
          'with its rewiring and (DBE-KT22) with the undirected relations (`r33_judge_train.py`, `runs_r33/judge`). Gates on each family\'s control: passed gate on the authored graph (auth), on its '
          'rewiring (dp), roots only, and random gates of the same size (five draws). Intervals: two-level bootstrap over learners and seeds, 2,000 draws, seed SD drawn from its χ² distribution.\n\n')
-    for p, t, k in ((f'{OUT}/ladder_junyi_s0.json', 'Junyi, subsample 0', 'S33.2a'), (f'{OUT}/ladder_junyi_s1.json', 'Junyi, subsample 1', 'S33.2b'), (f'{OUT}/ladder_dbe_kt22_s0.json', 'DBE-KT22, subsample 0', 'S33.2c')):
+    for p, t, k in ((f'{OUT}/ladder_junyi_s0.json', 'Junyi, subsample 0', 'S33.2a'), (f'{OUT}/ladder_junyi_s1.json', 'Junyi, subsample 1', 'S33.2b'), (f'{OUT}/ladder_dbe_kt22_s0.json', 'DBE-KT22, subsample 0', 'S33.2c'), (f'{OUT}/ladder_dbe_kt22_s1.json', 'DBE-KT22, subsample 1', 'S33.2d')):
         if os.path.exists(p): s += f'## {title_of(t)}\n\n' + ladder_tables(jl(p), t, k)
     return s
 

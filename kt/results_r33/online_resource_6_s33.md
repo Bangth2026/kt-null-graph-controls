@@ -54,7 +54,7 @@
   sim_dbe_mix  target  papfa_1 and neural  18         2.42                  ---  1: 0.06, 2: 0.06, 3: 0.06, 5: 0.05
   -----------------------------------------------------------------------------------------------------------------
 
-# S33.2 Decision ladders with refitted and graph-fed judges, and a second Junyi subsample
+# S33.2 Decision ladders with refitted and graph-fed judges, and second subsamples of Junyi and DBE-KT22
 
 `r33_ladder.py`, `results_r33/ladder_<corpus>_s<sub>.json`. Judges: PA-PFA fitted on all training learners and refitted on the learners outside the decision models' subsample (`results_r33/papfa_out_*.npz`), at α = 0, 1 and 6; neural judges trained outside the subsample without a graph, with the authored graph, with its rewiring and (DBE-KT22) with the undirected relations (`r33_judge_train.py`, `runs_r33/judge`). Gates on each family's control: passed gate on the authored graph (auth), on its rewiring (dp), roots only, and random gates of the same size (five draws). Intervals: two-level bootstrap over learners and seeds, 2,000 draws, seed SD drawn from its χ² distribution.
 
@@ -1840,6 +1840,820 @@ First-attempt AUC of the decision models: empty|0 0.8166, empty|1 0.8163, empty|
   Neural, undirected relations  0.104    0.0086 (6 df)  gate auth - random    −0.0068 [−0.0109, −0.0027]  -7%       -0.8 [-1.5, -0.2]
   -----------------------------------------------------------------------------------------------------------------------------------
 
+## DBE-KT22, subsample 1
+
+*DBE-KT22, subsample 1.* 942 decision points of 227 test learners. PA-PFA prerequisite weights (pass, attempt): fitted on all training learners +0.246, +0.117; refitted outside the subsample +0.198, +0.122. Share of the judge's values explained by KC: PA-PFA, α = 0 V 0.97, PA-PFA, α = 0 P 0.78, PA-PFA, α = 1 V 0.97, PA-PFA, α = 1 P 0.78, PA-PFA, α = 6 V 0.94, PA-PFA, α = 6 P 0.77, PA-PFA refitted, α = 0 V 0.97, PA-PFA refitted, α = 0 P 0.78, PA-PFA refitted, α = 1 V 0.97, PA-PFA refitted, α = 1 P 0.78, PA-PFA refitted, α = 6 V 0.94, PA-PFA refitted, α = 6 P 0.77, Neural, ∅ V 0.56, Neural, ∅ P 0.43, Neural, authored graph V 0.54, Neural, authored graph P 0.42, Neural, rewired graph V 0.64, Neural, rewired graph P 0.46, Neural, undirected relations V 0.56, Neural, undirected relations P 0.40.
+
+First-attempt AUC of the decision models: empty|0 0.8157, empty|1 0.8167, empty|2 0.8160, expert_emb|0 0.8162, expert_emb|1 0.8173, expert_emb|2 0.8157, expert_dp_emb|0 0.8147, expert_dp_emb|1 0.8166, expert_dp_emb|2 0.8151, sym_emb|0 0.8154, sym_emb|1 0.8149, sym_emb|2 0.8171, symrw_emb|0 0.8116, symrw_emb|1 0.8158, symrw_emb|2 0.8161, gkt_empty|0 0.7944, gkt_empty|1 0.7962, gkt_empty|2 0.7958, gkt_auth|0 0.7974, gkt_auth|1 0.8009, gkt_auth|2 0.8018, gkt_authdp|0 0.7806, gkt_authdp|1 0.7826, gkt_authdp|2 0.7829.
+
+**Table S33.2d-gain-anchors** DBE-KT22, subsample 1, gain rule: mean loss of the anchors
+
+  ----------------------------------------------------------------------------
+  Judge                         random  kc_rate_rule  largest_gamma  reference
+  ----------------------------  ------  ------------  -------------  ---------
+  PA-PFA, α = 0                 0.464   0.477         0.001          0.000
+
+  PA-PFA, α = 1                 0.529   0.555         0.001          0.001
+
+  PA-PFA, α = 6                 0.826   0.909         0.016          0.018
+
+  PA-PFA refitted, α = 0        0.450   0.465         0.001          0.001
+
+  PA-PFA refitted, α = 1        0.518   0.546         0.001          0.001
+
+  PA-PFA refitted, α = 6        0.825   0.913         0.016          0.019
+
+  Neural, ∅                     0.246   0.228         0.157          0.157
+
+  Neural, authored graph        0.223   0.217         0.098          0.099
+
+  Neural, rewired graph         0.288   0.294         0.046          0.048
+
+  Neural, undirected relations  0.234   0.208         0.089          0.090
+  ----------------------------------------------------------------------------
+
+**Table S33.2d-gain-probe** DBE-KT22, subsample 1, gain rule, probe
+
+  -------------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs           
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  -------------------
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  input auth - empty    −0.0260 [−0.0619, +0.0060]  -8%       -0.9 [-2.2, +0.1]
+
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  input auth - rewired  −0.0143 [−0.0635, +0.0314]  -4%       -0.5 [-2.3, +1.0]
+
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  gate auth - none      +0.0358 [−0.0646, +0.0942]  +10%      +1.2 [-1.9, +4.0]
+
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  gate auth - roots     −0.0015 [−0.1078, +0.1067]  -0%       -0.1 [-4.2, +4.0]
+
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  gate auth - dp        +0.0460 [−0.0587, +0.1477]  +13%      +1.5 [-2.1, +5.6]
+
+  PA-PFA, α = 0                 0.347    0.0298 (6 df)  gate auth - random    −0.0004 [−0.0791, +0.0710]  -0%       -0.0 [-2.9, +2.5]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  input auth - empty    −0.0260 [−0.0596, +0.0042]  -6%       -0.9 [-2.4, +0.1]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  input auth - rewired  −0.0133 [−0.0585, +0.0291]  -3%       -0.5 [-2.4, +1.1]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  gate auth - none      +0.0247 [−0.0804, +0.0833]  +6%       +0.9 [-2.6, +3.9]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  gate auth - roots     −0.0013 [−0.1108, +0.1086]  -0%       -0.0 [-4.7, +4.6]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  gate auth - dp        +0.0424 [−0.0652, +0.1447]  +10%      +1.5 [-2.6, +5.9]
+
+  PA-PFA, α = 1                 0.421    0.0275 (6 df)  gate auth - random    −0.0071 [−0.0906, +0.0678]  -2%       -0.3 [-3.7, +2.6]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  input auth - empty    −0.0257 [−0.0524, −0.0007]  -3%       -1.4 [-3.1, -0.0]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  input auth - rewired  −0.0088 [−0.0395, +0.0209]  -1%       -0.5 [-2.3, +1.1]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  gate auth - none      −0.0220 [−0.1431, +0.0668]  -3%       -1.2 [-7.5, +3.7]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  gate auth - roots     +0.0015 [−0.1422, +0.1457]  +0%       +0.1 [-8.1, +7.9]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  gate auth - dp        +0.0281 [−0.0991, +0.1545]  +4%       +1.5 [-5.7, +9.0]
+
+  PA-PFA, α = 6                 0.761    0.0188 (6 df)  gate auth - random    −0.0339 [−0.1410, +0.0681]  -4%       -1.8 [-8.1, +3.6]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  input auth - empty    −0.0256 [−0.0551, −0.0005]  -8%       -1.0 [-2.5, -0.0]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  input auth - rewired  −0.0121 [−0.0527, +0.0252]  -4%       -0.5 [-2.4, +1.0]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  gate auth - none      +0.0204 [−0.0785, +0.0789]  +6%       +0.8 [-2.8, +4.0]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  gate auth - roots     −0.0011 [−0.1065, +0.1061]  -0%       -0.0 [-5.0, +4.9]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  gate auth - dp        +0.0361 [−0.0670, +0.1345]  +11%      +1.5 [-2.9, +6.0]
+
+  PA-PFA refitted, α = 0        0.340    0.0246 (6 df)  gate auth - random    −0.0126 [−0.0912, +0.0586]  -4%       -0.5 [-4.2, +2.5]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  input auth - empty    −0.0257 [−0.0529, −0.0021]  -6%       -1.2 [-2.7, -0.1]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  input auth - rewired  −0.0112 [−0.0478, +0.0230]  -3%       -0.5 [-2.4, +1.1]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  gate auth - none      +0.0086 [−0.0958, +0.0666]  +2%       +0.4 [-3.9, +3.9]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  gate auth - roots     −0.0009 [−0.1101, +0.1093]  -0%       -0.0 [-5.8, +5.7]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  gate auth - dp        +0.0322 [−0.0737, +0.1323]  +8%       +1.5 [-3.7, +6.7]
+
+  PA-PFA refitted, α = 1        0.417    0.0221 (6 df)  gate auth - random    −0.0198 [−0.1027, +0.0551]  -5%       -0.9 [-5.2, +2.6]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  input auth - empty    −0.0257 [−0.0457, −0.0067]  -3%       -2.0 [-4.1, -0.4]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  input auth - rewired  −0.0074 [−0.0302, +0.0132]  -1%       -0.6 [-2.5, +1.1]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  gate auth - none      −0.0410 [−0.1665, +0.0498]  -5%       -3.2 [-12.9, +4.0]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  gate auth - roots     +0.0016 [−0.1466, +0.1502]  +0%       +0.1 [-12.3, +12.0]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  gate auth - dp        +0.0161 [−0.1140, +0.1440]  +2%       +1.3 [-9.6, +12.2]
+
+  PA-PFA refitted, α = 6        0.768    0.0128 (6 df)  gate auth - random    −0.0491 [−0.1595, +0.0556]  -6%       -3.8 [-13.6, +4.3]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  input auth - empty    +0.0194 [−0.0209, +0.0686]  +19%      +0.6 [-0.7, +2.2]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  input auth - rewired  +0.0157 [−0.0178, +0.0482]  +16%      +0.5 [-0.5, +1.6]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  gate auth - none      +0.0078 [−0.0352, +0.0533]  +8%       +0.2 [-1.2, +1.8]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  gate auth - roots     −0.0011 [−0.0292, +0.0273]  -1%       -0.0 [-1.0, +0.9]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  gate auth - dp        +0.0094 [−0.0243, +0.0444]  +9%       +0.3 [-0.7, +1.5]
+
+  Neural, ∅                     0.101    0.0333 (6 df)  gate auth - random    −0.0524 [−0.0868, −0.0131]  -52%      -1.6 [-3.2, -0.3]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  input auth - empty    −0.0082 [−0.0245, +0.0156]  -10%      -0.6 [-2.0, +1.0]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  input auth - rewired  +0.0036 [−0.0176, +0.0279]  +4%       +0.2 [-1.2, +2.1]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  gate auth - none      −0.0175 [−0.0291, −0.0047]  -22%      -1.2 [-2.4, -0.3]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  gate auth - roots     −0.0003 [−0.0164, +0.0154]  -0%       -0.0 [-1.1, +1.1]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  gate auth - dp        +0.0009 [−0.0135, +0.0169]  +1%       +0.1 [-1.0, +1.2]
+
+  Neural, authored graph        0.081    0.0147 (6 df)  gate auth - random    −0.0743 [−0.0897, −0.0571]  -91%      -5.0 [-8.1, -2.3]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  input auth - empty    +0.0037 [−0.0211, +0.0275]  +2%       +0.1 [-0.8, +1.1]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  input auth - rewired  +0.0114 [−0.0273, +0.0505]  +6%       +0.4 [-1.0, +2.1]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  gate auth - none      −0.0333 [−0.0516, −0.0153]  -19%      -1.3 [-2.4, -0.4]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  gate auth - roots     +0.0005 [−0.0150, +0.0167]  +0%       +0.0 [-0.6, +0.7]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  gate auth - dp        −0.0114 [−0.0324, +0.0114]  -6%       -0.4 [-1.4, +0.4]
+
+  Neural, rewired graph         0.177    0.0265 (6 df)  gate auth - random    −0.0676 [−0.0908, −0.0388]  -38%      -2.6 [-4.4, -1.0]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  input auth - empty    −0.0160 [−0.0355, −0.0009]  -15%      -0.9 [-2.3, -0.0]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  input auth - rewired  −0.0035 [−0.0275, +0.0143]  -3%       -0.2 [-1.7, +0.9]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  gate auth - none      −0.0079 [−0.0310, +0.0138]  -8%       -0.5 [-2.0, +0.8]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  gate auth - roots     +0.0001 [−0.0205, +0.0203]  +0%       +0.0 [-1.2, +1.3]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  gate auth - dp        +0.0091 [−0.0110, +0.0315]  +9%       +0.5 [-0.7, +2.0]
+
+  Neural, undirected relations  0.105    0.0171 (6 df)  gate auth - random    −0.0602 [−0.0757, −0.0434]  -57%      -3.5 [-5.7, -1.5]
+  -------------------------------------------------------------------------------------------------------------------------------------
+
+**Table S33.2d-gain-sym** DBE-KT22, subsample 1, gain rule, sym
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs         
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  -----------------
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  input auth - empty    −0.0070 [−0.0498, +0.0240]  -2%       -0.3 [-2.0, +1.0]
+
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  input auth - rewired  −0.0625 [−0.1047, −0.0252]  -18%      -2.4 [-4.8, -0.7]
+
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  gate auth - none      +0.0358 [−0.0646, +0.0942]  +10%      +1.4 [-2.2, +4.7]
+
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  gate auth - roots     −0.0015 [−0.1078, +0.1067]  -0%       -0.1 [-4.9, +4.6]
+
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  gate auth - dp        +0.0460 [−0.0587, +0.1477]  +13%      +1.8 [-2.4, +6.4]
+
+  PA-PFA, α = 0                 0.347    0.0258 (6 df)  gate auth - random    −0.0004 [−0.0791, +0.0710]  -0%       -0.0 [-3.4, +2.9]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  input auth - empty    −0.0059 [−0.0489, +0.0248]  -1%       -0.2 [-1.9, +1.1]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  input auth - rewired  −0.0614 [−0.1040, −0.0238]  -15%      -2.4 [-4.8, -0.7]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  gate auth - none      +0.0247 [−0.0804, +0.0833]  +6%       +1.0 [-2.8, +4.2]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  gate auth - roots     −0.0013 [−0.1108, +0.1086]  -0%       -0.1 [-5.0, +4.9]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  gate auth - dp        +0.0424 [−0.0652, +0.1447]  +10%      +1.7 [-2.8, +6.3]
+
+  PA-PFA, α = 1                 0.421    0.0257 (6 df)  gate auth - random    −0.0071 [−0.0906, +0.0678]  -2%       -0.3 [-4.0, +2.8]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  input auth - empty    −0.0009 [−0.0430, +0.0327]  -0%       -0.0 [-1.7, +1.3]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  input auth - rewired  −0.0557 [−0.0994, −0.0172]  -7%       -2.1 [-4.5, -0.5]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  gate auth - none      −0.0220 [−0.1431, +0.0668]  -3%       -0.8 [-5.4, +2.7]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  gate auth - roots     +0.0015 [−0.1422, +0.1457]  +0%       +0.1 [-5.8, +5.6]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  gate auth - dp        +0.0281 [−0.0991, +0.1545]  +4%       +1.1 [-4.1, +6.4]
+
+  PA-PFA, α = 6                 0.761    0.0262 (6 df)  gate auth - random    −0.0339 [−0.1410, +0.0681]  -4%       -1.3 [-5.8, +2.5]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  input auth - empty    −0.0086 [−0.0450, +0.0178]  -3%       -0.4 [-2.1, +0.9]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  input auth - rewired  −0.0543 [−0.0914, −0.0215]  -16%      -2.4 [-4.8, -0.7]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  gate auth - none      +0.0204 [−0.0785, +0.0789]  +6%       +0.9 [-3.1, +4.4]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  gate auth - roots     −0.0011 [−0.1065, +0.1061]  -0%       -0.1 [-5.5, +5.3]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  gate auth - dp        +0.0361 [−0.0670, +0.1345]  +11%      +1.6 [-3.2, +6.6]
+
+  PA-PFA refitted, α = 0        0.340    0.0224 (6 df)  gate auth - random    −0.0126 [−0.0912, +0.0586]  -4%       -0.6 [-4.6, +2.7]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  input auth - empty    −0.0074 [−0.0435, +0.0188]  -2%       -0.3 [-2.0, +0.9]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  input auth - rewired  −0.0530 [−0.0905, −0.0198]  -13%      -2.4 [-4.8, -0.7]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  gate auth - none      +0.0086 [−0.0958, +0.0666]  +2%       +0.4 [-3.9, +3.8]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  gate auth - roots     −0.0009 [−0.1101, +0.1093]  -0%       -0.0 [-5.8, +5.7]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  gate auth - dp        +0.0322 [−0.0737, +0.1323]  +8%       +1.4 [-3.6, +6.6]
+
+  PA-PFA refitted, α = 1        0.417    0.0222 (6 df)  gate auth - random    −0.0198 [−0.1027, +0.0551]  -5%       -0.9 [-5.2, +2.6]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  input auth - empty    −0.0021 [−0.0369, +0.0261]  -0%       -0.1 [-1.7, +1.2]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  input auth - rewired  −0.0473 [−0.0851, −0.0129]  -6%       -2.1 [-4.4, -0.4]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  gate auth - none      −0.0410 [−0.1665, +0.0498]  -5%       -1.8 [-7.3, +2.2]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  gate auth - roots     +0.0016 [−0.1466, +0.1502]  +0%       +0.1 [-6.9, +6.7]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  gate auth - dp        +0.0161 [−0.1140, +0.1440]  +2%       +0.7 [-5.4, +6.9]
+
+  PA-PFA refitted, α = 6        0.768    0.0228 (6 df)  gate auth - random    −0.0491 [−0.1595, +0.0556]  -6%       -2.2 [-7.7, +2.4]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  input auth - empty    +0.0050 [−0.0379, +0.0544]  +5%       +0.2 [-1.3, +1.8]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  input auth - rewired  −0.0122 [−0.0408, +0.0186]  -12%      -0.4 [-1.4, +0.6]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  gate auth - none      +0.0078 [−0.0352, +0.0533]  +8%       +0.2 [-1.2, +1.9]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  gate auth - roots     −0.0011 [−0.0292, +0.0273]  -1%       -0.0 [-1.0, +1.0]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  gate auth - dp        +0.0094 [−0.0243, +0.0444]  +9%       +0.3 [-0.8, +1.5]
+
+  Neural, ∅                     0.101    0.0321 (6 df)  gate auth - random    −0.0524 [−0.0868, −0.0131]  -52%      -1.6 [-3.3, -0.3]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  input auth - empty    −0.0015 [−0.0219, +0.0140]  -2%       -0.1 [-1.7, +1.2]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  input auth - rewired  +0.0040 [−0.0168, +0.0224]  +5%       +0.3 [-1.4, +2.0]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  gate auth - none      −0.0175 [−0.0291, −0.0047]  -22%      -1.4 [-2.9, -0.3]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  gate auth - roots     −0.0003 [−0.0164, +0.0154]  -0%       -0.0 [-1.3, +1.3]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  gate auth - dp        +0.0009 [−0.0135, +0.0169]  +1%       +0.1 [-1.2, +1.4]
+
+  Neural, authored graph        0.081    0.0124 (6 df)  gate auth - random    −0.0743 [−0.0897, −0.0571]  -91%      -6.0 [-9.6, -2.7]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  input auth - empty    −0.0043 [−0.0184, +0.0119]  -2%       -0.3 [-1.4, +0.8]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  input auth - rewired  +0.0147 [−0.0047, +0.0326]  +8%       +1.0 [-0.3, +2.6]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  gate auth - none      −0.0333 [−0.0516, −0.0153]  -19%      -2.3 [-4.4, -0.8]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  gate auth - roots     +0.0005 [−0.0150, +0.0167]  +0%       +0.0 [-1.1, +1.2]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  gate auth - dp        −0.0114 [−0.0324, +0.0114]  -6%       -0.8 [-2.5, +0.7]
+
+  Neural, rewired graph         0.177    0.0148 (6 df)  gate auth - random    −0.0676 [−0.0908, −0.0388]  -38%      -4.6 [-7.8, -1.8]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  input auth - empty    −0.0139 [−0.0397, +0.0144]  -13%      -0.8 [-2.5, +0.8]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  input auth - rewired  −0.0184 [−0.0392, +0.0062]  -18%      -1.0 [-2.5, +0.3]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  gate auth - none      −0.0079 [−0.0310, +0.0138]  -8%       -0.4 [-2.0, +0.8]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  gate auth - roots     +0.0001 [−0.0205, +0.0203]  +0%       +0.0 [-1.2, +1.2]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  gate auth - dp        +0.0091 [−0.0110, +0.0315]  +9%       +0.5 [-0.6, +1.9]
+
+  Neural, undirected relations  0.105    0.0179 (6 df)  gate auth - random    −0.0602 [−0.0757, −0.0434]  -57%      -3.4 [-5.5, -1.5]
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+**Table S33.2d-gain-gkt** DBE-KT22, subsample 1, gain rule, gkt
+
+  --------------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs            
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  --------------------
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  input auth - empty    +0.3825 [+0.3646, +0.4005]  +4660%    +34.0 [+15.4, +52.9]
+
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  input auth - rewired  +0.2978 [+0.2738, +0.3202]  +3628%    +26.5 [+12.3, +41.1]
+
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  gate auth - none      +0.0043 [+0.0005, +0.0080]  +52%      +0.4 [+0.0, +0.8]
+
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  gate auth - roots     −0.0011 [−0.0029, +0.0004]  -14%      -0.1 [-0.3, +0.0]
+
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  gate auth - dp        +0.0055 [+0.0025, +0.0088]  +67%      +0.5 [+0.2, +0.9]
+
+  PA-PFA, α = 0                 0.008    0.0112 (6 df)  gate auth - random    −0.2010 [−0.2098, −0.1921]  -2449%    -17.9 [-27.5, -8.5]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  input auth - empty    +0.4580 [+0.4387, +0.4778]  +4645%    +38.7 [+17.6, +60.1]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  input auth - rewired  +0.3369 [+0.3099, +0.3615]  +3417%    +28.4 [+13.2, +44.0]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  gate auth - none      +0.0031 [−0.0010, +0.0070]  +31%      +0.3 [-0.1, +0.7]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  gate auth - roots     −0.0009 [−0.0027, +0.0006]  -10%      -0.1 [-0.3, +0.0]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  gate auth - dp        +0.0056 [+0.0025, +0.0090]  +57%      +0.5 [+0.2, +0.9]
+
+  PA-PFA, α = 1                 0.010    0.0118 (6 df)  gate auth - random    −0.2549 [−0.2649, −0.2448]  -2585%    -21.5 [-33.1, -10.3]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  input auth - empty    +0.7896 [+0.7607, +0.8197]  +2313%    +51.7 [+23.6, +80.5]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  input auth - rewired  +0.5126 [+0.4736, +0.5485]  +1501%    +33.6 [+15.7, +52.1]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  gate auth - none      −0.0024 [−0.0076, +0.0025]  -7%       -0.2 [-0.6, +0.2]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  gate auth - roots     +0.0025 [+0.0003, +0.0049]  +7%       +0.2 [+0.0, +0.4]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  gate auth - dp        +0.0076 [+0.0040, +0.0115]  +22%      +0.5 [+0.2, +0.9]
+
+  PA-PFA, α = 6                 0.034    0.0153 (6 df)  gate auth - random    −0.4893 [−0.5067, −0.4721]  -1433%    -32.1 [-49.4, -15.3]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  input auth - empty    +0.3626 [+0.3452, +0.3792]  +3861%    +33.6 [+15.2, +52.3]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  input auth - rewired  +0.2671 [+0.2443, +0.2880]  +2843%    +24.8 [+11.5, +38.3]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  gate auth - none      +0.0018 [−0.0019, +0.0054]  +20%      +0.2 [-0.2, +0.5]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  gate auth - roots     −0.0006 [−0.0022, +0.0008]  -7%       -0.1 [-0.2, +0.1]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  gate auth - dp        +0.0049 [+0.0022, +0.0079]  +52%      +0.5 [+0.1, +0.9]
+
+  PA-PFA refitted, α = 0        0.009    0.0108 (6 df)  gate auth - random    −0.2039 [−0.2122, −0.1953]  -2171%    -18.9 [-29.1, -9.0]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  input auth - empty    +0.4412 [+0.4225, +0.4598]  +3861%    +38.6 [+17.6, +60.1]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  input auth - rewired  +0.3076 [+0.2818, +0.3310]  +2692%    +26.9 [+12.5, +41.7]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  gate auth - none      +0.0004 [−0.0036, +0.0042]  +4%       +0.0 [-0.3, +0.4]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  gate auth - roots     −0.0003 [−0.0020, +0.0011]  -3%       -0.0 [-0.2, +0.1]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  gate auth - dp        +0.0050 [+0.0022, +0.0080]  +44%      +0.4 [+0.1, +0.8]
+
+  PA-PFA refitted, α = 1        0.011    0.0114 (6 df)  gate auth - random    −0.2596 [−0.2692, −0.2497]  -2272%    -22.7 [-35.0, -10.8]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  input auth - empty    +0.7842 [+0.7553, +0.8134]  +2145%    +52.7 [+24.1, +81.9]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  input auth - rewired  +0.4876 [+0.4493, +0.5233]  +1333%    +32.8 [+15.3, +50.9]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  gate auth - none      −0.0061 [−0.0118, −0.0010]  -17%      -0.4 [-0.9, -0.1]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  gate auth - roots     +0.0028 [+0.0005, +0.0055]  +8%       +0.2 [+0.0, +0.4]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  gate auth - dp        +0.0066 [+0.0031, +0.0104]  +18%      +0.4 [+0.1, +0.8]
+
+  PA-PFA refitted, α = 6        0.037    0.0149 (6 df)  gate auth - random    −0.5020 [−0.5189, −0.4850]  -1373%    -33.7 [-52.0, -16.1]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  input auth - empty    −0.0191 [−0.0377, +0.0002]  -12%      -1.7 [-3.9, +0.0]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  input auth - rewired  −0.0227 [−0.0425, −0.0038]  -15%      -2.0 [-4.1, -0.3]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  gate auth - none      +0.0035 [+0.0010, +0.0059]  +2%       +0.3 [+0.1, +0.6]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  gate auth - roots     −0.0010 [−0.0026, +0.0006]  -1%       -0.1 [-0.3, +0.1]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  gate auth - dp        +0.0023 [+0.0002, +0.0047]  +2%       +0.2 [+0.0, +0.5]
+
+  Neural, ∅                     0.154    0.0113 (6 df)  gate auth - random    −0.0079 [−0.0155, −0.0005]  -5%       -0.7 [-1.5, -0.0]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  input auth - empty    −0.0194 [−0.0353, −0.0005]  -20%      -1.9 [-4.1, -0.0]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  input auth - rewired  −0.0251 [−0.0426, −0.0063]  -26%      -2.4 [-5.0, -0.5]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  gate auth - none      +0.0001 [−0.0024, +0.0024]  +0%       +0.0 [-0.3, +0.2]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  gate auth - roots     −0.0002 [−0.0015, +0.0011]  -0%       -0.0 [-0.2, +0.1]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  gate auth - dp        +0.0012 [−0.0006, +0.0032]  +1%       +0.1 [-0.1, +0.4]
+
+  Neural, authored graph        0.097    0.0103 (6 df)  gate auth - random    −0.0428 [−0.0488, −0.0368]  -44%      -4.2 [-6.6, -1.9]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  input auth - empty    +0.1220 [+0.1075, +0.1380]  +286%     +18.1 [+8.2, +28.2]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  input auth - rewired  −0.0019 [−0.0149, +0.0122]  -5%       -0.3 [-2.2, +1.7]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  gate auth - none      +0.0009 [−0.0010, +0.0028]  +2%       +0.1 [-0.1, +0.5]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  gate auth - roots     +0.0006 [−0.0003, +0.0017]  +1%       +0.1 [-0.0, +0.3]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  gate auth - dp        +0.0004 [−0.0013, +0.0020]  +1%       +0.1 [-0.2, +0.3]
+
+  Neural, rewired graph         0.043    0.0067 (6 df)  gate auth - random    −0.1425 [−0.1517, −0.1333]  -334%     -21.2 [-32.8, -10.1]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  input auth - empty    +0.0290 [+0.0130, +0.0436]  +33%      +3.2 [+1.0, +5.9]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  input auth - rewired  +0.0173 [−0.0004, +0.0330]  +20%      +1.9 [-0.0, +4.3]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  gate auth - none      +0.0005 [−0.0019, +0.0026]  +1%       +0.0 [-0.2, +0.3]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  gate auth - roots     −0.0008 [−0.0019, +0.0001]  -1%       -0.1 [-0.2, +0.0]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  gate auth - dp        +0.0010 [−0.0004, +0.0027]  +1%       +0.1 [-0.0, +0.3]
+
+  Neural, undirected relations  0.088    0.0092 (6 df)  gate auth - random    −0.0538 [−0.0588, −0.0488]  -61%      -5.9 [-9.1, -2.8]
+  --------------------------------------------------------------------------------------------------------------------------------------
+
+**Table S33.2d-target-anchors** DBE-KT22, subsample 1, target rule: mean loss of the anchors
+
+  ----------------------------------------------------------------------------
+  Judge                         random  kc_rate_rule  largest_gamma  reference
+  ----------------------------  ------  ------------  -------------  ---------
+  PA-PFA, α = 0                 0.171   0.110         0.282          0.038
+
+  PA-PFA, α = 1                 0.172   0.110         0.282          0.037
+
+  PA-PFA, α = 6                 0.174   0.111         0.278          0.045
+
+  PA-PFA refitted, α = 0        0.167   0.104         0.282          0.046
+
+  PA-PFA refitted, α = 1        0.168   0.104         0.281          0.045
+
+  PA-PFA refitted, α = 6        0.170   0.105         0.277          0.053
+
+  Neural, ∅                     0.150   0.118         0.221          0.108
+
+  Neural, authored graph        0.150   0.149         0.216          0.123
+
+  Neural, rewired graph         0.143   0.140         0.260          0.122
+
+  Neural, undirected relations  0.152   0.184         0.161          0.109
+  ----------------------------------------------------------------------------
+
+**Table S33.2d-target-probe** DBE-KT22, subsample 1, target rule, probe
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs         
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  -----------------
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  input auth - empty    +0.0045 [−0.0134, +0.0236]  +4%       +0.4 [-1.3, +2.3]
+
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  input auth - rewired  −0.0002 [−0.0121, +0.0124]  -0%       -0.0 [-1.2, +1.1]
+
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  gate auth - none      +0.0147 [−0.0030, +0.0324]  +12%      +1.3 [-0.3, +3.2]
+
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  gate auth - roots     +0.0015 [−0.0130, +0.0150]  +1%       +0.1 [-1.1, +1.4]
+
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  gate auth - dp        −0.0014 [−0.0216, +0.0167]  -1%       -0.1 [-2.1, +1.6]
+
+  PA-PFA, α = 0                 0.126    0.0112 (6 df)  gate auth - random    +0.0122 [−0.0004, +0.0241]  +10%      +1.1 [-0.0, +2.5]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  input auth - empty    +0.0045 [−0.0130, +0.0231]  +4%       +0.4 [-1.3, +2.3]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  input auth - rewired  −0.0004 [−0.0120, +0.0118]  -0%       -0.0 [-1.2, +1.1]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  gate auth - none      +0.0155 [−0.0018, +0.0329]  +12%      +1.4 [-0.2, +3.4]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  gate auth - roots     +0.0018 [−0.0124, +0.0151]  +1%       +0.2 [-1.1, +1.5]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  gate auth - dp        −0.0011 [−0.0212, +0.0170]  -1%       -0.1 [-2.1, +1.6]
+
+  PA-PFA, α = 1                 0.126    0.0109 (6 df)  gate auth - random    +0.0128 [+0.0006, +0.0244]  +10%      +1.2 [+0.1, +2.6]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  input auth - empty    +0.0049 [−0.0138, +0.0244]  +4%       +0.4 [-1.3, +2.2]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  input auth - rewired  −0.0004 [−0.0123, +0.0120]  -0%       -0.0 [-1.1, +1.1]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  gate auth - none      +0.0171 [−0.0016, +0.0358]  +14%      +1.5 [-0.1, +3.4]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  gate auth - roots     +0.0052 [−0.0092, +0.0188]  +4%       +0.4 [-0.8, +1.8]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  gate auth - dp        +0.0017 [−0.0185, +0.0203]  +1%       +0.1 [-1.7, +1.8]
+
+  PA-PFA, α = 6                 0.127    0.0117 (6 df)  gate auth - random    +0.0139 [+0.0013, +0.0260]  +11%      +1.2 [+0.1, +2.6]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  input auth - empty    +0.0052 [−0.0126, +0.0244]  +4%       +0.5 [-1.2, +2.3]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  input auth - rewired  −0.0000 [−0.0124, +0.0118]  -0%       -0.0 [-1.2, +1.1]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  gate auth - none      +0.0168 [−0.0014, +0.0345]  +14%      +1.5 [-0.1, +3.4]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  gate auth - roots     +0.0016 [−0.0128, +0.0150]  +1%       +0.1 [-1.1, +1.4]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  gate auth - dp        +0.0009 [−0.0188, +0.0188]  +1%       +0.1 [-1.8, +1.8]
+
+  PA-PFA refitted, α = 0        0.123    0.0113 (6 df)  gate auth - random    +0.0135 [+0.0010, +0.0250]  +11%      +1.2 [+0.1, +2.6]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  input auth - empty    +0.0054 [−0.0117, +0.0238]  +4%       +0.5 [-1.2, +2.3]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  input auth - rewired  −0.0002 [−0.0125, +0.0112]  -0%       -0.0 [-1.2, +1.1]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  gate auth - none      +0.0175 [−0.0003, +0.0349]  +14%      +1.6 [-0.0, +3.5]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  gate auth - roots     +0.0017 [−0.0122, +0.0148]  +1%       +0.2 [-1.1, +1.5]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  gate auth - dp        +0.0010 [−0.0187, +0.0187]  +1%       +0.1 [-1.8, +1.8]
+
+  PA-PFA refitted, α = 1        0.122    0.0110 (6 df)  gate auth - random    +0.0139 [+0.0020, +0.0252]  +11%      +1.3 [+0.1, +2.7]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  input auth - empty    +0.0058 [−0.0129, +0.0250]  +5%       +0.5 [-1.2, +2.3]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  input auth - rewired  −0.0002 [−0.0129, +0.0118]  -0%       -0.0 [-1.1, +1.0]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  gate auth - none      +0.0189 [+0.0001, +0.0375]  +15%      +1.6 [+0.0, +3.6]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  gate auth - roots     +0.0048 [−0.0095, +0.0183]  +4%       +0.4 [-0.8, +1.7]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  gate auth - dp        +0.0036 [−0.0162, +0.0216]  +3%       +0.3 [-1.4, +2.0]
+
+  PA-PFA refitted, α = 6        0.123    0.0118 (6 df)  gate auth - random    +0.0148 [+0.0026, +0.0265]  +12%      +1.3 [+0.2, +2.7]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  input auth - empty    +0.0089 [−0.0103, +0.0303]  +9%       +0.6 [-0.8, +2.4]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  input auth - rewired  +0.0083 [−0.0062, +0.0247]  +9%       +0.6 [-0.4, +2.0]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  gate auth - none      +0.0064 [−0.0220, +0.0323]  +7%       +0.5 [-1.6, +2.5]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  gate auth - roots     +0.0001 [−0.0296, +0.0301]  +0%       +0.0 [-2.3, +2.3]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  gate auth - dp        +0.0075 [−0.0216, +0.0365]  +8%       +0.5 [-1.6, +2.8]
+
+  Neural, ∅                     0.097    0.0141 (6 df)  gate auth - random    +0.0022 [−0.0241, +0.0285]  +2%       +0.2 [-1.8, +2.2]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  input auth - empty    −0.0099 [−0.0318, +0.0132]  -8%       -0.7 [-2.7, +0.9]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  input auth - rewired  +0.0039 [−0.0153, +0.0214]  +3%       +0.3 [-1.1, +1.7]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  gate auth - none      −0.0042 [−0.0202, +0.0123]  -4%       -0.3 [-1.5, +0.9]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  gate auth - roots     +0.0006 [−0.0108, +0.0123]  +1%       +0.0 [-0.8, +0.9]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  gate auth - dp        −0.0000 [−0.0177, +0.0199]  -0%       -0.0 [-1.3, +1.4]
+
+  Neural, authored graph        0.119    0.0142 (6 df)  gate auth - random    −0.0025 [−0.0136, +0.0082]  -2%       -0.2 [-1.0, +0.6]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  input auth - empty    −0.0083 [−0.0293, +0.0143]  -7%       -0.5 [-2.0, +0.8]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  input auth - rewired  +0.0154 [−0.0051, +0.0381]  +13%      +0.9 [-0.3, +2.7]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  gate auth - none      +0.0008 [−0.0255, +0.0247]  +1%       +0.0 [-1.7, +1.6]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  gate auth - roots     +0.0009 [−0.0255, +0.0282]  +1%       +0.1 [-1.7, +1.8]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  gate auth - dp        −0.0009 [−0.0249, +0.0211]  -1%       -0.1 [-1.6, +1.4]
+
+  Neural, rewired graph         0.118    0.0165 (6 df)  gate auth - random    +0.0033 [−0.0182, +0.0225]  +3%       +0.2 [-1.1, +1.4]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  input auth - empty    +0.0155 [+0.0026, +0.0290]  +15%      +2.0 [+0.3, +4.3]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  input auth - rewired  +0.0024 [−0.0078, +0.0117]  +2%       +0.3 [-1.1, +1.7]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  gate auth - none      −0.0069 [−0.0178, +0.0044]  -7%       -0.9 [-2.6, +0.5]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  gate auth - roots     +0.0005 [−0.0072, +0.0086]  +1%       +0.1 [-0.9, +1.1]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  gate auth - dp        +0.0034 [−0.0073, +0.0162]  +3%       +0.4 [-1.0, +2.3]
+
+  Neural, undirected relations  0.101    0.0077 (6 df)  gate auth - random    −0.0149 [−0.0218, −0.0067]  -15%      -1.9 [-3.5, -0.6]
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+**Table S33.2d-target-sym** DBE-KT22, subsample 1, target rule, sym
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs         
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  -----------------
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  input auth - empty    −0.0023 [−0.0172, +0.0141]  -2%       -0.2 [-1.9, +1.4]
+
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  input auth - rewired  −0.0127 [−0.0231, −0.0033]  -10%      -1.3 [-2.7, -0.3]
+
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  gate auth - none      +0.0147 [−0.0030, +0.0324]  +12%      +1.5 [-0.3, +3.6]
+
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  gate auth - roots     +0.0015 [−0.0130, +0.0150]  +1%       +0.2 [-1.3, +1.6]
+
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  gate auth - dp        −0.0014 [−0.0216, +0.0167]  -1%       -0.1 [-2.3, +1.8]
+
+  PA-PFA, α = 0                 0.126    0.0100 (6 df)  gate auth - random    +0.0122 [−0.0004, +0.0241]  +10%      +1.2 [-0.0, +2.8]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  input auth - empty    −0.0018 [−0.0166, +0.0141]  -1%       -0.2 [-1.9, +1.5]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  input auth - rewired  −0.0123 [−0.0226, −0.0031]  -10%      -1.3 [-2.7, -0.3]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  gate auth - none      +0.0155 [−0.0018, +0.0329]  +12%      +1.6 [-0.2, +3.8]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  gate auth - roots     +0.0018 [−0.0124, +0.0151]  +1%       +0.2 [-1.2, +1.7]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  gate auth - dp        −0.0011 [−0.0212, +0.0170]  -1%       -0.1 [-2.3, +1.8]
+
+  PA-PFA, α = 1                 0.126    0.0097 (6 df)  gate auth - random    +0.0128 [+0.0006, +0.0244]  +10%      +1.3 [+0.1, +2.9]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  input auth - empty    −0.0017 [−0.0177, +0.0148]  -1%       -0.2 [-1.9, +1.4]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  input auth - rewired  −0.0126 [−0.0231, −0.0036]  -10%      -1.2 [-2.5, -0.3]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  gate auth - none      +0.0171 [−0.0016, +0.0358]  +14%      +1.6 [-0.2, +3.8]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  gate auth - roots     +0.0052 [−0.0092, +0.0188]  +4%       +0.5 [-0.8, +2.0]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  gate auth - dp        +0.0017 [−0.0185, +0.0203]  +1%       +0.2 [-1.9, +2.0]
+
+  PA-PFA, α = 6                 0.127    0.0105 (6 df)  gate auth - random    +0.0139 [+0.0013, +0.0260]  +11%      +1.3 [+0.1, +2.9]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  input auth - empty    +0.0000 [−0.0152, +0.0161]  +0%       +0.0 [-1.6, +1.6]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  input auth - rewired  −0.0127 [−0.0243, −0.0024]  -10%      -1.2 [-2.7, -0.2]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  gate auth - none      +0.0168 [−0.0014, +0.0345]  +14%      +1.6 [-0.1, +3.7]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  gate auth - roots     +0.0016 [−0.0128, +0.0150]  +1%       +0.2 [-1.2, +1.6]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  gate auth - dp        +0.0009 [−0.0188, +0.0188]  +1%       +0.1 [-1.9, +1.9]
+
+  PA-PFA refitted, α = 0        0.123    0.0105 (6 df)  gate auth - random    +0.0135 [+0.0010, +0.0250]  +11%      +1.3 [+0.1, +2.8]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  input auth - empty    +0.0005 [−0.0145, +0.0161]  +0%       +0.0 [-1.5, +1.6]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  input auth - rewired  −0.0124 [−0.0235, −0.0025]  -10%      -1.2 [-2.6, -0.2]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  gate auth - none      +0.0175 [−0.0003, +0.0349]  +14%      +1.7 [-0.0, +3.8]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  gate auth - roots     +0.0017 [−0.0122, +0.0148]  +1%       +0.2 [-1.2, +1.6]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  gate auth - dp        +0.0010 [−0.0187, +0.0187]  +1%       +0.1 [-1.9, +2.0]
+
+  PA-PFA refitted, α = 1        0.122    0.0102 (6 df)  gate auth - random    +0.0139 [+0.0020, +0.0252]  +11%      +1.4 [+0.2, +2.9]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  input auth - empty    +0.0007 [−0.0155, +0.0167]  +1%       +0.1 [-1.6, +1.7]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  input auth - rewired  −0.0125 [−0.0235, −0.0027]  -10%      -1.2 [-2.5, -0.2]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  gate auth - none      +0.0189 [+0.0001, +0.0375]  +15%      +1.7 [+0.0, +3.9]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  gate auth - roots     +0.0048 [−0.0095, +0.0183]  +4%       +0.4 [-0.8, +1.9]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  gate auth - dp        +0.0036 [−0.0162, +0.0216]  +3%       +0.3 [-1.5, +2.2]
+
+  PA-PFA refitted, α = 6        0.123    0.0108 (6 df)  gate auth - random    +0.0148 [+0.0026, +0.0265]  +12%      +1.4 [+0.2, +2.9]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  input auth - empty    +0.0091 [−0.0079, +0.0284]  +9%       +0.7 [-0.6, +2.5]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  input auth - rewired  −0.0015 [−0.0123, +0.0102]  -2%       -0.1 [-1.0, +0.9]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  gate auth - none      +0.0064 [−0.0220, +0.0323]  +7%       +0.5 [-1.9, +2.9]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  gate auth - roots     +0.0001 [−0.0296, +0.0301]  +0%       +0.0 [-2.6, +2.6]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  gate auth - dp        +0.0075 [−0.0216, +0.0365]  +8%       +0.6 [-1.9, +3.2]
+
+  Neural, ∅                     0.097    0.0123 (6 df)  gate auth - random    +0.0022 [−0.0241, +0.0285]  +2%       +0.2 [-2.1, +2.5]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  input auth - empty    −0.0152 [−0.0339, +0.0038]  -13%      -1.1 [-2.9, +0.2]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  input auth - rewired  −0.0213 [−0.0406, −0.0043]  -18%      -1.5 [-3.3, -0.3]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  gate auth - none      −0.0042 [−0.0202, +0.0123]  -4%       -0.3 [-1.6, +0.9]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  gate auth - roots     +0.0006 [−0.0108, +0.0123]  +1%       +0.0 [-0.8, +0.9]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  gate auth - dp        −0.0000 [−0.0177, +0.0199]  -0%       -0.0 [-1.4, +1.5]
+
+  Neural, authored graph        0.119    0.0138 (6 df)  gate auth - random    −0.0025 [−0.0136, +0.0082]  -2%       -0.2 [-1.1, +0.6]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  input auth - empty    −0.0127 [−0.0293, +0.0055]  -11%      -0.8 [-2.3, +0.3]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  input auth - rewired  −0.0044 [−0.0237, +0.0154]  -4%       -0.3 [-1.6, +1.1]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  gate auth - none      +0.0008 [−0.0255, +0.0247]  +1%       +0.0 [-1.8, +1.7]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  gate auth - roots     +0.0009 [−0.0255, +0.0282]  +1%       +0.1 [-1.8, +1.9]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  gate auth - dp        −0.0009 [−0.0249, +0.0211]  -1%       -0.1 [-1.7, +1.4]
+
+  Neural, rewired graph         0.118    0.0157 (6 df)  gate auth - random    +0.0033 [−0.0182, +0.0225]  +3%       +0.2 [-1.2, +1.5]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  input auth - empty    +0.0053 [−0.0189, +0.0279]  +5%       +0.3 [-1.4, +1.9]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  input auth - rewired  −0.0211 [−0.0464, −0.0011]  -21%      -1.3 [-3.2, -0.1]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  gate auth - none      −0.0069 [−0.0178, +0.0044]  -7%       -0.4 [-1.3, +0.3]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  gate auth - roots     +0.0005 [−0.0072, +0.0086]  +1%       +0.0 [-0.5, +0.5]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  gate auth - dp        +0.0034 [−0.0073, +0.0162]  +3%       +0.2 [-0.5, +1.1]
+
+  Neural, undirected relations  0.101    0.0158 (6 df)  gate auth - random    −0.0149 [−0.0218, −0.0067]  -15%      -0.9 [-1.7, -0.3]
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+**Table S33.2d-target-gkt** DBE-KT22, subsample 1, target rule, gkt
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+  Judge                         Control  Seed SD        Comparison            Effect                      Relative  Seed SDs         
+  ----------------------------  -------  -------------  --------------------  --------------------------  --------  -----------------
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  input auth - empty    +0.0168 [−0.0056, +0.0498]  +19%      +0.8 [-0.3, +2.6]
+
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  input auth - rewired  +0.0000 [−0.0285, +0.0342]  +0%       +0.0 [-1.5, +1.7]
+
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  gate auth - none      −0.0002 [−0.0079, +0.0054]  -0%       -0.0 [-0.4, +0.3]
+
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  gate auth - roots     −0.0003 [−0.0022, +0.0013]  -0%       -0.0 [-0.1, +0.1]
+
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  gate auth - dp        −0.0023 [−0.0049, +0.0003]  -3%       -0.1 [-0.3, +0.0]
+
+  PA-PFA, α = 0                 0.087    0.0199 (6 df)  gate auth - random    −0.0105 [−0.0136, −0.0073]  -12%      -0.5 [-0.9, -0.2]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  input auth - empty    +0.0171 [−0.0048, +0.0506]  +20%      +0.9 [-0.2, +2.6]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  input auth - rewired  −0.0000 [−0.0284, +0.0339]  -0%       -0.0 [-1.5, +1.7]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  gate auth - none      −0.0000 [−0.0075, +0.0052]  -0%       -0.0 [-0.4, +0.3]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  gate auth - roots     −0.0008 [−0.0028, +0.0008]  -1%       -0.0 [-0.2, +0.0]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  gate auth - dp        −0.0028 [−0.0053, −0.0002]  -3%       -0.1 [-0.3, -0.0]
+
+  PA-PFA, α = 1                 0.087    0.0198 (6 df)  gate auth - random    −0.0103 [−0.0135, −0.0070]  -12%      -0.5 [-0.9, -0.2]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  input auth - empty    +0.0158 [−0.0071, +0.0490]  +18%      +0.8 [-0.3, +2.6]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  input auth - rewired  −0.0003 [−0.0286, +0.0336]  -0%       -0.0 [-1.5, +1.6]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  gate auth - none      +0.0014 [−0.0069, +0.0077]  +2%       +0.1 [-0.3, +0.4]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  gate auth - roots     +0.0023 [+0.0001, +0.0047]  +3%       +0.1 [+0.0, +0.3]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  gate auth - dp        +0.0002 [−0.0026, +0.0033]  +0%       +0.0 [-0.1, +0.2]
+
+  PA-PFA, α = 6                 0.088    0.0198 (6 df)  gate auth - random    −0.0084 [−0.0121, −0.0049]  -10%      -0.4 [-0.7, -0.2]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  input auth - empty    +0.0146 [−0.0049, +0.0426]  +17%      +0.8 [-0.3, +2.6]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  input auth - rewired  +0.0028 [−0.0225, +0.0323]  +3%       +0.2 [-1.3, +1.9]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  gate auth - none      −0.0014 [−0.0078, +0.0031]  -2%       -0.1 [-0.5, +0.2]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  gate auth - roots     +0.0003 [−0.0014, +0.0018]  +0%       +0.0 [-0.1, +0.1]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  gate auth - dp        −0.0030 [−0.0055, −0.0006]  -4%       -0.2 [-0.4, -0.0]
+
+  PA-PFA refitted, α = 0        0.085    0.0175 (6 df)  gate auth - random    −0.0132 [−0.0168, −0.0097]  -15%      -0.8 [-1.2, -0.3]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  input auth - empty    +0.0151 [−0.0045, +0.0430]  +18%      +0.9 [-0.2, +2.6]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  input auth - rewired  +0.0027 [−0.0226, +0.0323]  +3%       +0.2 [-1.3, +1.9]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  gate auth - none      −0.0016 [−0.0076, +0.0026]  -2%       -0.1 [-0.4, +0.2]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  gate auth - roots     −0.0006 [−0.0023, +0.0008]  -1%       -0.0 [-0.1, +0.0]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  gate auth - dp        −0.0039 [−0.0063, −0.0015]  -5%       -0.2 [-0.4, -0.1]
+
+  PA-PFA refitted, α = 1        0.084    0.0174 (6 df)  gate auth - random    −0.0133 [−0.0170, −0.0098]  -16%      -0.8 [-1.3, -0.4]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  input auth - empty    +0.0135 [−0.0067, +0.0412]  +16%      +0.8 [-0.4, +2.5]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  input auth - rewired  +0.0020 [−0.0232, +0.0313]  +2%       +0.1 [-1.4, +1.8]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  gate auth - none      −0.0007 [−0.0079, +0.0044]  -1%       -0.0 [-0.5, +0.3]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  gate auth - roots     +0.0018 [−0.0001, +0.0039]  +2%       +0.1 [-0.0, +0.2]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  gate auth - dp        −0.0015 [−0.0040, +0.0012]  -2%       -0.1 [-0.3, +0.1]
+
+  PA-PFA refitted, α = 6        0.086    0.0173 (6 df)  gate auth - random    −0.0116 [−0.0157, −0.0078]  -14%      -0.7 [-1.1, -0.3]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  input auth - empty    +0.0212 [−0.0033, +0.0428]  +19%      +1.2 [-0.2, +3.0]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  input auth - rewired  +0.0063 [−0.0209, +0.0334]  +6%       +0.4 [-1.3, +2.0]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  gate auth - none      −0.0060 [−0.0127, −0.0003]  -5%       -0.3 [-0.8, -0.0]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  gate auth - roots     −0.0007 [−0.0020, +0.0005]  -1%       -0.0 [-0.1, +0.0]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  gate auth - dp        −0.0016 [−0.0044, +0.0011]  -1%       -0.1 [-0.3, +0.1]
+
+  Neural, ∅                     0.110    0.0174 (6 df)  gate auth - random    −0.0029 [−0.0075, +0.0018]  -3%       -0.2 [-0.5, +0.1]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  input auth - empty    +0.0022 [−0.0224, +0.0277]  +2%       +0.1 [-1.3, +1.7]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  input auth - rewired  −0.0033 [−0.0248, +0.0168]  -3%       -0.2 [-1.4, +1.0]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  gate auth - none      +0.0029 [−0.0127, +0.0272]  +2%       +0.2 [-0.8, +1.4]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  gate auth - roots     −0.0006 [−0.0030, +0.0019]  -0%       -0.0 [-0.2, +0.1]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  gate auth - dp        −0.0043 [−0.0080, −0.0007]  -3%       -0.2 [-0.5, -0.0]
+
+  Neural, authored graph        0.133    0.0184 (6 df)  gate auth - random    +0.0051 [−0.0009, +0.0113]  +4%       +0.3 [-0.0, +0.7]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  input auth - empty    +0.0070 [−0.0296, +0.0455]  +6%       +0.3 [-1.2, +2.0]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  input auth - rewired  +0.0034 [−0.0257, +0.0309]  +3%       +0.1 [-1.1, +1.4]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  gate auth - none      +0.0019 [−0.0190, +0.0334]  +2%       +0.1 [-0.9, +1.2]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  gate auth - roots     −0.0001 [−0.0030, +0.0030]  -0%       -0.0 [-0.1, +0.1]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  gate auth - dp        −0.0105 [−0.0146, −0.0066]  -8%       -0.4 [-0.7, -0.2]
+
+  Neural, rewired graph         0.125    0.0248 (6 df)  gate auth - random    +0.0020 [−0.0036, +0.0078]  +2%       +0.1 [-0.1, +0.3]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  input auth - empty    −0.0097 [−0.0569, +0.0474]  -6%       -0.3 [-1.8, +1.3]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  input auth - rewired  −0.0122 [−0.0431, +0.0245]  -8%       -0.4 [-1.4, +0.7]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  gate auth - none      +0.0173 [−0.0121, +0.0700]  +11%      +0.5 [-0.4, +2.0]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  gate auth - roots     −0.0005 [−0.0041, +0.0030]  -0%       -0.0 [-0.1, +0.1]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  gate auth - dp        −0.0073 [−0.0114, −0.0032]  -5%       -0.2 [-0.4, -0.1]
+
+  Neural, undirected relations  0.152    0.0343 (6 df)  gate auth - random    +0.0367 [+0.0304, +0.0436]  +24%      +1.1 [+0.5, +1.7]
+  -----------------------------------------------------------------------------------------------------------------------------------
+
 # S33.3 A replay judge
 
 `r33_replay.py`, `results_r33/replay_<corpus>.json`. A policy's choice is scored only where it equals the KC the learner practised next, with the observed first-attempt correctness (target rule) or the observed change at the next attempt on the same KC (gain rule). Seeds pooled; random choice: expected value with weights 1/|candidates|.
@@ -2216,21 +3030,23 @@ Table S29.5 of earlier versions (0.0241 / 0.0264) pooled the 15 anchored models 
 
 **Table S33.6b** Resolved cells and Benjamini--Hochberg adjustment within each decision analysis (normal-approximation p from each interval in seed SDs)
 
-  ------------------------------------------------------------------------------------------------------
-  Analysis                        Effects  Resolved (unadjusted)  Expected by chance  Surviving BH at 5%
-  ------------------------------  -------  ---------------------  ------------------  ------------------
-  Table 6 (Junyi)                 200      62                     10.0                53
+  ---------------------------------------------------------------------------------------------------------
+  Analysis                           Effects  Resolved (unadjusted)  Expected by chance  Surviving BH at 5%
+  ---------------------------------  -------  ---------------------  ------------------  ------------------
+  Table 6 (Junyi)                    200      62                     10.0                53
 
-  Table 7 (simulated worlds)      288      103                    14.4                72
+  Table 7 (simulated worlds)         288      103                    14.4                72
 
-  Table 8 (DBE-KT22)              64       23                     3.2                 8
+  Table 8 (DBE-KT22)                 64       23                     3.2                 8
 
-  Junyi subsample 0 (release 19)  216      94                     10.8                59
+  Junyi subsample 0 (release 19)     216      94                     10.8                59
 
-  Junyi subsample 1 (release 19)  192      50                     9.6                 0
+  Junyi subsample 1 (release 19)     192      50                     9.6                 0
 
-  DBE-KT22 (release 19)           360      97                     18.0                47
-  ------------------------------------------------------------------------------------------------------
+  DBE-KT22 (release 19)              360      97                     18.0                47
+
+  DBE-KT22 subsample 1 (release 19)  360      100                    18.0                36
+  ---------------------------------------------------------------------------------------------------------
 
 # S33.7 GKT: re-implementation against the GKT of pyKT
 
@@ -2252,5 +3068,5 @@ The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0
 
 # S33.12 Runs of release 19.0.0
 
-judge: 7, dec_dbe: 6, dec_s1: 18, bkc: 10, sim0: 15, repro: 2, pykt: 9 training runs in `runs_r33/` (67 in all; `jobs_r33*.txt`).
+judge: 11, dec_dbe: 30, dec_s1: 18, bkc: 10, sim0: 15, repro: 2, pykt: 9 training runs in `runs_r33/` (95 in all; `jobs_r33*.txt`).
 

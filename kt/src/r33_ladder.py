@@ -13,7 +13,7 @@ Gates on the control: passed gate on the authored graph (auth), on its rewiring 
 Effects: input auth - empty, input auth - rewired, gate auth - none, gate auth - roots, gate auth - dp; for DBE-KT22 also
 input sym - empty, input sym - symrw. Intervals as in releases 15 to 18 (two-level bootstrap over learners and seeds; in seed
 SDs with a chi-square draw of the seed SD).
-Usage: python r33_ladder.py junyi 0 ; python r33_ladder.py junyi 1 ; python r33_ladder.py dbe_kt22 0
+Usage: python r33_ladder.py junyi 0 ; python r33_ladder.py junyi 1 ; python r33_ladder.py dbe_kt22 0 ; python r33_ladder.py dbe_kt22 1
 Output: results_r33/ladder_<corpus>_s<sub>.json"""
 import os, sys, json, numpy as np, torch
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -78,7 +78,7 @@ def model_scores(c, rep):
     if c.startswith('gkt_'):
         A = np.zeros((K, K), np.float32) if c == 'gkt_empty' else (Aauth if c == 'gkt_auth' else rewire(Aauth, seed=1000 + sub)[0].astype(np.float32))
         gp = f'{ROOT}/results_r32/gkt_scores_dbe_{c}_{rep}.npz'
-        if os.path.exists(gp): z = np.load(gp); P_, D_ = z['P'], z['D']
+        if sub == 0 and os.path.exists(gp): z = np.load(gp); P_, D_ = z['P'], z['D']  # release-18 cache holds subsample 0 only
         else: P_, D_ = G32.gkt_scores(G32.load_gkt(base, A), q, r, K, n)
     else:
         m0 = FKGKT3(K, np.zeros((K, K), np.float32), recency=False)
