@@ -4,6 +4,18 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 18.0.0: GKT as a decision model, a neural judge for DBE-KT22 (UMUAI 30.11 V8)
+
+New training runs (19), CPU, one thread, `jobs_r32.txt` and `jobs_r32_gkt.txt`, run with `bash src/r32_runq.sh <jobs file> 2` (GKT with `--bs 64` to fit two workers in 8 GB).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Neural judge of DBE-KT22 (training learners outside subsample 0 of 50%) | `empty` with `--save` | 1 run, `runs_r32/judge` | `src/r32_judge_train.py --frac 0.51` |
+| GKT decision models on DBE-KT22 | `gkt_empty`, `gkt_auth` (oriented instructor relations), `gkt_authdp` (rewiring, seed 1000) | 50%, subsample 0, 3 seeds (9 runs, `runs_r32/gkt`) | `src/r32_gkt.py` |
+| GKT decision models in sim_pfa_mix | `gkt_empty`, `gkt_auth` (G*), `gkt_authdp` | 25%, subsample 0, 3 seeds (9 runs, `runs_r32/gkt`) | `src/r32_gkt.py` |
+
+Analyses: `src/r32_dbe.py` (results_r32/dbe_ladder.json: probe and GKT decision ladders on DBE-KT22 under PA-PFA at alpha 0, 1, 6 and the neural judge), `src/r32_simworld.py sim_pfa_mix` (results_r32/simdec_gkt_sim_pfa_mix.json: the positive control of release 17.0.0 with GKT as a third family), `src/r32_extra.py` (extra.json: variance of GKT's scores over KCs and learners), `src/r32_or6.py` (Section S32 of Online Resource 6). GKT's exact one-step own-KC gain is computed in `r32_gkt.gkt_scores` from its self-message update. Score caches `results_r32/gkt_scores_*.npz` are rebuilt by the analysis scripts and are not tracked.
+
 # Release 17.0.0: positive control in a graded world, orientation in simulation, regularised anchored residual, ten Junyi control subsamples (revision after the review of UMUAI 30.11 V6)
 
 New training runs (120), CPU, one thread, update budget of release 3.10.0, `jobs_r31.txt`, run with `bash src/r31_runq.sh jobs_r31.txt 2` after the worlds of release 16.0.0, `python -c "import r25_sim as R; R.gen('sim_pfa_mix')"` and `python src/r31_orient_data.py`:
