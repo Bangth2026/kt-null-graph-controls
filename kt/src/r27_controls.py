@@ -72,6 +72,13 @@ def build(a, K, graph, sup, er):
         base_cond = a.cond[4:]; a2 = type(a)(**{**vars(a), 'cond': base_cond}); a2._df = a._df
         m, A, fam = build(a2, K, graph, sup, er)
         ref = fit_reference(a._df, K); return Anchored(m, ref, K), A, 'anchored_' + fam
+    if a.cond in ('expert_emb', 'expert_dp_emb'):               # release 14.0.0: DBE-KT22 decision models with --save
+        import r20_controls as R20
+        A = R20.authored(a, a._df, K)
+        if a.cond == 'expert_dp_emb': A = rewire(A, seed=1000 + a.sub)[0].astype(np.float32)
+        m = FKGKT3(K, A, recency=False)
+        with torch.no_grad(): m.S.zero_()
+        return m, A, 'probe'
     if a.cond == 'map_dp_emb':
         A = R14.junyi_map(R14.kc_names(a._df, K)); A = rewire(A, seed=1000 + a.sub)[0].astype(np.float32)
         m = FKGKT3(K, A, recency=False)

@@ -4,6 +4,30 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 14.0.0: decision ladder with anchored decision models and roots gates (revision after the review of UMUAI 30.11 V2)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r28/run_list_r28.csv` (73 run files: 72 new training runs and 1 reproduction, `expert_emb` on DBE-KT22 subsample 0 through `r27_controls.py`, matching the archived test AUC to the last digit).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Junyi anchored decision models, five inputs, three seeds, weights saved | `anc_empty`, `anc_support_emb`, `anc_dp_emb`, `anc_map_emb`, `anc_map_dp_emb` with `--save` | 25%, subsample 0 (15 runs, `runs_r28/dec_anc`) | `src/r27_controls.py` |
+| DBE-KT22 decision models, three inputs, three seeds, weights saved | `empty`, `expert_emb`, `expert_dp_emb` with `--save` (conditions added to `r27_controls.py`) | 50%, subsample 0 (9 runs, `runs_r28/dec_dbe`) | `src/r27_controls.py` |
+| Learning-mediated corpus-matched control on DBE-KT22: the gated BKT learner of sim-DBE along the real sequences, gated and free | `empty`, `true_emb`, `true_dp_emb` | 50%, subsamples 0-3 (24 runs, `runs_r28/bkt`) | `src/r28_bktgen.py`, `src/r24_controls.py`, `src/r20_controls.py` |
+| alpha_match of the calibrated controls (Junyi 0.64, DBE-KT22 0.30) | as release 13.0.0 | subsamples 0-3 (24 runs, `runs_r27/cmpc2`) | `src/r24_controls.py`, `src/r27_controls.py`, `src/r20_controls.py` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r28_runq.sh jobs_r28.txt 2`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Decision ladder on Junyi (probe and anchored decision models, PFA reference alone, gates none/map/DP(map)/random/easy/roots/difficulty-matched, three judges, anchors, roots descriptives, seed SD re-estimated in each bootstrap replicate, AUC translations with intervals, effects by position) and on DBE-KT22 | `src/r28_decision.py junyi`, `src/r28_decision.py dbe_kt22` | `results_r28/decision_<corpus>.json`, candidate scores cached in `results_r28/dec_scores/` (not in the repository) |
+| Independent recomputation of the gain-rule easy-gate cell | `src/r28_check_cell.py` | `results_r28/check_easy_cell.json` |
+| Controls at every strength, learning-mediated control, headroom | `src/r28_analyse.py` | `results_r28/controls_r28.json`, `bktgen.json` |
+| Figs. 3 and 5; Section S29 of Online Resource 6; run list | `src/r28_figs.py`, `src/r28_or6.py` | `results_r28/fig*.png`, `online_resource_6_s29.md`, `run_list_r28.csv` |
+
+Unit tests: `tests/test_r28.py` (the anchored one-step rollout equals re-running the model on the extended history); 36 tests, of which one needs the regenerated simulated world `data/sim_dbe_world.npz`. Earlier content is unchanged.
+
 # Release 13.0.0: null-graph audit in decision units (revision after the review of the first UMUAI 30.11 version)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r27/run_list_r27.csv` (93 run files: 90 new training runs and 3 reproductions, each matching the archived test AUC to the last digit).
