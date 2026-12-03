@@ -2234,23 +2234,23 @@ Table S29.5 of earlier versions (0.0241 / 0.0264) pooled the 15 anchored models 
 
 # S33.7 GKT: re-implementation against the GKT of pyKT
 
-GKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_pykt_gkt.py` trains the GKT of pyKT (pykt-toolkit 0.0.38, installed from PyPI; module `pykt/models/gkt.py` loaded on its own because the package initialiser needs a GUI toolkit; two-layer MLPs with batch norm, erase-add gate, GRU cell; hidden and embedding size 32, dropout 0.2) with the same data, subsample, batch size (64), learning rate, update budget, early stopping and evaluation as every tracer here, and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), one seed each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; the wrapper maps the padding and returns logits.
+GKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_pykt_gkt.py` trains the GKT of pyKT (pykt-toolkit 0.0.38, installed from PyPI; module `pykt/models/gkt.py` loaded on its own because the package initialiser needs a GUI toolkit; two-layer MLPs with batch norm, erase-add gate, GRU cell; hidden and embedding size 32, dropout 0.2) with the same data, subsample, batch size (64), learning rate, update budget, early stopping and evaluation as every tracer here, and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), three seeds each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; the wrapper maps the padding and returns logits.
 
 **Table S33.7** DBE-KT22, 50%, subsample 0: test AUC of the re-implemented GKT and of the GKT of pyKT
 
-  ---------------------------------------------------------------------------------------------------------------
-  Graph   Ours, first attempts (3 seeds)  pyKT, first attempts  Ours, all (3 seeds)  pyKT, all  pyKT steps (best)
-  ------  ------------------------------  --------------------  -------------------  ---------  -----------------
-  empty   0.7932 to 0.7966                0.7909                0.7730 to 0.7761     0.7609     1450 (1250)
+  ----------------------------------------------------------------------------------------------------------------------------------------------------
+  Graph   Ours, first attempts (seeds)  pyKT, first attempts (seeds)  Ours, all             pyKT, all             pyKT steps (best)                   
+  ------  ----------------------------  ----------------------------  --------------------  --------------------  ------------------------------------
+  empty   0.7932 to 0.7966 (3)          0.7903 to 0.7917 (3)          0.7730 to 0.7761 (3)  0.7554 to 0.7609 (3)  1025 (825), 750 (550), 1450 (1250)
 
-  auth    0.7817 to 0.7975                0.8012                0.7649 to 0.7763     0.7685     775 (575)
+  auth    0.7963 to 0.7975 (3)          0.7989 to 0.8012 (3)          0.7748 to 0.7763 (3)  0.7685 to 0.7717 (3)  875 (675), 1000 (800), 775 (575)
 
-  authdp  0.7817 to 0.7869                0.7931                0.7649 to 0.7654     0.7633     1450 (1250)
-  ---------------------------------------------------------------------------------------------------------------
+  authdp  0.7817 to 0.7869 (3)          0.7927 to 0.7944 (3)          0.7649 to 0.7654 (3)  0.7632 to 0.7655 (3)  2000 (1875), 1000 (800), 1450 (1250)
+  ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b).
 
 # S33.12 Runs of release 19.0.0
 
-judge: 7, dec_dbe: 6, dec_s1: 18, bkc: 10, sim0: 15, repro: 2 training runs in `runs_r33/` (58 in all; `jobs_r33*.txt`).
+judge: 7, dec_dbe: 6, dec_s1: 18, bkc: 10, sim0: 15, repro: 2, pykt: 9 training runs in `runs_r33/` (67 in all; `jobs_r33*.txt`).
 
