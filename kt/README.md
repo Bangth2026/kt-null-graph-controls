@@ -4,6 +4,21 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 19.0.0: sensitivity of the decision ladder, symmetric judges, undirected DBE-KT22 relations (UMUAI 30.11 V9)
+
+Reviewer report on V8. New training runs in `runs_r33/` (`jobs_r33*.txt`, CPU, one thread, `bash src/r32_runq.sh <jobs> 2`):
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Neural judges outside the decision subsample, with a graph (M2) and for Junyi subsample 1 (M6.4) | Junyi f75: map_emb, map_dp_emb (sub 0), empty, map_emb (sub 1); DBE-KT22 f51: expert_emb, expert_dp_emb, sym_emb | `runs_r33/judge` | `src/r33_judge_train.py` |
+| DBE-KT22 decision models with the relations undirected (M5) | sym_emb, symrw_emb, 50%, subsample 0, 3 seeds | `runs_r33/dec_dbe` | `src/r33_controls.py` |
+| Junyi decision models on subsample 1 (M6.4) | empty, map_emb, map_dp_emb and anchored versions, 25%, 3 seeds | `runs_r33/dec_s1` | `src/r33_controls.py` |
+| Free-form learning-level control with undirected relations (M5) | dbe_kt22_bkc_free: sym_emb, symrw_emb, 50%, 5 subsamples | `runs_r33/bkc` | `src/r33_controls.py` |
+| Simulated twin without the learning-level effect (M4.1) | sim_pfa_mix0 (`src/r33_sim0.py`): empty, true_emb, true_dp_emb, 10%, 5 subsamples | `runs_r33/sim0` | `src/r21_controls.py` |
+| Reproduction of both batches of the Junyi control (M4.2) | junyi_c2t_a0, map_emb, subsamples 0 and 5 | `runs_r33/repro` | `src/r24_controls.py` |
+
+Analyses: `src/r33_ladder.py` (decision ladders with PA-PFA as fitted and refitted outside the decision subsample, and neural judges without and with a graph; `results_r33/ladder_*.json`), `src/r33_replay.py` (replay judge; `replay_*.json`), `src/r33_sensitivity.py` (power of the crediting criterion in the simulated worlds; `sensitivity.json`), `src/r33_reanalysis.py` (100% interval with seeds, Junyi batches, detectable paired changes, slopes with models as units, seed SDs, multiplicity; `reanalysis.json`), `src/r33_controls_analyse.py` (simulated change against change, undirected relations, reproduction; `controls_r33.json`), `src/r33_figs.py` (Figs. 4 and 5 of the article), `src/r33_or6.py` (Section S33 of Online Resource 6). `src/r33_pykt_gkt.py` trains the GKT of pykt-toolkit 0.0.38 under the same protocol (M8); it was not run for this release. Score caches `results_r33/dec_scores/` are rebuilt by the scripts and are not tracked.
+
 # Release 18.0.0: GKT as a decision model, a neural judge for DBE-KT22 (UMUAI 30.11 V8)
 
 New training runs (19), CPU, one thread, `jobs_r32.txt` and `jobs_r32_gkt.txt`, run with `bash src/r32_runq.sh <jobs file> 2` (GKT with `--bs 64` to fit two workers in 8 GB).

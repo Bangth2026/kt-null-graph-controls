@@ -15,3 +15,5 @@ kt/results_r30/dec_scores/
 kt/results_r31/dec_scores/
 kt/results_r31/dec_scores_*.npz
 kt/results_r32/gkt_scores_*.npz
+kt/results_r33/dec_scores/
+kt/src/third_party/
