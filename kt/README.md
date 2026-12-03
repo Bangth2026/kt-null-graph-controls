@@ -4,6 +4,19 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 17.0.0: positive control in a graded world, orientation in simulation, regularised anchored residual, ten Junyi control subsamples (revision after the review of UMUAI 30.11 V6)
+
+New training runs (120), CPU, one thread, update budget of release 3.10.0, `jobs_r31.txt`, run with `bash src/r31_runq.sh jobs_r31.txt 2` after the worlds of release 16.0.0, `python -c "import r25_sim as R; R.gen('sim_pfa_mix')"` and `python src/r31_orient_data.py`:
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| sim_pfa_mix neural judge and decision models | judge `empty` (75%); `empty`, `true_emb`, `true_dp_emb` (3 seeds), `anc_*` (5 seeds) | 25%, subsample 0 (25 runs, `runs_r31/judge`, `runs_r31/simdec`) | `src/r30_judge_train.py`, `src/r31_controls.py` |
+| sim_dbe_mix, G* reversed / randomly oriented for the tracer; one archived run reproduced | `true_emb`, `true_dp_emb` | 10%, subsamples 0-4 (21 runs, `runs_r31/orient`, `runs_r31/repro`) | `src/r20_controls.py` |
+| Junyi regularised anchored tracer (residual penalty 0.1) | `ancreg_empty`, `ancreg_map_emb` (10 seeds) | 25%, subsample 0 (20 runs, `runs_r31/ancreg`) | `src/r31_controls.py` |
+| Junyi calibrated answer-level control, subsamples 4-9 | `empty`, `map_emb`, `map_dp_emb` at alpha 0, 0.64, 2.13 | 10% (54 runs, `runs_r31/cmpc`) | `src/r24_controls.py`, `src/r27_controls.py` |
+
+Analyses: `src/r31_simdec.py` (results_r31/simdec_pfa.json), `src/r31_analyse.py` (controls_r31.json), `src/r31_ancreg.py` (ancreg.json), `src/r31_extra.py` (extra.json), `src/r31_figs.py` (fig3_sensitivity.png), `src/r31_or6.py` (online_resource_6_s31.md). Caches (`dec_scores/`, `dec_scores_*.npz`) are not committed.
+
 # Release 16.0.0: positive control of the decision ladder, orientation of the DBE-KT22 relations (revision after the review of UMUAI 30.11 V5)
 
 New training runs (44), CPU, one thread, update budget of release 3.10.0, `jobs_r30.txt`, run with `bash src/r30_runq.sh jobs_r30.txt 2` after `python src/r20_sim.py world sim_dbe`, `python src/r22_sim.py world` (both reproduce the archived world parameters exactly) and `python src/r30_orient_data.py`:
