@@ -2214,7 +2214,7 @@ Decision ladders with the undirected relations (family sym): Table S33.2c.
 
 Table S29.5 of earlier versions (0.0241 / 0.0264) pooled the 15 anchored models of release 14.0.0 (three seeds per input) and gave learner-bootstrap intervals of the seed SD; it is superseded by the chi-square intervals here. S31.3 (0.0222 / 0.0243) pooled empty and map, ten seeds each, from the regularisation run set.
 
-**Table S33.6b** Resolved cells and Benjamini--Hochberg adjustment within each decision analysis of V8 (normal-approximation p from each interval in seed SDs)
+**Table S33.6b** Resolved cells and Benjamini--Hochberg adjustment within each decision analysis (normal-approximation p from each interval in seed SDs)
 
   ------------------------------------------------------------------------------------------------------
   Analysis                        Effects  Resolved (unadjusted)  Expected by chance  Surviving BH at 5%
@@ -2232,9 +2232,23 @@ Table S29.5 of earlier versions (0.0241 / 0.0264) pooled the 15 anchored models 
   DBE-KT22 (release 19)           360      97                     18.0                47
   ------------------------------------------------------------------------------------------------------
 
-# S33.7 GKT: what was and was not checked
+# S33.7 GKT: re-implementation against the GKT of pyKT
 
-GKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). Its first-attempt AUC on DBE-KT22 at 50% is 0.793 to 0.798 against 0.813 to 0.819 for the probe. The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b). A reproduction against a public implementation on a standard benchmark was prepared (`r33_pykt_gkt.py`: the GKT of pyKT, trained with the same data, budget, early stopping and evaluation as every tracer here) but not run for this version; the article states GKT's results as those of this implementation.
+GKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_pykt_gkt.py` trains the GKT of pyKT (pykt-toolkit 0.0.38, installed from PyPI; module `pykt/models/gkt.py` loaded on its own because the package initialiser needs a GUI toolkit; two-layer MLPs with batch norm, erase-add gate, GRU cell; hidden and embedding size 32, dropout 0.2) with the same data, subsample, batch size (64), learning rate, update budget, early stopping and evaluation as every tracer here, and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), one seed each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; the wrapper maps the padding and returns logits.
+
+**Table S33.7** DBE-KT22, 50%, subsample 0: test AUC of the re-implemented GKT and of the GKT of pyKT
+
+  ---------------------------------------------------------------------------------------------------------------
+  Graph   Ours, first attempts (3 seeds)  pyKT, first attempts  Ours, all (3 seeds)  pyKT, all  pyKT steps (best)
+  ------  ------------------------------  --------------------  -------------------  ---------  -----------------
+  empty   0.7932 to 0.7966                0.7909                0.7730 to 0.7761     0.7609     1450 (1250)
+
+  auth    0.7817 to 0.7975                0.8012                0.7649 to 0.7763     0.7685     775 (575)
+
+  authdp  0.7817 to 0.7869                0.7931                0.7649 to 0.7654     0.7633     1450 (1250)
+  ---------------------------------------------------------------------------------------------------------------
+
+The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b).
 
 # S33.12 Runs of release 19.0.0
 
