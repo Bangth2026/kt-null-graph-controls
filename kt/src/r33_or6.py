@@ -133,26 +133,26 @@ def s6():
 
 
 def s7():
-    ours = {c: [jl(p)['test_auc_first'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
-    oursall = {c: [jl(p)['test_auc'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
+    ours = {c: [jl(p)['test_auc_first'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}__steps.json') + glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}__rep*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
+    oursall = {c: [jl(p)['test_auc'] for p in sorted(glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}__steps.json') + glob.glob(f'{REPO}/runs_r32/gkt/dbe_kt22__f50__s0__{c}__rep*__steps.json'))] for c in ('gkt_empty', 'gkt_auth', 'gkt_authdp')}
     rows = []
+    rng = lambda v: (f"{min(v):.4f} to {max(v):.4f} ({len(v)})" if len(v) > 1 else f"{v[0]:.4f} (1)") if v else '---'
     for c, pc in (('gkt_empty', 'pykt_empty'), ('gkt_auth', 'pykt_auth'), ('gkt_authdp', 'pykt_authdp')):
-        p = f'{REPO}/runs_r33/pykt/dbe_kt22__f50__s0__{pc}__steps.json'
-        py = jl(p) if os.path.exists(p) else None
-        rows.append([c.replace('gkt_', ''), f"{min(ours[c]):.4f} to {max(ours[c]):.4f}", f"{py['test_auc_first']:.4f}" if py else '---',
-                     f"{min(oursall[c]):.4f} to {max(oursall[c]):.4f}", f"{py['test_auc']:.4f}" if py else '---', f"{py['steps']} ({py['best_step']})" if py else '---'])
+        P = [jl(p) for p in sorted(glob.glob(f'{REPO}/runs_r33/pykt/dbe_kt22__f50__s0__{pc}__steps.json') + glob.glob(f'{REPO}/runs_r33/pykt/dbe_kt22__f50__s0__{pc}__rep*__steps.json'))]
+        rows.append([c.replace('gkt_', ''), rng(ours[c]), rng([q['test_auc_first'] for q in P]), rng(oursall[c]), rng([q['test_auc'] for q in P]),
+                     ', '.join(f"{q['steps']} ({q['best_step']})" for q in P) or '---'])
     return ('# S33.7 GKT: re-implementation against the GKT of pyKT\n\nGKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_pykt_gkt.py` trains the GKT of pyKT '
             '(pykt-toolkit 0.0.38, installed from PyPI; module `pykt/models/gkt.py` loaded on its own because the package initialiser needs a GUI toolkit; two-layer MLPs with batch norm, erase-add gate, '
             'GRU cell; hidden and embedding size 32, dropout 0.2) with the same data, subsample, batch size (64), learning rate, update budget, early stopping and evaluation as every tracer here, '
-            'and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), one seed each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; '
+            'and the same three graphs (no edges, the oriented instructor relations, their rewiring with seed 1000), three seeds each. pyKT pads with −1 and predicts the KC at step *t* + 1 from the state after step *t*; '
             'the wrapper maps the padding and returns logits.\n\n'
-            + table(['Graph', 'Ours, first attempts (3 seeds)', 'pyKT, first attempts', 'Ours, all (3 seeds)', 'pyKT, all', 'pyKT steps (best)'], rows,
+            + table(['Graph', 'Ours, first attempts (seeds)', 'pyKT, first attempts (seeds)', 'Ours, all', 'pyKT, all', 'pyKT steps (best)'], rows,
                     '**Table S33.7** DBE-KT22, 50%, subsample 0: test AUC of the re-implemented GKT and of the GKT of pyKT')
             + 'The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b).\n\n')
 
 
 def s12():
-    n = {d: len(glob.glob(f'{REPO}/runs_r33/{d}/*__steps.json')) for d in ('judge', 'dec_dbe', 'dec_s1', 'bkc', 'sim0', 'repro', 'dbe_pred')}
+    n = {d: len(glob.glob(f'{REPO}/runs_r33/{d}/*__steps.json')) for d in ('judge', 'dec_dbe', 'dec_s1', 'bkc', 'sim0', 'repro', 'dbe_pred', 'pykt')}
     return ('# S33.12 Runs of release 19.0.0\n\n' + ', '.join(f'{k}: {v}' for k, v in n.items() if v) + f' training runs in `runs_r33/` ({sum(n.values())} in all; `jobs_r33*.txt`).\n\n')
 
 
