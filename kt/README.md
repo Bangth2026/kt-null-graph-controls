@@ -4,6 +4,124 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 13.0.0: null-graph audit in decision units (revision after the review of the first UMUAI 30.11 version)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r27/run_list_r27.csv` (93 run files: 90 new training runs and 3 reproductions, each matching the archived test AUC to the last digit).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Junyi decision models, five inputs at entry point (E) only, three seeds each, weights saved | `empty` (rep 2), `support_emb`, `dp_emb`, `map_emb` (rep 1, 2), `map_dp_emb` (rep 0-2) with `--save` | 25%, subsample 0 (12 runs, `runs_r27/dec`; control rep 0, 1 in `runs_r24/dec`, map rep 0 in `runs_r26/dec`) | `src/r27_controls.py`, `jobs_r27_dec.txt` |
+| Corpus-matched control, first version, balanced: alpha_match = 2.27 on subsamples 5-9 | `empty`, `map_emb`, `map_dp_emb` | 10% (15 runs, `runs_r26/cmpc`) | `src/r24_controls.py`, `src/r20_controls.py` |
+| Calibrated corpus-matched control on Junyi, threshold form, alpha = 0 and alpha_strong = 2.13 | `empty`, `map_emb`, `map_dp_emb` | 10%, subsamples 0-3 (24 runs, `runs_r27/cmpc2`) | `src/r27_cmpc.py gen junyi threshold`, `src/r24_controls.py`, `src/r27_controls.py` |
+| Calibrated corpus-matched control on DBE-KT22 (instructor relations oriented by first encounter), threshold form, alpha = 0 and alpha_strong = 7.44 | `empty`, `true_emb`, `true_dp_emb` | 50%, subsamples 0-3 (24 runs, `runs_r27/cmpc2`) | `src/r27_cmpc.py gen dbe_kt22 threshold`, `src/r24_controls.py`, `src/r20_controls.py` |
+| Anchored probe on Junyi (probe + fixed PFA reference fitted on the subsample) | `anc_empty`, `anc_support_emb`, `anc_dp_emb`, `anc_map_emb`, `anc_map_dp_emb` | 10%, subsamples 0-2 (15 runs, `runs_r27/anc`) | `src/r27_controls.py` |
+| Reproduction of archived runs | `empty` on Junyi subsample 0; `expert_emb` on DBE-KT22 subsample 0; `map_dp_emb` on Junyi subsample 0 through `r27_controls.py` | 3 runs (`runs_r27/repro`) | |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r27_runq.sh <jobs file> 2` (`jobs_r27_dec.txt`, `jobs_r27_main3.txt`).
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Decision ladder on Junyi: 15 decision models x judges PA-PFA alpha = 0, 1, 6 x gain and target rules x gates (none, passed gate on the map and on DP(map), random and easy gates of the same size); seed SD; two-level bootstrap; AUC translations (fixed-size slope, noise injection); gate fallback | `src/r27_decision.py` | `results_r27/decision_ladder_junyi.json`, cached candidate scores `results_r27/dec_scores/` |
+| Calibrated corpus-matched controls: edge terms pooled and within KC, paired changes from alpha = 0, calibration statistics | `src/r27_analyse.py cmpc` | `results_r27/cmpc2.json`, `results_r27/cmpc2_<corpus>_<form>.json` |
+| Anchored tracer: reference AUC, ladder terms against the probe | `src/r27_analyse.py anchored` | `results_r27/anchored.json` |
+| Within-KC edge terms on cross-fitted Junyi with fold-mean intervals; within-KC map - G | `src/r27_withinkc_cf.py` | `results_r27/withinkc_cf.json` |
+| The 100% gain by corpus and seed from the run files, with a name/content check | `src/r27_seedcheck.py` | `results_r27/seeds100_check.json` |
+| Intervals for the near-tie agreement | `src/r27_neartie_ci.py` | `results_r27/neartie_ci.json` |
+| Figs. 3, 4 and 5 of the article; Section S28 of Online Resource 6; run list | `src/r27_figs.py`, `src/r27_or6.py` | `results_r27/fig*.png`, `online_resource_6_s28.md`, `run_list_r27.csv` |
+
+Data: Junyi rebuilt with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe` (both reproduce the archived runs to the last digit); the corpus-matched corpora of release 12.0.0 regenerated with `src/r26_papfa.py gen` (identical statistics). Unit tests: `tests/test_r27.py` (the anchored offset equals the PFA reference computed from the interaction features; threshold and linear forms coincide at alpha = 0; the threshold effect raises success; the first-attempt offset acts on first attempts). Earlier content is unchanged.
+
+# Release 12.0.0: decision-calibrated audit (revision after the review of the eighth UMUAI version)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r26/run_list_r26.csv` (168 runs: 166 new training runs and 2 reproductions). One CMPC run (alpha = 6, subsample 5, `map_emb`) failed on a race over the shared graph cache with its parallel `map_dp_emb` run and was rerun alone.
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Junyi, cross-fitted learner splits: five folds, each learner a test learner once (hash `cf` + learner id, band = h // 20; test band f, validation half of band f + 1, training the rest) | `empty`, `support_emb`, `dp_emb`, `map_emb`, `map_dp_emb` | 10%, folds 0-4, subsamples 0-2 (75 runs, `runs_r26/cf/cf<f>`) | `src/r26_controls.py --fold f`, `jobs_r26_cf.txt` |
+| Corpus-matched positive control: Junyi's learners, KC sequences and split with answers drawn from PA-PFA fitted with the published map at prerequisite strength alpha = 0, alpha_match (contrast of the real corpus) and 6 (contrast of the DBE-based worlds) | `empty`, `map_emb`, `map_dp_emb`; at alpha = 6 also `support_emb`, `dp_emb`; at alpha = 0 and 6, `map_emb` and `map_dp_emb` on subsamples 5-9 | 10%, subsamples 0-4 (75 runs, `runs_r26/cmpc`) | `src/r26_papfa.py gen`, `src/r24_controls.py`, `src/r20_controls.py`, `jobs_r26_b.txt`, `jobs_r26_c.txt` |
+| sim-PFA-mix tracers for the closed loop | `empty`, `support_emb`, `true_emb`, `true_dp_emb` (those not archived in `runs_r25_sim`) | 10% and 25%, subsamples 0-2 (15 runs, `runs_r26_sim`) | `src/r21_controls.py` |
+| Junyi decision model with the published map as tracer input, weights saved | `map_emb --save` | 25%, subsample 0 (1 run, `runs_r26/dec`) | `src/r24_controls.py` |
+| Reproduction of archived runs | `empty` on Junyi subsample 0; `empty` on sim-PFA-mix subsample 0 | 2 runs, both reproduce the archived test AUC to the last digit | `runs_r26/repro`, `runs_r26_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r26_runq.sh <jobs file> 2`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| PA-PFA (prerequisite-aware PFA) fitted on Junyi with no graph, the map, DP(map), G100, DP(G100); held-out log-likelihood and AUC; generation of the corpus-matched corpora (`data/junyi_cmpc_a*.parquet`) | `src/r26_papfa.py fit`, `src/r26_papfa.py gen` | `results_r26/papfa_fit.json`, `papfa_map.npz`, `cmpc_corpora.json` |
+| Cross-fitted edge terms with fold variance components; corpus-matched control; Figs. 3 and 4 of the article | `src/r26_analyse.py` | `results_r26/crossfit.json`, `cmpc.json`, `fig3_sensitivity.png`, `fig4_decision.png` |
+| Next-KC decisions on Junyi judged by PA-PFA: graph and map as tracer input, passed gate on the map and on its rewiring, target and gain rules | `src/r26_papfa_dec.py` | `results_r26/papfa_dec_junyi.json` |
+| Closed loop in sim-PFA-mix (graded success probabilities): 24 tracers, target and gain rules with no gate, passed gate on G* and DP(G*), oracle gate; references | `src/r26_pfaloop.py` | `results_r26/pfaloop_sim_pfa_mix.json` |
+| Properties of every true graph and their correlation with the edge term | `src/r26_graphdiag.py` | `results_r26/graphdiag.json` |
+| Absolute AUC; estimates with and without the four small corpora and edges at 10%; mixed-model intervals with t quantiles; seeds at 100% | `src/r26_stats.py` | `results_r26/absolute.json`, `small.json`, `mixed_t.json`, `seeds100.json` |
+| Agreement of target-rule choices within the near-tie band | `src/r26_neartie.py` | `results_r26/neartie.json` |
+| Within-KC edge terms of the map in the corpus-matched worlds and on cross-fitted real Junyi; difficulty correlation of map neighbours; paired alpha = 6 minus alpha = 0 | `src/r26_withinkc.py` | `results_r26/withinkc.json` |
+| Run list | `src/r26_runlist.py` | `results_r26/run_list_r26.csv` |
+
+Data: Junyi rebuilt with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe`; the simulated worlds regenerated with `src/r20_sim.py world sim_dbe`, `src/r22_sim.py world`, `src/r24_sim.py world` and `src/r25_sim.py world`. Unit tests: `tests/test_r26.py` (folds partition the learners; with alpha = 0 the generator ignores the graph; alpha raises success after prerequisites; the PA-PFA judge credits successors only when alpha > 0); 31 tests pass. Earlier content is unchanged.
+
+# Release 11.0.0: runs and analyses of the eighth UMUAI version (fifth revision)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r25/run_list_r25.csv` (259 runs: 248 new training runs and 11 reproductions).
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| Two further worlds for the positive control: sim-RNDloc-mix (a random prerequisite graph with the curriculum distances of the DBE-KT22 graph, no shared edge) and sim-PFA-mix (the DBE-KT22 graph with a graded, PFA-style learning model) | `empty`, `true_dp_emb`, `true_emb` | 10%, subsamples 0-4 (30 runs) | `src/r25_sim.py world`, `src/r21_controls.py`, `jobs_r25_a.txt` |
+| Junyi, the published prerequisite map against its degree-preserving rewiring at the embedding entry point | `map_emb` (`src/r24_controls.py`), `map_dp_emb` (`src/r20_controls.py`) | 10%, subsamples 5-19 (30 runs; 0-4 archived) | `jobs_r25_a.txt` |
+| Junyi, the log-built graph and its rewiring on the same 15 subsamples | `support_emb`, `dp_emb` | 10%, subsamples 5-19 (30 runs) | `src/r24_controls.py`, `jobs_r25_c.txt` |
+| simpleKT-E: simpleKT at KC level with the refined KC table of Eq. (2); the core ladder | `skt_empty`, `skt_er`, `skt_dp`, `skt_support` | 10%, the 32 units of the primary design (128 runs, `runs_r25/skt`) | `src/r25_controls.py`, `jobs_r25_b.txt` |
+| A second learner split (hash with the salt `split2`) | `empty`, `dp_emb`, `support_emb` with `--split2` | 10%, subsample 0, ten corpora (30 runs, `runs_r25/split2`) | `src/r25_controls.py --split2` |
+| Reproduction of archived runs | `empty` on subsample 0 of nine corpora, `dp_emb` on Junyi subsample 1, `true_emb` on sim-RND-mix subsample 0 | 11 runs, each reproducing the archived test AUC to the last digit | `runs_r25/repro`, `runs_r25_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r25_runq.sh <jobs file> 2` (each line of a jobs file names its script).
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Positive control in the two new worlds; out-of-order share, contrast and edge term across all seven worlds with Spearman correlations; the Junyi map, the log-built graph and the map against the log-built graph over 20 subsamples; the ladder in simpleKT-E with three interval methods and TOST; the second learner split; the 100% gain with a *t* interval; decision-derived smallest effects of interest; reproduction checks | `src/r25_analyse.py` | `results_r25/positive_control_r25.json`, `junyi_map_r25.json`, `simplekt_r25.json`, `split2_r25.json`, `curve100_r25.json`, `sesoi_r25.json`, `repro_r25.json` |
+| Shares of out-of-order first attempts in the two new worlds | `src/r25_sim.py share` | `results_r25/prereq_share_r25.json` |
+| Overlap of the log-built graph with first-encounter succession, curriculum units and authored maps | `src/r25_overlap.py` | `results_r25/overlap.json` |
+| Next-KC decisions under the causal PFA simulator (fitted to training learners, applied with answers before the decision only): regret of the target rule, shortfall of the gain rule, acceptable choices; the KC-rate rule under it | `src/r25_pfa_sim.py`, `src/r25_pfa_kcrate.py` | `results_r25/pfa_sim.json` |
+| Oracle gate (true mastery of the gate graph's prerequisites) in the closed loop of sim-DBE, sim-DBE-mix and sim-A09, on *G*\* and on DP(*G*\*), target and gain rules, 24 tracers per world | `src/r25_oracle_gate.py <world> [dp]` | `results_r25/oracle_gate_<world>.json` |
+| Fig. 7 of the manuscript | `src/r25_fig7.py` | `results_r25/fig7_summary.png` |
+| Run list | `src/r25_runlist.py` | `results_r25/run_list_r25.csv` |
+
+Data: the corpora were rebuilt from the public copies listed in the top-level README (Junyi with `src/prep_junyi_lowmem.py`, DBE-KT22 with `src/prep_r20.py dbe`); the simulated worlds of releases 6.0.0 to 10.0.0 were regenerated from the archived world files in `graphs_r20/` (`sim_dbe`, `sim_a09`) with `src/r20_sim.py`'s log generator, then `src/r22_sim.py world` and `src/r24_sim.py world`. Unit tests: `tests/test_kt_graphs.py` adds tests of simpleKT-E (empty-graph control keeps every parameter; causal), of the distance-matched random graph, of the first-encounter succession graph and of the oracle gate (27 tests pass). Earlier content is unchanged.
+
+# Release 10.0.0: runs and analyses of the seventh UMUAI version (fourth revision)
+
+New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r24/run_list_r24.csv`.
+
+| Run set | Conditions | Units | Script |
+|---|---|---|---|
+| sim-DBE-mix, the intermediate rungs of the ladder on subsamples 3-4, so that every rung of Table S17.2 rests on five subsamples | `uni_emb`, `er_emb`, `true_er_emb` | 5%, 10%, 25%, subsamples 3-4 (18 runs) | `src/r21_controls.py`, `jobs_r24_sim.txt` |
+| Two further worlds for the positive control: sim-DBE-mix with a softer prerequisite gate (learning floor 0.3), and a world with a random acyclic prerequisite graph of 50 edges | `empty`, `true_dp_emb`, `true_emb` | 10%, subsamples 0-4 (30 runs) | `src/r24_sim.py world`, `src/r21_controls.py`, `jobs_r24_sim2.txt` |
+| Junyi, the log-built graph against its degree-preserving rewiring at the embedding entry point | `dp_emb` | 10%, subsamples 2-4 (3 runs; 0-1 archived) | `src/r24_controls.py`, `jobs_r24.txt` |
+| XES3G5M without multi-KC questions | `empty`, `support` on `xes3g5m1` | 10%, subsamples 2-4 (6 runs; 0-1 from release 5.0.0) | as above |
+| Decision models for the gain rule on the real corpora, with weights saved | `empty` (seeds 0 and 100), `support` (seed 0) | 25%, subsample 0, ten corpora (30 runs, `runs_r24/dec`) | `src/r24_controls.py --save` |
+| Early stopping on the validation AUC of first attempts | `empty`, `support` with `--es_first` | 10%, subsample 0, ten corpora (20 runs) | `src/r24_controls.py` |
+| Entry point (B) alone, attention biases at ten times the learning rate | `battn_lr10` | 10%, subsample 0, ten corpora (10 runs) | `src/r24_controls.py` |
+| Reproduction of archived runs | `empty` on Statics 2011; `dp_emb` on Junyi subsample 1; `empty` on sim-DBE-mix subsample 3 | 3 runs, each reproduces the archived test AUC to the last digit | `runs_r24/repro`, `runs_r24_sim/repro` |
+
+Run with `PYTHONPATH=<checkout>/kt/src NT=1 bash src/r24_runq.sh <script> <jobs file> 2`.
+
+Analyses (no training):
+
+| Analysis | Script | Output |
+|---|---|---|
+| Intervals (mixed, t, cluster bootstrap with 10,000 draws), 95% and 90%, largest upper bound and two one-sided tests at 0.001, 0.002 and 0.003 for every term of the embedding and state-channel ladders | `src/r24_stats.py` | `results_r24/stats_r24.json` |
+| Positive control with balanced sim-DBE-mix ladder and the two further worlds; Junyi log-built edges; early stopping on first attempts; entry point (B) at a higher learning rate; H1 on XES3G5M under both rules for multi-KC questions | `src/r24_analyse.py` | `results_r24/positive_control_r24.json`, `junyi_edges.json`, `es_first.json`, `attention_bias.json`, `xes_rules.json` |
+| Out-of-order shares on Junyi for learners whose logged history is more likely complete (left censoring) | `src/r24_order.py` | `results_r24/prereq_order_junyi.json` |
+| Share of first attempts before the true prerequisites are mastered in the two further worlds | `src/r24_sim.py share` | `results_r24/prereq_share_r24.json` |
+| Online Resource 5 (Sections S17-S25) as built for the manuscript | assembled from the outputs above | `results_r24/online_resource_5.md` |
+| Gain rule on the real corpora: one-step rollout of the probe at the decision points of Section 6.6, agreement of seeds and of graph and control for the target and gain rules, over all unattempted KCs and within the curriculum window | `src/r24_gain_real.py` | `results_r24/gain_real.json` |
+
+Earlier content is unchanged.
+
 # Release 9.0.0: runs and analyses of the sixth UMUAI version (third revision)
 
 New training runs, CPU, one thread, update budget of release 3.10.0, listed in `kt/results_r23/run_list_r23.csv` (34 runs).
