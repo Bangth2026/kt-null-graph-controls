@@ -145,6 +145,12 @@ MU = {}
 for k, effs in T.items():
     c = cells(effs); n = len(c); r = sum(x[0] for x in c); s = bh([x[1] for x in c])
     MU[k] = dict(cells=n, resolved=int(r), expected_by_chance=round(0.05 * n, 1), survive_bh=s)
+for lab, c in (('Junyi subsample 0 (release 19)', 'junyi_s0'), ('Junyi subsample 1 (release 19)', 'junyi_s1'), ('DBE-KT22 (release 19)', 'dbe_kt22_s0'), ('DBE-KT22 subsample 1 (release 19)', 'dbe_kt22_s1')):
+    lp = f'{OUT}/ladder_{c}.json'
+    if not os.path.exists(lp): continue
+    LD = jl(lp)['judges']
+    c_ = cells([e for jn in LD for rule in ('gain', 'target') for fam in LD[jn][rule]['families'].values() for e in fam['effects'].values()])
+    MU[lab] = dict(cells=len(c_), resolved=int(sum(x[0] for x in c_)), expected_by_chance=round(0.05 * len(c_), 1), survive_bh=bh([x[1] for x in c_]))
 res['multiplicity'] = MU
 
 json.dump(res, open(f'{OUT}/reanalysis.json', 'w'), indent=1)
