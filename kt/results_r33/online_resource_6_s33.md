@@ -3066,7 +3066,7 @@ GKT here is a re-implementation (`models.GKT`, release 3; Section S32.1). `r33_p
 
 The probe itself lost first-attempt AUC with the oriented relations (0.8134 to 0.8147 against 0.8163 to 0.8188 without a graph; undirected 0.8127 to 0.8173; Table S33.4b).
 
-# S33.12 Runs of release 19.0.0
+# S33.12 Runs of releases 19.0.0 and 20.0.0
 
 judge: 11, dec_dbe: 30, dec_s1: 18, bkc: 10, sim0: 15, repro: 2, pykt: 9 training runs in `runs_r33/` (95 in all; `jobs_r33*.txt`).
 
