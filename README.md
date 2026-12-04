@@ -9,7 +9,7 @@ Code, run files and analysis scripts for
 The study fixes a KC-level probe tracer, changes only the graph it receives and measures the graph against an empty-graph
 control that keeps every other parameter, a ladder of null graphs (uniform mixing, Erdős–Rényi, degree-preserving and
 unit-preserving rewiring), fixed random codes per KC and capacity controls, on ten public corpora, with a replication on two
-held-out corpora under an analysis plan written by the author before the runs (`kt/prereg/`). Release 5.0.0 adds the runs and analyses of the UMUAI revision:
+held-out corpora under an analysis plan written by the author before the runs (`kt/prereg/`). Release 20.0.0 adds `kt/src/r34_*.py` and `kt/results_r34/`: causal effects of meeting one KC before another in ASSISTments problem sets presented in random order (2009-10 non-skill-builder and 2012-13 releases, not redistributed), the edge term of a transition-built graph in causal units, and a split-half test of the logistic judges (Section 6.5, Table SC.11); it also adds the DBE-KT22 decision ladder on a second subsample and the GKT of pyKT over three seeds. Release 5.0.0 adds the runs and analyses of the UMUAI revision:
 a graph built from all training learners given to a tracer trained on 10% of them (transfer of structure), the null-graph
 ladder inside PDKT (graph in the training loss), three training seeds per subsample, a 500-interaction cap on two larger
 corpora, XES3G5M without multi-KC questions, simple first-attempt references (KC rate, PFA-style model) with pooled,
