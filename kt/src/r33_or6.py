@@ -153,7 +153,7 @@ def s7():
 
 def s12():
     n = {d: len(glob.glob(f'{REPO}/runs_r33/{d}/*__steps.json')) for d in ('judge', 'dec_dbe', 'dec_s1', 'bkc', 'sim0', 'repro', 'dbe_pred', 'pykt')}
-    return ('# S33.12 Runs of release 19.0.0\n\n' + ', '.join(f'{k}: {v}' for k, v in n.items() if v) + f' training runs in `runs_r33/` ({sum(n.values())} in all; `jobs_r33*.txt`).\n\n')
+    return ('# S33.12 Runs of releases 19.0.0 and 20.0.0\n\n' + ', '.join(f'{k}: {v}' for k, v in n.items() if v) + f' training runs in `runs_r33/` ({sum(n.values())} in all; `jobs_r33*.txt`).\n\n')
 
 
 if __name__ == '__main__':
