@@ -15,3 +15,17 @@ Model-free audit of a concept graph against a learner log. Scripts in `kt/src`:
 | `r35_tables.py` | builds every table of the article from `results_r35/*.json` |
 
 Results of every run are in `kt/results_r35/`. Typical cost on Junyi (385,766 training answers, 691 KCs): statistic 7.6 s, graph-level test with 500 rewirings 19.6 s, NG-Select 7.5 s, sequence null with 20 redraws about 3 min (one CPU core).
+
+# GraphAudit 2 (release 23, ESWA revision V4)
+
+| Script | What it does |
+|---|---|
+| `ga_core.py` | compiled Algorithm 1 (with mastery / comparison-group / grid / weight options), symmetric swap-and-triangle rewiring chain (uniform on the reachable class), Monte Carlo p-values, sequence null (Eq. 3), orientation tests ω (vs sequence null) and κ (Eq. 4, vs symmetric-dependence null, Algorithm 5), grouped jackknife, verdict rule |
+| `r37_exp.py` | power curves, corpus-matched controls, new negative controls (forget, slopes, bkt, sym), real audits (discovery/confirmation), sensitivity, POKS/IITA baselines, ASSISTments n*, sampler comparison |
+| `r37_online.py` | KSS world (EduSim learner), logs under graph gating, online study with 11 candidate graphs per world |
+| `r37_causal.py` | causal tier with training-only graphs, SE and MDE |
+| `r37_purity.py`, `r37_ngsel.py`, `r37_dberev.py` | edge purity, NG-Select BH vs BY, reversed DBE-KT22 relations |
+| `r37_tables.py`, `r37_build_tables.py` | aggregation; tables and figures of Manuscript V4 |
+| `ga_eq4_progress.py` | variant of Eq. (4) with progress covariates, tested and not used |
+
+Job lists: `kt/jobs_r37_*.txt` (run with `src/r37_runq.sh` / `src/r37_runq2.sh`). Results: `kt/results_r37/`. Data are rebuilt as in release 12+ (`prep_r20.py dbe`, `prep_junyi_lowmem.py`, simulated worlds, `r27_cmpc.py`, `r26_papfa.py`, `r28_bktgen.py`, `r29_bktcal.py`, `r30_orient_data.py`); the regenerated Junyi linear control has alpha_match = 2.22 (2.27 in release 12).
