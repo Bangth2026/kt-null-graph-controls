@@ -1,0 +1,216 @@
+r38_exp.py control dbe_kt22_c2t_a0 0.5 0
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 0
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 0
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 0
+r38_exp.py control dbe_kt22_c2l_a12 0.5 0
+r38_exp.py control dbe_kt22_bkc_free 0.5 0
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 0
+r38_exp.py control dbe_kt22_bkc_gated 0.5 0
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 0
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 0
+r38_exp.py control dbe_kt22_bkt_free 0.5 0
+r38_exp.py control dbe_kt22_bkt_gated 0.5 0
+r38_exp.py control junyi_c2t_a0 0.25 0
+r38_exp.py control junyi_c2t_a0p64 0.25 0
+r38_exp.py control junyi_c2t_a2p13 0.25 0
+r38_exp.py control junyi_cmpc_a0 0.25 0
+r38_exp.py control junyi_cmpc_a2p22 0.25 0
+r38_exp.py control junyi_cmpc_a6 0.25 0
+r38_exp.py control dbe_kt22_c2t_a0 0.5 1
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 1
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 1
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 1
+r38_exp.py control dbe_kt22_c2l_a12 0.5 1
+r38_exp.py control dbe_kt22_bkc_free 0.5 1
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 1
+r38_exp.py control dbe_kt22_bkc_gated 0.5 1
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 1
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 1
+r38_exp.py control dbe_kt22_bkt_free 0.5 1
+r38_exp.py control dbe_kt22_bkt_gated 0.5 1
+r38_exp.py control junyi_c2t_a0 0.25 1
+r38_exp.py control junyi_c2t_a0p64 0.25 1
+r38_exp.py control junyi_c2t_a2p13 0.25 1
+r38_exp.py control junyi_cmpc_a0 0.25 1
+r38_exp.py control junyi_cmpc_a2p22 0.25 1
+r38_exp.py control junyi_cmpc_a6 0.25 1
+r38_exp.py control dbe_kt22_c2t_a0 0.5 2
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 2
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 2
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 2
+r38_exp.py control dbe_kt22_c2l_a12 0.5 2
+r38_exp.py control dbe_kt22_bkc_free 0.5 2
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 2
+r38_exp.py control dbe_kt22_bkc_gated 0.5 2
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 2
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 2
+r38_exp.py control dbe_kt22_bkt_free 0.5 2
+r38_exp.py control dbe_kt22_bkt_gated 0.5 2
+r38_exp.py control junyi_c2t_a0 0.25 2
+r38_exp.py control junyi_c2t_a0p64 0.25 2
+r38_exp.py control junyi_c2t_a2p13 0.25 2
+r38_exp.py control junyi_cmpc_a0 0.25 2
+r38_exp.py control junyi_cmpc_a2p22 0.25 2
+r38_exp.py control junyi_cmpc_a6 0.25 2
+r38_exp.py control dbe_kt22_c2t_a0 0.5 3
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 3
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 3
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 3
+r38_exp.py control dbe_kt22_c2l_a12 0.5 3
+r38_exp.py control dbe_kt22_bkc_free 0.5 3
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 3
+r38_exp.py control dbe_kt22_bkc_gated 0.5 3
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 3
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 3
+r38_exp.py control dbe_kt22_bkt_free 0.5 3
+r38_exp.py control dbe_kt22_bkt_gated 0.5 3
+r38_exp.py control junyi_c2t_a0 0.25 3
+r38_exp.py control junyi_c2t_a0p64 0.25 3
+r38_exp.py control junyi_c2t_a2p13 0.25 3
+r38_exp.py control junyi_cmpc_a0 0.25 3
+r38_exp.py control junyi_cmpc_a2p22 0.25 3
+r38_exp.py control junyi_cmpc_a6 0.25 3
+r38_exp.py control dbe_kt22_c2t_a0 0.5 4
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 4
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 4
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 4
+r38_exp.py control dbe_kt22_c2l_a12 0.5 4
+r38_exp.py control dbe_kt22_bkc_free 0.5 4
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 4
+r38_exp.py control dbe_kt22_bkc_gated 0.5 4
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 4
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 4
+r38_exp.py control dbe_kt22_bkt_free 0.5 4
+r38_exp.py control dbe_kt22_bkt_gated 0.5 4
+r38_exp.py control junyi_c2t_a0 0.25 4
+r38_exp.py control junyi_c2t_a0p64 0.25 4
+r38_exp.py control junyi_c2t_a2p13 0.25 4
+r38_exp.py control junyi_cmpc_a0 0.25 4
+r38_exp.py control junyi_cmpc_a2p22 0.25 4
+r38_exp.py control junyi_cmpc_a6 0.25 4
+r38_exp.py control dbe_kt22_c2t_a0 0.5 5
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 5
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 5
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 5
+r38_exp.py control dbe_kt22_c2l_a12 0.5 5
+r38_exp.py control dbe_kt22_bkc_free 0.5 5
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 5
+r38_exp.py control dbe_kt22_bkc_gated 0.5 5
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 5
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 5
+r38_exp.py control dbe_kt22_bkt_free 0.5 5
+r38_exp.py control dbe_kt22_bkt_gated 0.5 5
+r38_exp.py control junyi_c2t_a0 0.25 5
+r38_exp.py control junyi_c2t_a0p64 0.25 5
+r38_exp.py control junyi_c2t_a2p13 0.25 5
+r38_exp.py control junyi_cmpc_a0 0.25 5
+r38_exp.py control junyi_cmpc_a2p22 0.25 5
+r38_exp.py control junyi_cmpc_a6 0.25 5
+r38_exp.py control dbe_kt22_c2t_a0 0.5 6
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 6
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 6
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 6
+r38_exp.py control dbe_kt22_c2l_a12 0.5 6
+r38_exp.py control dbe_kt22_bkc_free 0.5 6
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 6
+r38_exp.py control dbe_kt22_bkc_gated 0.5 6
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 6
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 6
+r38_exp.py control dbe_kt22_bkt_free 0.5 6
+r38_exp.py control dbe_kt22_bkt_gated 0.5 6
+r38_exp.py control junyi_c2t_a0 0.25 6
+r38_exp.py control junyi_c2t_a0p64 0.25 6
+r38_exp.py control junyi_c2t_a2p13 0.25 6
+r38_exp.py control junyi_cmpc_a0 0.25 6
+r38_exp.py control junyi_cmpc_a2p22 0.25 6
+r38_exp.py control junyi_cmpc_a6 0.25 6
+r38_exp.py control dbe_kt22_c2t_a0 0.5 7
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 7
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 7
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 7
+r38_exp.py control dbe_kt22_c2l_a12 0.5 7
+r38_exp.py control dbe_kt22_bkc_free 0.5 7
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 7
+r38_exp.py control dbe_kt22_bkc_gated 0.5 7
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 7
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 7
+r38_exp.py control dbe_kt22_bkt_free 0.5 7
+r38_exp.py control dbe_kt22_bkt_gated 0.5 7
+r38_exp.py control junyi_c2t_a0 0.25 7
+r38_exp.py control junyi_c2t_a0p64 0.25 7
+r38_exp.py control junyi_c2t_a2p13 0.25 7
+r38_exp.py control junyi_cmpc_a0 0.25 7
+r38_exp.py control junyi_cmpc_a2p22 0.25 7
+r38_exp.py control junyi_cmpc_a6 0.25 7
+r38_exp.py control dbe_kt22_c2t_a0 0.5 8
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 8
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 8
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 8
+r38_exp.py control dbe_kt22_c2l_a12 0.5 8
+r38_exp.py control dbe_kt22_bkc_free 0.5 8
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 8
+r38_exp.py control dbe_kt22_bkc_gated 0.5 8
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 8
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 8
+r38_exp.py control dbe_kt22_bkt_free 0.5 8
+r38_exp.py control dbe_kt22_bkt_gated 0.5 8
+r38_exp.py control junyi_c2t_a0 0.25 8
+r38_exp.py control junyi_c2t_a0p64 0.25 8
+r38_exp.py control junyi_c2t_a2p13 0.25 8
+r38_exp.py control junyi_cmpc_a0 0.25 8
+r38_exp.py control junyi_cmpc_a2p22 0.25 8
+r38_exp.py control junyi_cmpc_a6 0.25 8
+r38_exp.py control dbe_kt22_c2t_a0 0.5 9
+r38_exp.py control dbe_kt22_c2t_a0p3 0.5 9
+r38_exp.py control dbe_kt22_c2t_a7p44 0.5 9
+r38_exp.py control dbe_kt22_c2l_a0p87 0.5 9
+r38_exp.py control dbe_kt22_c2l_a12 0.5 9
+r38_exp.py control dbe_kt22_bkc_free 0.5 9
+r38_exp.py control dbe_kt22_bkc_learnonly 0.5 9
+r38_exp.py control dbe_kt22_bkc_gated 0.5 9
+r38_exp.py control dbe_kt22_bkc_freerev 0.5 9
+r38_exp.py control dbe_kt22_bkc_freernd 0.5 9
+r38_exp.py control dbe_kt22_bkt_free 0.5 9
+r38_exp.py control dbe_kt22_bkt_gated 0.5 9
+r38_exp.py control junyi_c2t_a0 0.25 9
+r38_exp.py control junyi_c2t_a0p64 0.25 9
+r38_exp.py control junyi_c2t_a2p13 0.25 9
+r38_exp.py control junyi_cmpc_a0 0.25 9
+r38_exp.py control junyi_cmpc_a2p22 0.25 9
+r38_exp.py control junyi_cmpc_a6 0.25 9
+r38_causal.py a12
+r38_exp.py sens dbe_kt22 two
+r38_exp.py sens dbe_kt22 bkt
+r38_exp.py sens dbe_kt22 split
+r38_exp.py sens dbe_kt22 grid5x4
+r38_exp.py sens dbe_kt22 grid20x6
+r38_exp.py sens dbe_kt22 w10
+r38_exp.py sens dbe_kt22 w20
+r38_exp.py sens a09sb two
+r38_exp.py sens a09sb bkt
+r38_exp.py sens a09sb split
+r38_exp.py sens a09sb grid5x4
+r38_exp.py sens a09sb grid20x6
+r38_exp.py sens a09sb w10
+r38_exp.py sens a09sb w20
+r38_exp.py sens junyi two
+r38_exp.py sens junyi bkt
+r38_exp.py sens junyi split
+r38_exp.py sens junyi grid5x4
+r38_exp.py sens junyi grid20x6
+r38_exp.py sens junyi w10
+r38_exp.py sens junyi w20
+r38_exp.py sens a09 two
+r38_exp.py sens a09 bkt
+r38_exp.py sens a09 split
+r38_exp.py sens a09 grid5x4
+r38_exp.py sens a09 grid20x6
+r38_exp.py sens a09 w10
+r38_exp.py sens a09 w20
+r38_exp.py sens a12 two
+r38_exp.py sens a12 bkt
+r38_exp.py sens a12 split
+r38_exp.py sens a12 grid5x4
+r38_exp.py sens a12 grid20x6
+r38_exp.py sens a12 w10
+r38_exp.py sens a12 w20

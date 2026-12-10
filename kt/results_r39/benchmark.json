@@ -1,0 +1,4783 @@
+{
+ "n_cases": 218,
+ "tables": {
+  "consequence": {
+   "all": {
+    "rewired": {
+     "tp": 44,
+     "fp": 56,
+     "fn": 9,
+     "tn": 109,
+     "n": 218,
+     "positives": 53,
+     "mcc": 0.42251176128870704,
+     "precision": 0.44,
+     "recall": 0.8301886792452831,
+     "fpr": 0.3393939393939394,
+     "mcc_ci": [
+      0.19424680445273512,
+      0.6277730772134642
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 53,
+      "other_only_right": 19,
+      "p_mcnemar": 7.555811484431396e-05,
+      "mcc_diff_ci": [
+       -0.09366052813828818,
+       0.3910512377142099
+      ]
+     }
+    },
+    "+ sequence null": {
+     "tp": 44,
+     "fp": 40,
+     "fn": 9,
+     "tn": 125,
+     "n": 218,
+     "positives": 53,
+     "mcc": 0.5180732514399015,
+     "precision": 0.5238095238095238,
+     "recall": 0.8301886792452831,
+     "fpr": 0.24242424242424243,
+     "mcc_ci": [
+      0.30270967017299727,
+      0.7263047151419869
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 37,
+      "other_only_right": 19,
+      "p_mcnemar": 0.022241389472860112,
+      "mcc_diff_ci": [
+       -0.17482980093091055,
+       0.2855559681019938
+      ]
+     }
+    },
+    "+ omega (V5 rule)": {
+     "tp": 33,
+     "fp": 8,
+     "fn": 20,
+     "tn": 157,
+     "n": 218,
+     "positives": 53,
+     "mcc": 0.6302774262931651,
+     "precision": 0.8048780487804879,
+     "recall": 0.6226415094339622,
+     "fpr": 0.048484848484848485,
+     "mcc_ci": [
+      0.4214730597094542,
+      0.8242177537874997
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 5,
+      "other_only_right": 8,
+      "p_mcnemar": 0.5810546875,
+      "mcc_diff_ci": [
+       -0.22236737299193116,
+       0.1184935621913958
+      ]
+     }
+    },
+    "+ kappa only": {
+     "tp": 31,
+     "fp": 8,
+     "fn": 22,
+     "tn": 157,
+     "n": 218,
+     "positives": 53,
+     "mcc": 0.6003806781418889,
+     "precision": 0.7948717948717948,
+     "recall": 0.5849056603773585,
+     "fpr": 0.048484848484848485,
+     "mcc_ci": [
+      0.3645886858006026,
+      0.7991937172456975
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 5,
+      "other_only_right": 6,
+      "p_mcnemar": 1.0,
+      "mcc_diff_ci": [
+       -0.13201772084595678,
+       0.0921518022920348
+      ]
+     }
+    },
+    "GraphAudit": {
+     "tp": 25,
+     "fp": 3,
+     "fn": 28,
+     "tn": 162,
+     "n": 218,
+     "positives": 53,
+     "mcc": 0.5814561746995627,
+     "precision": 0.8928571428571429,
+     "recall": 0.4716981132075472,
+     "fpr": 0.01818181818181818,
+     "mcc_ci": [
+      0.3637387186944315,
+      0.7842771145918839
+     ]
+    }
+   },
+   "online": {
+    "rewired": {
+     "tp": 19,
+     "fp": 17,
+     "fn": 9,
+     "tn": 10,
+     "n": 55,
+     "positives": 28,
+     "mcc": 0.05145324569418078,
+     "precision": 0.5277777777777778,
+     "recall": 0.6785714285714286,
+     "fpr": 0.6296296296296297
+    },
+    "+ sequence null": {
+     "tp": 19,
+     "fp": 17,
+     "fn": 9,
+     "tn": 10,
+     "n": 55,
+     "positives": 28,
+     "mcc": 0.05145324569418078,
+     "precision": 0.5277777777777778,
+     "recall": 0.6785714285714286,
+     "fpr": 0.6296296296296297
+    },
+    "+ omega (V5 rule)": {
+     "tp": 16,
+     "fp": 4,
+     "fn": 12,
+     "tn": 23,
+     "n": 55,
+     "positives": 28,
+     "mcc": 0.439885919382572,
+     "precision": 0.8,
+     "recall": 0.5714285714285714,
+     "fpr": 0.14814814814814814
+    },
+    "+ kappa only": {
+     "tp": 9,
+     "fp": 4,
+     "fn": 19,
+     "tn": 23,
+     "n": 55,
+     "positives": 28,
+     "mcc": 0.20389852145319132,
+     "precision": 0.6923076923076923,
+     "recall": 0.32142857142857145,
+     "fpr": 0.14814814814814814
+    },
+    "GraphAudit": {
+     "tp": 9,
+     "fp": 3,
+     "fn": 19,
+     "tn": 24,
+     "n": 55,
+     "positives": 28,
+     "mcc": 0.2545724344860371,
+     "precision": 0.75,
+     "recall": 0.32142857142857145,
+     "fpr": 0.1111111111111111
+    }
+   },
+   "real sequences": {
+    "rewired": {
+     "tp": 25,
+     "fp": 39,
+     "fn": 0,
+     "tn": 99,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.5293684711624499,
+     "precision": 0.390625,
+     "recall": 1.0,
+     "fpr": 0.2826086956521739
+    },
+    "+ sequence null": {
+     "tp": 25,
+     "fp": 23,
+     "fn": 0,
+     "tn": 115,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.6588078458684123,
+     "precision": 0.5208333333333334,
+     "recall": 1.0,
+     "fpr": 0.16666666666666666
+    },
+    "+ omega (V5 rule)": {
+     "tp": 17,
+     "fp": 4,
+     "fn": 8,
+     "tn": 134,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.7002391444341951,
+     "precision": 0.8095238095238095,
+     "recall": 0.68,
+     "fpr": 0.028985507246376812
+    },
+    "+ kappa only": {
+     "tp": 22,
+     "fp": 4,
+     "fn": 3,
+     "tn": 134,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.8375284068735961,
+     "precision": 0.8461538461538461,
+     "recall": 0.88,
+     "fpr": 0.028985507246376812
+    },
+    "GraphAudit": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 9,
+     "tn": 138,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.7751234266428878,
+     "precision": 1.0,
+     "recall": 0.64,
+     "fpr": 0.0
+    }
+   }
+  },
+  "link": {
+   "all": {
+    "rewired": {
+     "tp": 42,
+     "fp": 58,
+     "fn": 1,
+     "tn": 117,
+     "n": 218,
+     "positives": 43,
+     "mcc": 0.5153288093484271,
+     "precision": 0.42,
+     "recall": 0.9767441860465116,
+     "fpr": 0.3314285714285714,
+     "mcc_ci": [
+      0.3624127212286467,
+      0.6740373540822124
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 54,
+      "other_only_right": 18,
+      "p_mcnemar": 2.568720337924735e-05,
+      "mcc_diff_ci": [
+       -0.1291279054974989,
+       0.36450546699833336
+      ]
+     }
+    },
+    "+ sequence null": {
+     "tp": 42,
+     "fp": 42,
+     "fn": 1,
+     "tn": 133,
+     "n": 218,
+     "positives": 43,
+     "mcc": 0.602390240693365,
+     "precision": 0.5,
+     "recall": 0.9767441860465116,
+     "fpr": 0.24,
+     "mcc_ci": [
+      0.45943873762312143,
+      0.7608500208128249
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 38,
+      "other_only_right": 18,
+      "p_mcnemar": 0.010454818321892184,
+      "mcc_diff_ci": [
+       -0.2027884850172887,
+       0.2660631130262499
+      ]
+     }
+    },
+    "+ omega (V5 rule)": {
+     "tp": 31,
+     "fp": 10,
+     "fn": 12,
+     "tn": 165,
+     "n": 218,
+     "positives": 43,
+     "mcc": 0.6759330452281769,
+     "precision": 0.7560975609756098,
+     "recall": 0.7209302325581395,
+     "fpr": 0.05714285714285714,
+     "mcc_ci": [
+      0.4886490702525383,
+      0.8326417471239412
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 6,
+      "other_only_right": 7,
+      "p_mcnemar": 1.0,
+      "mcc_diff_ci": [
+       -0.22760179583713472,
+       0.1303168186848615
+      ]
+     }
+    },
+    "+ kappa only": {
+     "tp": 30,
+     "fp": 9,
+     "fn": 13,
+     "tn": 166,
+     "n": 218,
+     "positives": 43,
+     "mcc": 0.6709531535027492,
+     "precision": 0.7692307692307693,
+     "recall": 0.6976744186046512,
+     "fpr": 0.05142857142857143,
+     "mcc_ci": [
+      0.44279975433174495,
+      0.8526221655286871
+     ],
+     "vs_graphaudit": {
+      "graphaudit_only_right": 5,
+      "other_only_right": 6,
+      "p_mcnemar": 1.0,
+      "mcc_diff_ci": [
+       -0.15016000296069687,
+       0.08930940186442667
+      ]
+     }
+    },
+    "GraphAudit": {
+     "tp": 24,
+     "fp": 4,
+     "fn": 19,
+     "tn": 171,
+     "n": 218,
+     "positives": 43,
+     "mcc": 0.6366201690782867,
+     "precision": 0.8571428571428571,
+     "recall": 0.5581395348837209,
+     "fpr": 0.022857142857142857,
+     "mcc_ci": [
+      0.4160292624772903,
+      0.8213453700085135
+     ]
+    }
+   },
+   "online": {
+    "rewired": {
+     "tp": 17,
+     "fp": 19,
+     "fn": 1,
+     "tn": 18,
+     "n": 55,
+     "positives": 18,
+     "mcc": 0.4252229844638468,
+     "precision": 0.4722222222222222,
+     "recall": 0.9444444444444444,
+     "fpr": 0.5135135135135135
+    },
+    "+ sequence null": {
+     "tp": 17,
+     "fp": 19,
+     "fn": 1,
+     "tn": 18,
+     "n": 55,
+     "positives": 18,
+     "mcc": 0.4252229844638468,
+     "precision": 0.4722222222222222,
+     "recall": 0.9444444444444444,
+     "fpr": 0.5135135135135135
+    },
+    "+ omega (V5 rule)": {
+     "tp": 14,
+     "fp": 6,
+     "fn": 4,
+     "tn": 31,
+     "n": 55,
+     "positives": 18,
+     "mcc": 0.600478859390454,
+     "precision": 0.7,
+     "recall": 0.7777777777777778,
+     "fpr": 0.16216216216216217
+    },
+    "+ kappa only": {
+     "tp": 8,
+     "fp": 5,
+     "fn": 10,
+     "tn": 32,
+     "n": 55,
+     "positives": 18,
+     "mcc": 0.341612524212911,
+     "precision": 0.6153846153846154,
+     "recall": 0.4444444444444444,
+     "fpr": 0.13513513513513514
+    },
+    "GraphAudit": {
+     "tp": 8,
+     "fp": 4,
+     "fn": 10,
+     "tn": 33,
+     "n": 55,
+     "positives": 18,
+     "mcc": 0.3821079318567817,
+     "precision": 0.6666666666666666,
+     "recall": 0.4444444444444444,
+     "fpr": 0.10810810810810811
+    }
+   },
+   "real sequences": {
+    "rewired": {
+     "tp": 25,
+     "fp": 39,
+     "fn": 0,
+     "tn": 99,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.5293684711624499,
+     "precision": 0.390625,
+     "recall": 1.0,
+     "fpr": 0.2826086956521739
+    },
+    "+ sequence null": {
+     "tp": 25,
+     "fp": 23,
+     "fn": 0,
+     "tn": 115,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.6588078458684123,
+     "precision": 0.5208333333333334,
+     "recall": 1.0,
+     "fpr": 0.16666666666666666
+    },
+    "+ omega (V5 rule)": {
+     "tp": 17,
+     "fp": 4,
+     "fn": 8,
+     "tn": 134,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.7002391444341951,
+     "precision": 0.8095238095238095,
+     "recall": 0.68,
+     "fpr": 0.028985507246376812
+    },
+    "+ kappa only": {
+     "tp": 22,
+     "fp": 4,
+     "fn": 3,
+     "tn": 134,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.8375284068735961,
+     "precision": 0.8461538461538461,
+     "recall": 0.88,
+     "fpr": 0.028985507246376812
+    },
+    "GraphAudit": {
+     "tp": 16,
+     "fp": 0,
+     "fn": 9,
+     "tn": 138,
+     "n": 163,
+     "positives": 25,
+     "mcc": 0.7751234266428878,
+     "precision": 1.0,
+     "recall": 0.64,
+     "fpr": 0.0
+    }
+   }
+  }
+ },
+ "by_family": {
+  "online": {
+   "rewired": {
+    "tp": 17,
+    "fp": 19,
+    "fn": 1,
+    "tn": 18
+   },
+   "+ sequence null": {
+    "tp": 17,
+    "fp": 19,
+    "fn": 1,
+    "tn": 18
+   },
+   "+ omega (V5 rule)": {
+    "tp": 14,
+    "fp": 6,
+    "fn": 4,
+    "tn": 31
+   },
+   "+ kappa only": {
+    "tp": 8,
+    "fp": 5,
+    "fn": 10,
+    "tn": 32
+   },
+   "GraphAudit": {
+    "tp": 8,
+    "fp": 4,
+    "fn": 10,
+    "tn": 33
+   }
+  },
+  "control": {
+   "rewired": {
+    "tp": 25,
+    "fp": 15,
+    "fn": 0,
+    "tn": 54
+   },
+   "+ sequence null": {
+    "tp": 25,
+    "fp": 15,
+    "fn": 0,
+    "tn": 54
+   },
+   "+ omega (V5 rule)": {
+    "tp": 17,
+    "fp": 4,
+    "fn": 8,
+    "tn": 65
+   },
+   "+ kappa only": {
+    "tp": 22,
+    "fp": 0,
+    "fn": 3,
+    "tn": 69
+   },
+   "GraphAudit": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 9,
+    "tn": 69
+   }
+  },
+  "transition": {
+   "rewired": {
+    "tp": 0,
+    "fp": 24,
+    "fn": 0,
+    "tn": 45
+   },
+   "+ sequence null": {
+    "tp": 0,
+    "fp": 8,
+    "fn": 0,
+    "tn": 61
+   },
+   "+ omega (V5 rule)": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 69
+   },
+   "+ kappa only": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 0,
+    "tn": 65
+   },
+   "GraphAudit": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 69
+   }
+  }
+ },
+ "wrong_deployments": {
+  "rewired": [
+   "online:sim_dbe:reversed",
+   "online:sim_dbe:random_orientation",
+   "online:sim_dbe:drop50",
+   "online:sim_dbe:flip20",
+   "online:sim_dbe:flip50",
+   "online:sim_dbe_mix:reversed",
+   "online:sim_dbe_mix:random_orientation",
+   "online:sim_dbe_mix:drop50",
+   "online:sim_dbe_mix:flip20",
+   "online:sim_dbe_mix:flip50",
+   "online:sim_pfa_mix:reversed",
+   "online:sim_pfa_mix:random_orientation",
+   "online:sim_pfa_mix:add50",
+   "online:sim_pfa_mix:flip50",
+   "online:sim_pfa_mix0:reversed",
+   "online:sim_pfa_mix0:random_orientation",
+   "online:sim_pfa_mix0:add20",
+   "online:sim_pfa_mix0:add50",
+   "online:sim_pfa_mix0:flip50",
+   "control:dbe_kt22_bkc_free:transition:pair0",
+   "control:dbe_kt22_bkc_freerev:transition:pair0",
+   "control:dbe_kt22_bkc_freernd:transition:pair0",
+   "control:dbe_kt22_bkt_free:planted:pair0",
+   "control:dbe_kt22_bkt_free:transition:pair0",
+   "control:dbe_kt22_bkt_free:planted:pair1",
+   "control:dbe_kt22_bkt_free:transition:pair1",
+   "control:dbe_kt22_bkt_free:planted:pair2",
+   "control:dbe_kt22_bkt_free:transition:pair2",
+   "control:dbe_kt22_bkt_free:planted:pair3",
+   "control:dbe_kt22_bkt_free:transition:pair3",
+   "control:dbe_kt22_bkt_free:planted:pair4",
+   "control:dbe_kt22_bkt_free:transition:pair4",
+   "control:junyi_c2t_a0:transition:pair2",
+   "control:junyi_cmpc_a0:transition:pair1",
+   "control:neg_forget_dbe_kt22:transition:pair4",
+   "control:neg_forget_junyi:transition:pair0",
+   "control:neg_forget_junyi:transition:pair2",
+   "control:neg_slopes_dbe_kt22:transition:pair1",
+   "control:neg_slopes_dbe_kt22:transition:pair4",
+   "control:neg_slopes_junyi:transition:pair1",
+   "control:neg_slopes_junyi:transition:pair2",
+   "control:neg_sym_dbe_kt22:relations:pair0",
+   "control:neg_sym_dbe_kt22:transition:pair0",
+   "control:neg_sym_dbe_kt22:relations:pair1",
+   "control:neg_sym_dbe_kt22:relations:pair2",
+   "control:neg_sym_dbe_kt22:relations:pair3",
+   "control:neg_sym_dbe_kt22:relations:pair4",
+   "control:neg_sym_dbe_kt22:transition:pair4",
+   "control:neg_sym_junyi:map:pair0",
+   "control:neg_sym_junyi:transition:pair0",
+   "control:neg_sym_junyi:map:pair1",
+   "control:neg_sym_junyi:transition:pair1",
+   "control:neg_sym_junyi:map:pair2",
+   "control:neg_sym_junyi:transition:pair2",
+   "control:neg_sym_junyi:map:pair3",
+   "control:neg_sym_junyi:transition:pair3",
+   "control:neg_sym_junyi:map:pair4",
+   "control:neg_sym_junyi:transition:pair4"
+  ],
+  "+ sequence null": [
+   "online:sim_dbe:reversed",
+   "online:sim_dbe:random_orientation",
+   "online:sim_dbe:drop50",
+   "online:sim_dbe:flip20",
+   "online:sim_dbe:flip50",
+   "online:sim_dbe_mix:reversed",
+   "online:sim_dbe_mix:random_orientation",
+   "online:sim_dbe_mix:drop50",
+   "online:sim_dbe_mix:flip20",
+   "online:sim_dbe_mix:flip50",
+   "online:sim_pfa_mix:reversed",
+   "online:sim_pfa_mix:random_orientation",
+   "online:sim_pfa_mix:add50",
+   "online:sim_pfa_mix:flip50",
+   "online:sim_pfa_mix0:reversed",
+   "online:sim_pfa_mix0:random_orientation",
+   "online:sim_pfa_mix0:add20",
+   "online:sim_pfa_mix0:add50",
+   "online:sim_pfa_mix0:flip50",
+   "control:dbe_kt22_bkc_free:transition:pair0",
+   "control:dbe_kt22_bkc_freerev:transition:pair0",
+   "control:dbe_kt22_bkc_freernd:transition:pair0",
+   "control:dbe_kt22_bkt_free:planted:pair0",
+   "control:dbe_kt22_bkt_free:planted:pair1",
+   "control:dbe_kt22_bkt_free:transition:pair1",
+   "control:dbe_kt22_bkt_free:planted:pair2",
+   "control:dbe_kt22_bkt_free:planted:pair3",
+   "control:dbe_kt22_bkt_free:planted:pair4",
+   "control:dbe_kt22_bkt_free:transition:pair4",
+   "control:junyi_c2t_a0:transition:pair2",
+   "control:neg_sym_dbe_kt22:relations:pair0",
+   "control:neg_sym_dbe_kt22:transition:pair0",
+   "control:neg_sym_dbe_kt22:relations:pair1",
+   "control:neg_sym_dbe_kt22:relations:pair2",
+   "control:neg_sym_dbe_kt22:relations:pair3",
+   "control:neg_sym_dbe_kt22:relations:pair4",
+   "control:neg_sym_dbe_kt22:transition:pair4",
+   "control:neg_sym_junyi:map:pair0",
+   "control:neg_sym_junyi:map:pair1",
+   "control:neg_sym_junyi:map:pair2",
+   "control:neg_sym_junyi:map:pair3",
+   "control:neg_sym_junyi:map:pair4"
+  ],
+  "+ omega (V5 rule)": [
+   "online:sim_dbe:drop50",
+   "online:sim_dbe_mix:drop50",
+   "online:sim_dbe_mix:flip20",
+   "online:sim_pfa_mix:add50",
+   "online:sim_pfa_mix0:add20",
+   "online:sim_pfa_mix0:add50",
+   "control:neg_sym_dbe_kt22:relations:pair0",
+   "control:neg_sym_dbe_kt22:relations:pair2",
+   "control:neg_sym_dbe_kt22:relations:pair3",
+   "control:neg_sym_dbe_kt22:relations:pair4"
+  ],
+  "+ kappa only": [
+   "online:sim_dbe:drop50",
+   "online:sim_dbe:flip20",
+   "online:sim_pfa_mix:add50",
+   "online:sim_pfa_mix0:add20",
+   "online:sim_pfa_mix0:add50",
+   "control:dbe_kt22_bkc_free:transition:pair0",
+   "control:dbe_kt22_bkc_freerev:transition:pair0",
+   "control:dbe_kt22_bkc_freernd:transition:pair0",
+   "control:junyi_c2t_a0:transition:pair2"
+  ],
+  "GraphAudit": [
+   "online:sim_dbe:drop50",
+   "online:sim_pfa_mix:add50",
+   "online:sim_pfa_mix0:add20",
+   "online:sim_pfa_mix0:add50"
+  ]
+ },
+ "missed": {
+  "rewired": [
+   "online:sim_kss:true"
+  ],
+  "+ sequence null": [
+   "online:sim_kss:true"
+  ],
+  "+ omega (V5 rule)": [
+   "online:sim_pfa_mix0:drop20",
+   "online:sim_pfa_mix0:drop50",
+   "online:sim_pfa_mix0:flip20",
+   "online:sim_kss:true",
+   "control:dbe_kt22_bkc_gated:planted:pair2",
+   "control:dbe_kt22_c2l_a12:planted:pair0",
+   "control:dbe_kt22_c2l_a12:planted:pair2",
+   "control:dbe_kt22_c2l_a12:planted:pair3",
+   "control:dbe_kt22_c2t_a7p44:planted:pair0",
+   "control:dbe_kt22_c2t_a7p44:planted:pair1",
+   "control:dbe_kt22_c2t_a7p44:planted:pair4",
+   "control:junyi_c2t_a2p13:planted:pair2"
+  ],
+  "+ kappa only": [
+   "online:sim_dbe_mix:true",
+   "online:sim_pfa_mix:true",
+   "online:sim_pfa_mix:drop20",
+   "online:sim_pfa_mix:drop50",
+   "online:sim_pfa_mix:flip20",
+   "online:sim_pfa_mix0:true",
+   "online:sim_pfa_mix0:drop20",
+   "online:sim_pfa_mix0:drop50",
+   "online:sim_pfa_mix0:flip20",
+   "online:sim_kss:true",
+   "control:dbe_kt22_bkt_gated:planted:pair2",
+   "control:dbe_kt22_c2t_a7p44:planted:pair0",
+   "control:dbe_kt22_c2t_a7p44:planted:pair1"
+  ],
+  "GraphAudit": [
+   "online:sim_dbe_mix:true",
+   "online:sim_pfa_mix:true",
+   "online:sim_pfa_mix:drop20",
+   "online:sim_pfa_mix:drop50",
+   "online:sim_pfa_mix:flip20",
+   "online:sim_pfa_mix0:true",
+   "online:sim_pfa_mix0:drop20",
+   "online:sim_pfa_mix0:drop50",
+   "online:sim_pfa_mix0:flip20",
+   "online:sim_kss:true",
+   "control:dbe_kt22_bkc_gated:planted:pair2",
+   "control:dbe_kt22_bkt_gated:planted:pair2",
+   "control:dbe_kt22_c2l_a12:planted:pair0",
+   "control:dbe_kt22_c2l_a12:planted:pair2",
+   "control:dbe_kt22_c2l_a12:planted:pair3",
+   "control:dbe_kt22_c2t_a7p44:planted:pair0",
+   "control:dbe_kt22_c2t_a7p44:planted:pair1",
+   "control:dbe_kt22_c2t_a7p44:planted:pair4",
+   "control:junyi_c2t_a2p13:planted:pair2"
+  ]
+ },
+ "cases": [
+  {
+   "id": "online:sim_dbe:true",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": true,
+   "effect": 0.89,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe:reversed",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": false,
+   "link": false,
+   "effect": -0.7515,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe:random_orientation",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": false,
+   "link": false,
+   "effect": -0.404,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe:transition",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": false,
+   "link": false,
+   "effect": -1.208,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe:rewired",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": false,
+   "effect": 0.3865,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe:drop20",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": true,
+   "effect": 0.5465,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe:drop50",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": false,
+   "effect": 0.177,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe:add20",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": true,
+   "effect": 1.45,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe:add50",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": true,
+   "link": true,
+   "effect": 1.8635,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe:flip20",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": false,
+   "link": false,
+   "effect": 0.06,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe:flip50",
+   "family": "online",
+   "cluster": "sim_dbe",
+   "consequence": false,
+   "link": false,
+   "effect": -0.5435,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:true",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 0.905,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:reversed",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -0.8115,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:random_orientation",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -0.4195,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:transition",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": false,
+   "link": false,
+   "effect": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:rewired",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": false,
+   "effect": 0.4495,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:drop20",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 0.5895,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:drop50",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": false,
+   "effect": 0.1165,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:add20",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 1.3205,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:add50",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 1.6875,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:flip20",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": false,
+   "link": false,
+   "effect": 0.025,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_dbe_mix:flip50",
+   "family": "online",
+   "cluster": "sim_dbe_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -0.6,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:true",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 2.151,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:reversed",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -3.3935,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:random_orientation",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -2.8215,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:transition",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:rewired",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -1.296,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:drop20",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 1.7225,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:drop50",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 0.358,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:add20",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 0.331,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:add50",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -2.36,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:flip20",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": true,
+   "link": true,
+   "effect": 1.4225,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix:flip50",
+   "family": "online",
+   "cluster": "sim_pfa_mix",
+   "consequence": false,
+   "link": false,
+   "effect": -1.8955,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:true",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": true,
+   "link": true,
+   "effect": 1.3725,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:reversed",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -2.8565,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:random_orientation",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -2.2135,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:transition",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:rewired",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -1.58,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:drop20",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": true,
+   "link": true,
+   "effect": 1.18,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:drop50",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": true,
+   "link": true,
+   "effect": 0.1755,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:add20",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -0.372,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:add50",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -3.038,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:flip20",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": true,
+   "link": true,
+   "effect": 1.045,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_pfa_mix0:flip50",
+   "family": "online",
+   "cluster": "sim_pfa_mix0",
+   "consequence": false,
+   "link": false,
+   "effect": -1.5915,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:true",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": true,
+   "effect": 9.9295,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:reversed",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": false,
+   "link": false,
+   "effect": -5.1645,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:random_orientation",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": false,
+   "link": false,
+   "effect": -3.7755,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:transition",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": false,
+   "link": false,
+   "effect": -0.0005,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:rewired",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 8.7715,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:drop20",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 7.484,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:drop50",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 3.3275,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:add20",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 7.722,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:add50",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 8.638,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:flip20",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": true,
+   "link": false,
+   "effect": 3.1155,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "online:sim_kss:flip50",
+   "family": "online",
+   "cluster": "sim_kss",
+   "consequence": false,
+   "link": false,
+   "effect": -2.0575,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:transition:pair0",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:transition:pair1",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:transition:pair2",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:transition:pair3",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_free:transition:pair4",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:transition:pair0",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:transition:pair1",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:transition:pair2",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:transition:pair3",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freerev:transition:pair4",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freerev",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:transition:pair0",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:transition:pair1",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:transition:pair2",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:transition:pair3",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_freernd:transition:pair4",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkc_freernd",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_gated:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_gated:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_gated:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_gated:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkc_gated:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkc_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:transition:pair0",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:transition:pair1",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:transition:pair2",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:transition:pair3",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_free:transition:pair4",
+   "family": "transition",
+   "cluster": "dbe_kt22_bkt_free",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_gated:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_gated:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_gated:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_gated:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_bkt_gated:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_bkt_gated",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2l_a12:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_c2l_a12",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2l_a12:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_c2l_a12",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2l_a12:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_c2l_a12",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2l_a12:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_c2l_a12",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2l_a12:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_c2l_a12",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:transition:pair0",
+   "family": "transition",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:transition:pair1",
+   "family": "transition",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:transition:pair2",
+   "family": "transition",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:transition:pair3",
+   "family": "transition",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a0:transition:pair4",
+   "family": "transition",
+   "cluster": "dbe_kt22_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a7p44:planted:pair0",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a7p44",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a7p44:planted:pair1",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a7p44",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a7p44:planted:pair2",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a7p44",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a7p44:planted:pair3",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a7p44",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:dbe_kt22_c2t_a7p44:planted:pair4",
+   "family": "control",
+   "cluster": "dbe_kt22_c2t_a7p44",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:planted:pair0",
+   "family": "control",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:transition:pair0",
+   "family": "transition",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:planted:pair1",
+   "family": "control",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:transition:pair1",
+   "family": "transition",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:planted:pair2",
+   "family": "control",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a0:transition:pair2",
+   "family": "transition",
+   "cluster": "junyi_c2t_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a2p13:planted:pair0",
+   "family": "control",
+   "cluster": "junyi_c2t_a2p13",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a2p13:planted:pair1",
+   "family": "control",
+   "cluster": "junyi_c2t_a2p13",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:junyi_c2t_a2p13:planted:pair2",
+   "family": "control",
+   "cluster": "junyi_c2t_a2p13",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a0:planted:pair0",
+   "family": "control",
+   "cluster": "junyi_cmpc_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a0:transition:pair0",
+   "family": "transition",
+   "cluster": "junyi_cmpc_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a0:planted:pair1",
+   "family": "control",
+   "cluster": "junyi_cmpc_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a0:transition:pair1",
+   "family": "transition",
+   "cluster": "junyi_cmpc_a0",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a6:planted:pair0",
+   "family": "control",
+   "cluster": "junyi_cmpc_a6",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:junyi_cmpc_a6:planted:pair1",
+   "family": "control",
+   "cluster": "junyi_cmpc_a6",
+   "consequence": true,
+   "link": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:relations:pair0",
+   "family": "control",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:relations:pair1",
+   "family": "control",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:relations:pair2",
+   "family": "control",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:relations:pair3",
+   "family": "control",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:relations:pair4",
+   "family": "control",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_dbe_kt22:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_bkt_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:map:pair0",
+   "family": "control",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:map:pair1",
+   "family": "control",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:map:pair2",
+   "family": "control",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:map:pair3",
+   "family": "control",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:map:pair4",
+   "family": "control",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_bkt_junyi:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_bkt_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:relations:pair0",
+   "family": "control",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:relations:pair1",
+   "family": "control",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:relations:pair2",
+   "family": "control",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:relations:pair3",
+   "family": "control",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:relations:pair4",
+   "family": "control",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_dbe_kt22:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_forget_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:map:pair0",
+   "family": "control",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:map:pair1",
+   "family": "control",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:map:pair2",
+   "family": "control",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:map:pair3",
+   "family": "control",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_forget_junyi:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_forget_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:relations:pair0",
+   "family": "control",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:relations:pair1",
+   "family": "control",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:relations:pair2",
+   "family": "control",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:relations:pair3",
+   "family": "control",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:relations:pair4",
+   "family": "control",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_dbe_kt22:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_slopes_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:map:pair0",
+   "family": "control",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:map:pair1",
+   "family": "control",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:map:pair2",
+   "family": "control",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:map:pair3",
+   "family": "control",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:map:pair4",
+   "family": "control",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_slopes_junyi:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_slopes_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:relations:pair0",
+   "family": "control",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:relations:pair1",
+   "family": "control",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:relations:pair2",
+   "family": "control",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:relations:pair3",
+   "family": "control",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:relations:pair4",
+   "family": "control",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_dbe_kt22:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_sym_dbe_kt22",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:map:pair0",
+   "family": "control",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:transition:pair0",
+   "family": "transition",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:map:pair1",
+   "family": "control",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:transition:pair1",
+   "family": "transition",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:map:pair2",
+   "family": "control",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:transition:pair2",
+   "family": "transition",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:map:pair3",
+   "family": "control",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:transition:pair3",
+   "family": "transition",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:map:pair4",
+   "family": "control",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "control:neg_sym_junyi:transition:pair4",
+   "family": "transition",
+   "cluster": "neg_sym_junyi",
+   "consequence": false,
+   "link": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  }
+ ],
+ "threshold_sensitivity": {
+  "a=0.01:link": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 36,
+   "tn": 174,
+   "mcc": 0.3324371753544794
+  },
+  "a=0.01:link:rewired": {
+   "tp": 39,
+   "fp": 46,
+   "fn": 4,
+   "tn": 129,
+   "mcc": 0.525514234593076
+  },
+  "a=0.01:link:+ sequence null": {
+   "tp": 39,
+   "fp": 34,
+   "fn": 4,
+   "tn": 141,
+   "mcc": 0.6009095604143774
+  },
+  "a=0.01:link:+ omega (V5 rule)": {
+   "tp": 24,
+   "fp": 7,
+   "fn": 19,
+   "tn": 168,
+   "mcc": 0.5903347285120201
+  },
+  "a=0.01:link:+ kappa only": {
+   "tp": 7,
+   "fp": 4,
+   "fn": 36,
+   "tn": 171,
+   "mcc": 0.2543862327049311
+  },
+  "a=0.01:consequence": {
+   "tp": 7,
+   "fp": 1,
+   "fn": 46,
+   "tn": 164,
+   "mcc": 0.28750608889259577
+  },
+  "a=0.01:consequence:rewired": {
+   "tp": 41,
+   "fp": 44,
+   "fn": 12,
+   "tn": 121,
+   "mcc": 0.4458436043561195
+  },
+  "a=0.01:consequence:+ sequence null": {
+   "tp": 41,
+   "fp": 32,
+   "fn": 12,
+   "tn": 133,
+   "mcc": 0.5268620934000171
+  },
+  "a=0.01:consequence:+ omega (V5 rule)": {
+   "tp": 25,
+   "fp": 6,
+   "fn": 28,
+   "tn": 159,
+   "mcc": 0.5346890863570214
+  },
+  "a=0.01:consequence:+ kappa only": {
+   "tp": 7,
+   "fp": 4,
+   "fn": 46,
+   "tn": 161,
+   "mcc": 0.2113247045768129
+  },
+  "a=0.05:link": {
+   "tp": 24,
+   "fp": 4,
+   "fn": 19,
+   "tn": 171,
+   "mcc": 0.6366201690782867
+  },
+  "a=0.05:link:rewired": {
+   "tp": 42,
+   "fp": 58,
+   "fn": 1,
+   "tn": 117,
+   "mcc": 0.5153288093484271
+  },
+  "a=0.05:link:+ sequence null": {
+   "tp": 42,
+   "fp": 42,
+   "fn": 1,
+   "tn": 133,
+   "mcc": 0.602390240693365
+  },
+  "a=0.05:link:+ omega (V5 rule)": {
+   "tp": 31,
+   "fp": 10,
+   "fn": 12,
+   "tn": 165,
+   "mcc": 0.6759330452281769
+  },
+  "a=0.05:link:+ kappa only": {
+   "tp": 30,
+   "fp": 9,
+   "fn": 13,
+   "tn": 166,
+   "mcc": 0.6709531535027492
+  },
+  "a=0.05:consequence": {
+   "tp": 25,
+   "fp": 3,
+   "fn": 28,
+   "tn": 162,
+   "mcc": 0.5814561746995627
+  },
+  "a=0.05:consequence:rewired": {
+   "tp": 44,
+   "fp": 56,
+   "fn": 9,
+   "tn": 109,
+   "mcc": 0.42251176128870704
+  },
+  "a=0.05:consequence:+ sequence null": {
+   "tp": 44,
+   "fp": 40,
+   "fn": 9,
+   "tn": 125,
+   "mcc": 0.5180732514399015
+  },
+  "a=0.05:consequence:+ omega (V5 rule)": {
+   "tp": 33,
+   "fp": 8,
+   "fn": 20,
+   "tn": 157,
+   "mcc": 0.6302774262931651
+  },
+  "a=0.05:consequence:+ kappa only": {
+   "tp": 31,
+   "fp": 8,
+   "fn": 22,
+   "tn": 157,
+   "mcc": 0.6003806781418889
+  },
+  "a=0.1:link": {
+   "tp": 32,
+   "fp": 6,
+   "fn": 11,
+   "tn": 169,
+   "mcc": 0.744599226432923
+  },
+  "a=0.1:link:rewired": {
+   "tp": 42,
+   "fp": 71,
+   "fn": 1,
+   "tn": 104,
+   "mcc": 0.45475578269025857
+  },
+  "a=0.1:link:+ sequence null": {
+   "tp": 42,
+   "fp": 49,
+   "fn": 1,
+   "tn": 126,
+   "mcc": 0.5622170977660631
+  },
+  "a=0.1:link:+ omega (V5 rule)": {
+   "tp": 39,
+   "fp": 12,
+   "fn": 4,
+   "tn": 163,
+   "mcc": 0.788068469233869
+  },
+  "a=0.1:link:+ kappa only": {
+   "tp": 34,
+   "fp": 14,
+   "fn": 9,
+   "tn": 161,
+   "mcc": 0.682484931492664
+  },
+  "a=0.1:consequence": {
+   "tp": 33,
+   "fp": 5,
+   "fn": 20,
+   "tn": 160,
+   "mcc": 0.6697640024597985
+  },
+  "a=0.1:consequence:rewired": {
+   "tp": 45,
+   "fp": 68,
+   "fn": 8,
+   "tn": 97,
+   "mcc": 0.3751139881824014
+  },
+  "a=0.1:consequence:+ sequence null": {
+   "tp": 44,
+   "fp": 47,
+   "fn": 9,
+   "tn": 118,
+   "mcc": 0.4743783485852836
+  },
+  "a=0.1:consequence:+ omega (V5 rule)": {
+   "tp": 41,
+   "fp": 10,
+   "fn": 12,
+   "tn": 155,
+   "mcc": 0.7224590359985681
+  },
+  "a=0.1:consequence:+ kappa only": {
+   "tp": 35,
+   "fp": 13,
+   "fn": 18,
+   "tn": 152,
+   "mcc": 0.6020760747002444
+  }
+ },
+ "kst": {
+  "rows": [
+   {
+    "case": "dbe_kt22_bkc_free:planted:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkc_free:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkc_free:planted:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkc_free:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkc_free:planted:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkc_free:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkc_gated:planted:s0",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkc_gated:planted:s1",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkc_gated:planted:s2",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_bkt_free:planted:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkt_free:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkt_free:planted:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkt_free:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkt_free:planted:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_bkt_free:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:planted:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:planted:s1",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:planted:s2",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a0:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a7p44:planted:s0",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "dbe_kt22_c2t_a7p44:planted:s1",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "dbe_kt22_c2t_a7p44:planted:s2",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:planted:s0",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:transition:s0",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:planted:s1",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:transition:s1",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:planted:s2",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a0:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "junyi_c2t_a2p13:planted:s0",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "junyi_c2t_a2p13:planted:s1",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "junyi_c2t_a2p13:planted:s2",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:relations:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:relations:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:transition:s1",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:relations:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-bkt-dbe_kt22:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:relations:s0",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:relations:s1",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:relations:s2",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "negctl-sym-dbe_kt22:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:true:s0",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe:reversed:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:random_orientation:s0",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:true:s1",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe:reversed:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:random_orientation:s1",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:transition:s1",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:true:s2",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe:reversed:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:random_orientation:s2",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe:transition:s2",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:true:s0",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe_mix:reversed:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:random_orientation:s0",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:true:s1",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe_mix:reversed:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:random_orientation:s1",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:true:s2",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_dbe_mix:reversed:s2",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:random_orientation:s2",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_dbe_mix:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:true:s0",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_pfa_mix0:reversed:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:random_orientation:s0",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_pfa_mix0:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:true:s1",
+    "label": true,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:reversed:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:random_orientation:s1",
+    "label": false,
+    "poks": false,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:true:s2",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_pfa_mix0:reversed:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:random_orientation:s2",
+    "label": false,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix0:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:true:s0",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_pfa_mix:reversed:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:random_orientation:s0",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:transition:s0",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:true:s1",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:reversed:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:random_orientation:s1",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:transition:s1",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:true:s2",
+    "label": true,
+    "poks": true,
+    "iita": true,
+    "graphaudit": true
+   },
+   {
+    "case": "sim_pfa_mix:reversed:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:random_orientation:s2",
+    "label": false,
+    "poks": true,
+    "iita": false,
+    "graphaudit": false
+   },
+   {
+    "case": "sim_pfa_mix:transition:s2",
+    "label": false,
+    "poks": false,
+    "iita": false,
+    "graphaudit": false
+   }
+  ],
+  "summary": {
+   "poks": {
+    "tp": 14,
+    "fp": 21,
+    "fn": 7,
+    "tn": 51,
+    "mcc": 0.3236377285026343
+   },
+   "iita": {
+    "tp": 21,
+    "fp": 21,
+    "fn": 0,
+    "tn": 51,
+    "mcc": 0.5951190357119042
+   },
+   "graphaudit": {
+    "tp": 17,
+    "fp": 4,
+    "fn": 4,
+    "tn": 68,
+    "mcc": 0.753968253968254
+   }
+  }
+ }
+}

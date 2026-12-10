@@ -1,0 +1,6 @@
+r38_exp.py nstar sim_kss 1.0 0 match
+r38_exp.py nstar sim_kss 1.0 1 match
+r38_exp.py nstar sim_kss 1.0 2 match
+r38_exp.py nstar sim_kss 1.0 0 double
+r38_exp.py nstar sim_kss 1.0 1 double
+r38_exp.py nstar sim_kss 1.0 2 double

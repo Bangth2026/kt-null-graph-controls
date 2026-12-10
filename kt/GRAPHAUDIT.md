@@ -15,3 +15,25 @@ Model-free audit of a concept graph against a learner log. Scripts in `kt/src`:
 | `r35_tables.py` | builds every table of the article from `results_r35/*.json` |
 
 Results of every run are in `kt/results_r35/`. Typical cost on Junyi (385,766 training answers, 691 KCs): statistic 7.6 s, graph-level test with 500 rewirings 19.6 s, NG-Select 7.5 s, sequence null with 20 redraws about 3 min (one CPU core).
+
+# GraphAudit 2 (release 24, ESWA revision V4)
+
+| Script | What it does |
+|---|---|
+| `ga_core.py` | compiled Algorithm 1 (with mastery / comparison-group / grid / weight options), symmetric swap-and-triangle rewiring chain (uniform on the reachable class), Monte Carlo p-values, sequence null (Eq. 3), orientation tests ω (vs sequence null) and κ (Eq. 4, vs symmetric-dependence null, Algorithm 5), grouped jackknife, verdict rule |
+| `r38_exp.py` | power curves, corpus-matched controls, new negative controls (forget, slopes, bkt, sym), real audits (discovery/confirmation), sensitivity, POKS/IITA baselines, ASSISTments n*, sampler comparison |
+| `r38_online.py` | KSS world (EduSim learner), logs under graph gating, online study with 11 candidate graphs per world |
+| `r38_causal.py` | causal tier with training-only graphs, SE and MDE |
+| `r38_purity.py`, `r38_ngsel.py`, `r38_dberev.py` | edge purity, NG-Select BH vs BY, reversed DBE-KT22 relations |
+| `r38_tables.py`, `r38_build_tables.py` | aggregation; tables and figures of Manuscript V4 |
+| `ga_eq4_progress.py` | variant of Eq. (4) with progress covariates, tested and not used |
+
+Job lists: `kt/jobs_r38_*.txt` (run with `src/r38_runq.sh` / `src/r38_runq2.sh`). Results: `kt/results_r38/`. Data are rebuilt as in release 12+ (`prep_r20.py dbe`, `prep_junyi_lowmem.py`, simulated worlds, `r27_cmpc.py`, `r26_papfa.py`, `r28_bktgen.py`, `r29_bktcal.py`, `r30_orient_data.py`); the regenerated Junyi linear control has alpha_match = 2.22 (2.27 in release 12).
+
+# Release 25 (ESWA revision V6): decision benchmark on the release-24 audits
+
+| Script | What it does |
+|---|---|
+| `r39_benchmark.py` | 218 audits with a known correct decision (55 online-study graphs, 94 corpus-matched control cases, 69 transition-built graphs on real KC sequences without a prerequisite effect); five decision rules applied with Algorithm 6 (discovery and confirmation logs); MCC with cluster-bootstrap intervals, exact McNemar tests, per-test level 0.01/0.05/0.10, POKS and IITA on single logs |
+
+No new audit is run: the script reads `kt/results_r38/`. Output: `kt/results_r39/benchmark.json`, `benchmark_stdout.txt`. Run: `python kt/src/r39_benchmark.py`.
