@@ -64,39 +64,45 @@ def dstat(G, T, W, Hs):
     return float(np.mean(Rz[(G > 0) & ok]) - nv.mean()), float(nv.std(ddof=1))
 
 
-name, frac, sub = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]); D = int(sys.argv[4]) if len(sys.argv) > 4 else 20
-SLOPES = len(sys.argv) > 5 and sys.argv[5] == 'slopes'; TAG = 'seqnull2' if SLOPES else 'seqnull'
-if name in ('a09', 'a12'):
-    tr, K, graphs = load_assist(name, sub)
-else:
-    df = load(name, frac, sub); K = int(df.kc.max()) + 1; tr = df[df.split == 'train'].reset_index(drop=True); names = R14.kc_names(df, K)
-    graphs = {'transition': (transition_support(tr, K) > 0).astype(np.float32)}
-    if name in ('junyi',) or name.startswith('junyi_'): graphs['map'] = R14.junyi_map(names)
-    elif name == 'dbe_kt22':
-        class A_: cond = 'expert_emb'; data = name
-        graphs['relations'] = R20.authored(A_, df, K)
-    elif name.startswith('dbe_kt22_') or name.startswith('sim_'):
-        graphs['planted'] = R20.named_graph(f'{R20.DATA}/{name}_true.json', names)
-tr = tr.reset_index(drop=True)
-u = pd.factorize(tr.user)[0]; k = tr.kc.values.astype(int); y = tr.correct.values.astype(float)
-x = np.log1p(tr.groupby([tr.user, tr.kc]).cumcount().values.astype(float))
-p, ga = fit_additive(u, k, x, y, u.max() + 1, K, slopes=SLOPES)
-T, W = edge_stats(tr, K)
-Hs = {g: [rewire(G, seed=7000 + max(sub, 0) + r)[0] > 0 for r in range(200)] for g, G in graphs.items()}
-res = dict(corpus=name, frac=frac, sub=sub, learners=int(tr.user.nunique()), answers=int(len(tr)), gamma=ga, D=D)
-real = {g: dstat(G, T, W, Hs[g]) for g, G in graphs.items()}
-dreal = {g: dirstat(G, T, W) for g, G in graphs.items()}; dnull = {g: [] for g in graphs}
-nulls = {g: [] for g in graphs}; rng = np.random.default_rng(500 + max(sub, 0))
-for dd in range(D):
-    t2 = tr.copy(); t2['correct'] = (rng.random(len(p)) < p).astype(int); T2, W2 = edge_stats(t2, K)
-    for g, G in graphs.items(): nulls[g].append(dstat(G, T2, W2, Hs[g])[0]); dnull[g].append(dirstat(G, T2, W2)[0])
-for g in graphs:
-    dr, sdr = real[g]; nv = np.array(nulls[g])
-    res[g] = dict(d_real=dr, z_rewire=dr / sdr if sdr > 0 else None, d_null_mean=float(nv.mean()), d_null_sd=float(nv.std(ddof=1)),
-                  z_rewire_null_mean=float(nv.mean() / sdr) if sdr > 0 else None,
-                  z_seq=float((dr - nv.mean()) / nv.std(ddof=1)), p_seq=float((1 + (nv >= dr).sum()) / (1 + D)))
-    dm, nd, dd = dreal[g]; dn = np.array(dnull[g], float); fl = np.random.default_rng(1).choice([-1, 1], (2000, len(dd)))
-    res[g].update(dir_pairs=nd, dir_real=dm, dir_null_mean=float(np.nanmean(dn)), dir_null_sd=float(np.nanstd(dn, ddof=1)),
-                  z_dir_seq=float((dm - np.nanmean(dn)) / np.nanstd(dn, ddof=1)) if nd >= 3 else None,
-                  z_dir_flip=float(dm / (fl * dd).mean(1).std()) if nd >= 3 else None)
-json.dump(res, open(f'{OUT}/{TAG}_{name}_f{int(frac*100)}_s{sub}.json', 'w'), indent=1); print(json.dumps(res))
+def _main():
+    global SLOPES, TAG
+    name, frac, sub = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]); D = int(sys.argv[4]) if len(sys.argv) > 4 else 20
+    SLOPES = len(sys.argv) > 5 and sys.argv[5] == 'slopes'; TAG = 'seqnull2' if SLOPES else 'seqnull'
+    if name in ('a09', 'a12'):
+        tr, K, graphs = load_assist(name, sub)
+    else:
+        df = load(name, frac, sub); K = int(df.kc.max()) + 1; tr = df[df.split == 'train'].reset_index(drop=True); names = R14.kc_names(df, K)
+        graphs = {'transition': (transition_support(tr, K) > 0).astype(np.float32)}
+        if name in ('junyi',) or name.startswith('junyi_'): graphs['map'] = R14.junyi_map(names)
+        elif name == 'dbe_kt22':
+            class A_: cond = 'expert_emb'; data = name
+            graphs['relations'] = R20.authored(A_, df, K)
+        elif name.startswith('dbe_kt22_') or name.startswith('sim_'):
+            graphs['planted'] = R20.named_graph(f'{R20.DATA}/{name}_true.json', names)
+    tr = tr.reset_index(drop=True)
+    u = pd.factorize(tr.user)[0]; k = tr.kc.values.astype(int); y = tr.correct.values.astype(float)
+    x = np.log1p(tr.groupby([tr.user, tr.kc]).cumcount().values.astype(float))
+    p, ga = fit_additive(u, k, x, y, u.max() + 1, K, slopes=SLOPES)
+    T, W = edge_stats(tr, K)
+    Hs = {g: [rewire(G, seed=7000 + max(sub, 0) + r)[0] > 0 for r in range(200)] for g, G in graphs.items()}
+    res = dict(corpus=name, frac=frac, sub=sub, learners=int(tr.user.nunique()), answers=int(len(tr)), gamma=ga, D=D)
+    real = {g: dstat(G, T, W, Hs[g]) for g, G in graphs.items()}
+    dreal = {g: dirstat(G, T, W) for g, G in graphs.items()}; dnull = {g: [] for g in graphs}
+    nulls = {g: [] for g in graphs}; rng = np.random.default_rng(500 + max(sub, 0))
+    for dd in range(D):
+        t2 = tr.copy(); t2['correct'] = (rng.random(len(p)) < p).astype(int); T2, W2 = edge_stats(t2, K)
+        for g, G in graphs.items(): nulls[g].append(dstat(G, T2, W2, Hs[g])[0]); dnull[g].append(dirstat(G, T2, W2)[0])
+    for g in graphs:
+        dr, sdr = real[g]; nv = np.array(nulls[g])
+        res[g] = dict(d_real=dr, z_rewire=dr / sdr if sdr > 0 else None, d_null_mean=float(nv.mean()), d_null_sd=float(nv.std(ddof=1)),
+                      z_rewire_null_mean=float(nv.mean() / sdr) if sdr > 0 else None,
+                      z_seq=float((dr - nv.mean()) / nv.std(ddof=1)), p_seq=float((1 + (nv >= dr).sum()) / (1 + D)))
+        dm, nd, dd = dreal[g]; dn = np.array(dnull[g], float); fl = np.random.default_rng(1).choice([-1, 1], (2000, len(dd)))
+        res[g].update(dir_pairs=nd, dir_real=dm, dir_null_mean=float(np.nanmean(dn)), dir_null_sd=float(np.nanstd(dn, ddof=1)),
+                      z_dir_seq=float((dm - np.nanmean(dn)) / np.nanstd(dn, ddof=1)) if nd >= 3 else None,
+                      z_dir_flip=float(dm / (fl * dd).mean(1).std()) if nd >= 3 else None)
+    json.dump(res, open(f'{OUT}/{TAG}_{name}_f{int(frac*100)}_s{sub}.json', 'w'), indent=1); print(json.dumps(res))
+
+
+if __name__ == '__main__':
+    _main()
