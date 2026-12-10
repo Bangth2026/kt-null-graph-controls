@@ -51,6 +51,13 @@ def fit_additive(u, k, x, y, nu, nk, iters=40, lam=1.0, slopes=False):
     return 1 / (1 + np.exp(-eta())), ga
 
 
+def dirstat(G, T, W):
+    """Orientation statistic: mean of T(A,B) - T(B,A) over edges A->B testable in both directions (Algorithm 5)."""
+    a, b = np.nonzero(G > 0); ok = (W[a, b] >= 5) & (W[b, a] >= 5) & ~np.isnan(T[a, b]) & ~np.isnan(T[b, a])
+    d = (T[a, b] - T[b, a])[ok]
+    return (float(d.mean()), int(ok.sum()), d) if ok.sum() >= 3 else (np.nan, int(ok.sum()), d)
+
+
 def dstat(G, T, W, Hs):
     Rz = residualize(T); ok = (W >= 5) & ~np.isnan(Rz)
     nv = np.array([np.mean(Rz[H & ok]) for H in Hs if (H & ok).any()])
@@ -78,13 +85,18 @@ T, W = edge_stats(tr, K)
 Hs = {g: [rewire(G, seed=7000 + max(sub, 0) + r)[0] > 0 for r in range(200)] for g, G in graphs.items()}
 res = dict(corpus=name, frac=frac, sub=sub, learners=int(tr.user.nunique()), answers=int(len(tr)), gamma=ga, D=D)
 real = {g: dstat(G, T, W, Hs[g]) for g, G in graphs.items()}
+dreal = {g: dirstat(G, T, W) for g, G in graphs.items()}; dnull = {g: [] for g in graphs}
 nulls = {g: [] for g in graphs}; rng = np.random.default_rng(500 + max(sub, 0))
 for dd in range(D):
     t2 = tr.copy(); t2['correct'] = (rng.random(len(p)) < p).astype(int); T2, W2 = edge_stats(t2, K)
-    for g, G in graphs.items(): nulls[g].append(dstat(G, T2, W2, Hs[g])[0])
+    for g, G in graphs.items(): nulls[g].append(dstat(G, T2, W2, Hs[g])[0]); dnull[g].append(dirstat(G, T2, W2)[0])
 for g in graphs:
     dr, sdr = real[g]; nv = np.array(nulls[g])
     res[g] = dict(d_real=dr, z_rewire=dr / sdr if sdr > 0 else None, d_null_mean=float(nv.mean()), d_null_sd=float(nv.std(ddof=1)),
                   z_rewire_null_mean=float(nv.mean() / sdr) if sdr > 0 else None,
                   z_seq=float((dr - nv.mean()) / nv.std(ddof=1)), p_seq=float((1 + (nv >= dr).sum()) / (1 + D)))
+    dm, nd, dd = dreal[g]; dn = np.array(dnull[g], float); fl = np.random.default_rng(1).choice([-1, 1], (2000, len(dd)))
+    res[g].update(dir_pairs=nd, dir_real=dm, dir_null_mean=float(np.nanmean(dn)), dir_null_sd=float(np.nanstd(dn, ddof=1)),
+                  z_dir_seq=float((dm - np.nanmean(dn)) / np.nanstd(dn, ddof=1)) if nd >= 3 else None,
+                  z_dir_flip=float(dm / (fl * dd).mean(1).std()) if nd >= 3 else None)
 json.dump(res, open(f'{OUT}/{TAG}_{name}_f{int(frac*100)}_s{sub}.json', 'w'), indent=1); print(json.dumps(res))
