@@ -25,8 +25,23 @@ def signflip(G, T, W, B=2000):
 
 
 case, frac, sub = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]); D = 20
-df = load(case, frac, sub); K = int(df.kc.max()) + 1; tr = df[df.split == 'train'].reset_index(drop=True); names = R14.kc_names(df, K)
-if case in O.WORLDS: G = O.graphs(case, names, K, load(case, 1.0, 0).query("split == 'train'"))
+REAL = ('junyi', 'dbe_kt22', 'a09sb', 'a09')
+if case == 'a09':
+    from r35_seqnull import load_assist
+    tr, K, G0 = load_assist('a09', sub); names = None
+else:
+    df = load(case, frac, sub); K = int(df.kc.max()) + 1; tr = df[df.split == 'train'].reset_index(drop=True); names = R14.kc_names(df, K)
+    if case in REAL:
+        dff = load(case, 1.0, 0); K = int(dff.kc.max()) + 1; names = R14.kc_names(dff, K)
+if case in REAL:   # real negatives: degree-preserving rewirings (seed 99) of each real graph, which carry no link-specific dependence
+    full = G0['transition'] if case == 'a09' else (transition_support(load(case, 1.0, 0).query("split == 'train'"), K) > 0).astype(np.float32)
+    base = {'transition': full}
+    if case == 'junyi': base['map'] = R14.junyi_map(names)
+    if case == 'dbe_kt22':
+        class A_: cond = 'expert_emb'; data = 'dbe_kt22'
+        base['relations'] = R20.authored(A_, load(case, 1.0, 0), K)
+    G = {f'rewired_{n}': rewire(A, seed=99)[0].astype(np.float32) for n, A in base.items()}
+elif case in O.WORLDS: G = O.graphs(case, names, K, load(case, 1.0, 0).query("split == 'train'"))
 elif case.startswith('junyi'): G = {'planted': R14.junyi_map(names)}
 else: G = {'planted': R20.named_graph(f'{R20.DATA}/{case}_true.json', names)}
 T, W = edge_stats(tr, K); C, Wc = edge_stats(tr, K, nb_acc=1, nb_vol=1, vol_edges=())
