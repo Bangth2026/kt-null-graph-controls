@@ -121,3 +121,11 @@ No audit is re-run and no registered result changes.
 |---|---|
 | `r48_sequential.py` | Algorithm 6S on the released per-case table of the fifth test (`results_r45/heldout5_cases.csv` and the follow-up result files): alpha/2 at the pilot, pooled pilot and follow-up learners at the second look, second bound from the correlation SE_pooled/SE_pilot (Lan-DeMets error spending). Also the level of two looks without adjustment and a Monte Carlo check at theta = theta_min (0.050 for 6S, 0.097 for the registered protocol). Output `results_r48/sequential.json`, `sequential_cases.csv` |
 | `r48_followup.py` | The three pilot cases that 6S sends to a second look had no follow-up log. Regenerates their pilots from the rebuilt worlds (identical to the archived estimates), draws follow-up logs as the protocol does (seed 46000 + 10w + p, min(n_hat, 16000) learners) and applies 6S. Needs the worlds rebuilt by `rebuild_worlds.py`. Output `results_r48/followup_withheld.json`; `results_r45` is not touched |
+
+## Release 34 (ESWA V15): Algorithm 7 (sequential audit) and the sixth held-out test
+
+| Script | What it does |
+|---|---|
+| `r49_seqaudit.py` | Algorithm 7: up to three looks, stages pooled with inverse-variance weights, error-spending boundaries (alpha/2, alpha/4, alpha/4) for DEPENDENCE and for REJECTED (below theta_min), next stage planned from Eq. (5). `level_check()` gives the Monte Carlo levels (0.039 and 0.049; repeated fixed-level rules 0.097 and 0.098). Registered at commit 83efe5d |
+| `r49_heldout6.py run <w> <p> / analyse` | Sixth held-out test (prereg/r49_heldout6.json): 90 new pilots, stage logs with seeds 48000-50999, Algorithm 7 against the registered two-look rule on the same logs. Output `results_r49/h6_*.json`, `heldout6_cases.csv`, `heldout6_summary.json`. H10, H11 and H12 held |
+| `r49_level_quartiles.py` | Level of the two-look rule at the minimum, quartiles and maximum of the correlations observed in the fifth test (Supplementary S16) |

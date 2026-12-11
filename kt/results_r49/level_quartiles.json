@@ -1,0 +1,32 @@
+{
+ "min": {
+  "rho": 0.08,
+  "c2": 1.943,
+  "two_look_rule": 0.05,
+  "repeated_fixed_level": 0.0972
+ },
+ "q1": {
+  "rho": 0.17,
+  "c2": 1.936,
+  "two_look_rule": 0.0504,
+  "repeated_fixed_level": 0.0977
+ },
+ "median": {
+  "rho": 0.22,
+  "c2": 1.93,
+  "two_look_rule": 0.0497,
+  "repeated_fixed_level": 0.0965
+ },
+ "q3": {
+  "rho": 0.32,
+  "c2": 1.914,
+  "two_look_rule": 0.0505,
+  "repeated_fixed_level": 0.0979
+ },
+ "max": {
+  "rho": 0.75,
+  "c2": 1.789,
+  "two_look_rule": 0.0502,
+  "repeated_fixed_level": 0.0981
+ }
+}

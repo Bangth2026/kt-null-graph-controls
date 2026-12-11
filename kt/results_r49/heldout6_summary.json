@@ -1,0 +1,171 @@
+{
+ "n_cases": 90,
+ "H10_dep_plus_rejected_alg7": 0,
+ "dep_plus_rejected_registered": 1,
+ "H11_unsupported_alg7": 4,
+ "unsupported_registered": 4,
+ "H12_decided_alg7": 85,
+ "decided_registered": 87,
+ "by_class_alg7": {
+  "absent": {
+   "DEP+": 0,
+   "DEP-": 25,
+   "ambiguous": 4
+  },
+  "dependence": {
+   "DEP+": 48,
+   "DEP-": 2,
+   "ambiguous": 6
+  },
+  "undecided": {
+   "DEP+": 0,
+   "DEP-": 0,
+   "ambiguous": 5
+  }
+ },
+ "by_class_registered": {
+  "absent": {
+   "DEP+": 1,
+   "DEP-": 25,
+   "ambiguous": 3
+  },
+  "dependence": {
+   "DEP+": 47,
+   "DEP-": 2,
+   "ambiguous": 9
+  },
+  "undecided": {
+   "DEP+": 0,
+   "DEP-": 0,
+   "ambiguous": 3
+  }
+ },
+ "by_graph_alg7": {
+  "absent": {
+   "reversed": 4,
+   "rewired": 25,
+   "true": 0
+  },
+  "dependence": {
+   "reversed": 25,
+   "rewired": 1,
+   "true": 30
+  },
+  "undecided": {
+   "reversed": 1,
+   "rewired": 4,
+   "true": 0
+  }
+ },
+ "by_graph_registered": {
+  "absent": {
+   "reversed": 4,
+   "rewired": 24,
+   "true": 1
+  },
+  "dependence": {
+   "reversed": 25,
+   "rewired": 4,
+   "true": 29
+  },
+  "undecided": {
+   "reversed": 1,
+   "rewired": 2,
+   "true": 0
+  }
+ },
+ "looks_alg7": {
+  "1": 58,
+  "2": 20,
+  "3": 12
+ },
+ "learners": {
+  "alg7_mean": 4539.644444444444,
+  "alg7_median": 500.0,
+  "registered_mean": 3092.6,
+  "registered_median": 500.0
+ },
+ "disagreements": [
+  {
+   "world": "test_bkt_3101",
+   "pilot": 2,
+   "graph": "rewired",
+   "cls": "ambiguous",
+   "reg": "absent",
+   "seq": "undecided",
+   "seq_look": 3
+  },
+  {
+   "world": "test_kss_3101",
+   "pilot": 0,
+   "graph": "reversed",
+   "cls": "ambiguous",
+   "reg": "dependence",
+   "seq": "absent",
+   "seq_look": 2
+  },
+  {
+   "world": "test_kss_3101",
+   "pilot": 0,
+   "graph": "rewired",
+   "cls": "ambiguous",
+   "reg": "dependence",
+   "seq": "undecided",
+   "seq_look": 3
+  },
+  {
+   "world": "test_kss_3101",
+   "pilot": 1,
+   "graph": "rewired",
+   "cls": "ambiguous",
+   "reg": "undecided",
+   "seq": "absent",
+   "seq_look": 3
+  },
+  {
+   "world": "test_kss_3101",
+   "pilot": 2,
+   "graph": "rewired",
+   "cls": "ambiguous",
+   "reg": "dependence",
+   "seq": "undecided",
+   "seq_look": 3
+  },
+  {
+   "world": "test_pfa0_3102",
+   "pilot": 1,
+   "graph": "true",
+   "cls": "DEP+",
+   "reg": "absent",
+   "seq": "dependence",
+   "seq_look": 2
+  },
+  {
+   "world": "test_kss_3102",
+   "pilot": 1,
+   "graph": "rewired",
+   "cls": "DEP-",
+   "reg": "dependence",
+   "seq": "absent",
+   "seq_look": 3
+  },
+  {
+   "world": "test_kss_3102",
+   "pilot": 2,
+   "graph": "reversed",
+   "cls": "DEP-",
+   "reg": "absent",
+   "seq": "dependence",
+   "seq_look": 3
+  }
+ ],
+ "level_check": {
+  "reject_at_theta_min": 0.03892,
+  "dependence_at_zero": 0.048555,
+  "registered_dependence_at_zero_two_looks": 0.097955,
+  "registered_reject_at_theta_min_two_looks": 0.097285
+ },
+ "H10_holds": true,
+ "H11_holds": true,
+ "H12_holds": true
+}
