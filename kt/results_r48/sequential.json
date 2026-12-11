@@ -1,0 +1,113 @@
+{
+ "alpha1=0.025": {
+  "c1": 1.96,
+  "rejected": 25,
+  "registered_rejected": 28,
+  "unsupported_ref": 3,
+  "registered_unsupported_ref": 4,
+  "true_graphs_rejected": 0,
+  "registered_true_rejected": 1,
+  "dep_minus_rejected": 22,
+  "registered_dep_minus_rejected": 24,
+  "undecided_final": 7,
+  "undecided_no_followup": 3,
+  "c2_median": 1.93,
+  "changed": [
+   {
+    "world": "test_mix_3102",
+    "pilot": 0,
+    "graph": "rewired",
+    "cls": "DEP-",
+    "registered": "absent",
+    "seq": "undecided_no_followup"
+   },
+   {
+    "world": "test_pfa0_3102",
+    "pilot": 0,
+    "graph": "rewired",
+    "cls": "DEP-",
+    "registered": "absent",
+    "seq": "undecided_no_followup"
+   },
+   {
+    "world": "test_kss_3102",
+    "pilot": 0,
+    "graph": "true",
+    "cls": "DEP+",
+    "registered": "absent",
+    "seq": "undecided_no_followup"
+   }
+  ]
+ },
+ "alpha1=0.035": {
+  "c1": 1.812,
+  "rejected": 26,
+  "registered_rejected": 28,
+  "unsupported_ref": 3,
+  "registered_unsupported_ref": 4,
+  "true_graphs_rejected": 1,
+  "registered_true_rejected": 1,
+  "dep_minus_rejected": 23,
+  "registered_dep_minus_rejected": 24,
+  "undecided_final": 6,
+  "undecided_no_followup": 1,
+  "c2_median": 2.13,
+  "changed": [
+   {
+    "world": "test_kss_3101",
+    "pilot": 1,
+    "graph": "reversed",
+    "cls": "ambiguous",
+    "registered": "follow:absent",
+    "seq": "undecided"
+   },
+   {
+    "world": "test_mix_3102",
+    "pilot": 0,
+    "graph": "rewired",
+    "cls": "DEP-",
+    "registered": "absent",
+    "seq": "undecided_no_followup"
+   }
+  ]
+ },
+ "level_two_looks": {
+  "rho=0.1": {
+   "fresh_log_only_registered": 0.0975,
+   "pooled_no_adjustment": 0.0963,
+   "algorithm_6S": 0.05
+  },
+  "rho=0.18": {
+   "fresh_log_only_registered": 0.0975,
+   "pooled_no_adjustment": 0.0951,
+   "algorithm_6S": 0.05
+  },
+  "rho=0.3": {
+   "fresh_log_only_registered": 0.0975,
+   "pooled_no_adjustment": 0.0929,
+   "algorithm_6S": 0.05
+  },
+  "rho=0.5": {
+   "fresh_log_only_registered": 0.0975,
+   "pooled_no_adjustment": 0.0878,
+   "algorithm_6S": 0.05
+  }
+ },
+ "monte_carlo_level_at_theta_min": {
+  "se1=0.012,se_f=0.004": {
+   "rho": 0.32,
+   "algorithm_6S": 0.0501,
+   "registered_every_case_followed": 0.0971
+  },
+  "se1=0.017,se_f=0.006": {
+   "rho": 0.33,
+   "algorithm_6S": 0.0496,
+   "registered_every_case_followed": 0.0967
+  },
+  "se1=0.006,se_f=0.005": {
+   "rho": 0.64,
+   "algorithm_6S": 0.0498,
+   "registered_every_case_followed": 0.0967
+  }
+ }
+}

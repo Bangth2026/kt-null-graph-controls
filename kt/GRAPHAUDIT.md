@@ -114,3 +114,10 @@ No audit is re-run and no registered result changes.
 |---|---|
 | `r47_blim_states.py` | Counts the knowledge states BLIM would parametrise for the 50 DBE-KT22 relations: downsets of the partial order they generate on the 59 KCs, each relation oriented from the KC that discovery learners meet first, as in the audit. Needs `data/dbe_kt22.parquet` and `data/dbe_kt22_expert.json` (`prep_r20.py dbe`). Result: 118,340,925,696,000 states (15 components, largest 11 KCs, 6 free KCs); `results_r47/blim_states.json` (main Section 2.3, Supplementary S3) |
 | `r47_reject_prob.py` | Main Eq. (6), Pr(REJECTED given theta) = Phi((theta_min - theta)/SE - z_0.95), with the full-log standard errors of the skill-builder mined graph and its reversal from `results_r46/real_absence_a09sb.json`; `results_r47/reject_prob.json` (main Section 6.6, Supplementary S15) |
+
+## Release 33 (ESWA V14): Algorithm 6S, two looks at level alpha (post hoc, not registered)
+
+| Script | What it does |
+|---|---|
+| `r48_sequential.py` | Algorithm 6S on the released per-case table of the fifth test (`results_r45/heldout5_cases.csv` and the follow-up result files): alpha/2 at the pilot, pooled pilot and follow-up learners at the second look, second bound from the correlation SE_pooled/SE_pilot (Lan-DeMets error spending). Also the level of two looks without adjustment and a Monte Carlo check at theta = theta_min (0.050 for 6S, 0.097 for the registered protocol). Output `results_r48/sequential.json`, `sequential_cases.csv` |
+| `r48_followup.py` | The three pilot cases that 6S sends to a second look had no follow-up log. Regenerates their pilots from the rebuilt worlds (identical to the archived estimates), draws follow-up logs as the protocol does (seed 46000 + 10w + p, min(n_hat, 16000) learners) and applies 6S. Needs the worlds rebuilt by `rebuild_worlds.py`. Output `results_r48/followup_withheld.json`; `results_r45` is not touched |
