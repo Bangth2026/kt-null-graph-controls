@@ -1,0 +1,26 @@
+{
+ "release": 34,
+ "registered": "2026-12-11, before any log of this test was generated (seeds 48000-50999 unused in every earlier release).",
+ "purpose": "Sixth held-out test. It evaluates Algorithm 7 (sequential graph audit, src/r49_seqaudit.py at this commit) on fresh learners, as out-of-sample evidence for the sequential rule that was derived after the fifth test, and compares it on the same logs with the registered two-look use of Algorithm 6 (pilot at level alpha, then the follow-up log alone at level alpha).",
+ "rule_algorithm_7": {
+  "looks": "up to 3; look 1 = 500-learner pilot",
+  "stage_statistics": "theta_hat and p_rew with 500 rewirings, grouped-jackknife SE (20 groups, 200 rewirings), SD of the rewired null; r45_absence.decide",
+  "pooling": "dependence: inverse null-variance weights; absence: inverse jackknife-variance weights; stages are disjoint learners",
+  "boundaries": "error spending (alpha/2, alpha/4, alpha/4) for each of the two boundaries, multivariate normal with corr sqrt(I_i/I_j)",
+  "decisions": "DEPENDENCE if Z^D_k > d_k; else REJECTED if Z^R_k > c_k; else continue; after look 3 COLLECT-DATA",
+  "stage_sizes": "look 2: min(16000, max(n_hat_1, 250)) further learners; look 3: min(8000, max(n_hat_2 - N_2, ceil(N_2/2))) further learners",
+  "theta_min": 0.01, "alpha": 0.05, "power": 0.8},
+ "comparator_registered_two_look_rule": "pilot: dependence if p_rew <= 0.05, REJECTED if theta_hat + 1.645 SE < theta_min, else follow-up log of min(n_hat, 16000) learners audited alone with the same rule (protocol of the fifth test). It uses the same stage-2 learners as Algorithm 7.",
+ "worlds_and_graphs": "the ten held-out worlds of the first test (rebuilt by rebuild_worlds.py); true graph, reversal, one rewiring (ga_core.rewire seed 1)",
+ "logs": {
+  "pilot": "3 per world, 500 fresh learners, seed 48000 + 10 * world index + pilot",
+  "stage_2": "one log per pilot, seed 49000 + 10 * world index + pilot; each graph is audited on the first n learners it needs",
+  "stage_3": "one log per pilot, seed 50000 + 10 * world index + pilot, same use",
+  "reference": "the reference logs of the fifth test (16,000 learners per world, seed 47000 + world index; disjoint from every log above), same classes DEP+ / ambiguous / DEP-"},
+ "hypotheses": {
+  "H10 (primary)": "Algorithm 7 returns REJECTED for at most 1 of the 90 cases whose graph is DEP+.",
+  "H11": "Algorithm 7 makes no more unsupported rejections (REJECTED for a DEP+ or ambiguous graph) than the registered two-look rule on the same logs.",
+  "H12": "Algorithm 7 reaches DEPENDENCE or REJECTED for at least 80% of the 90 cases within its three looks.",
+  "reported_without_threshold": "learners used per case under both rules (mean, median, by reference class); look at which each case is decided; decisions by generator label; cases where the two rules disagree; Monte Carlo level of both boundaries (r49_seqaudit.level_check)."},
+ "reporting": "All hypotheses are reported whether they hold or not."
+}
