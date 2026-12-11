@@ -1,0 +1,26 @@
+{
+ "release": 29,
+ "registered": "2026-12-11, before any audit of this test, any KSS log of chunks 4-15, and any per-pair causal estimate was computed. Computed before registration and reported: the XES3G5M Hugging Face rebuild (6,000 learners, 704 KCs, 1,066,572 answers), the two mined graphs, and the fitted Eq. (4) coefficients of the mined graphs on all real discovery answers (results_r43/fitted.json: a09sb lambda_f 0.004, lambda_b -0.044; XES3G5M lambda_f 0.32, lambda_b 0.29).",
+ "purpose": "Fourth held-out test of the unchanged GraphAudit rule (Algorithm 5 of V9/V10). It answers the review of V9 (item T2): in the third test every true claim pointed the way practice ran. Here half of the true claims point AGAINST practice order, and half of the cases use the dependence strength fitted on a real log.",
+ "corpora": {"a09sb": "ASSISTments 2009-10 skill builder, archived frame results_r42/a09sb.parquet, 50% of discovery learners per subsample",
+             "xeshf": "XES3G5M, public Hugging Face copy (Atomi/XES3G5M_interaction_sequences, train split, first window per learner, first KC per question, 6,000 learners drawn with seed 2026); 25% of discovery learners per subsample. A new log of the corpus: the Google Drive copy of releases 27-28 cannot be rebuilt in the workspace."},
+ "subsamples": "40-59; subsamples 2i and 2i+1 form one case (discovery, confirmation); 10 cases per corpus, family and graph",
+ "graphs": "M: 100 most frequent unordered pairs of distinct consecutive KCs among all discovery learners, oriented by the more frequent direction (as release 28). M': its transpose, pointing against practice order.",
+ "families": {
+  "against_share": "forward-only effect along M', share form, lambda_f = 2",
+  "against_count": "forward-only effect along M', count form, lambda_f = 2 / mean degree",
+  "with_fitted": "forward-only effect along M, share form, lambda_f = 0.32 (fitted strength of XES3G5M)",
+  "against_fitted": "forward-only effect along M', share form, lambda_f = 0.32"},
+ "labels": "the graph along which the effect runs makes a true claim (80 cases); the other orientation makes a false claim (80 cases). In the three 'against' families the false claim is the practice-order graph M.",
+ "audit_settings": "M = 500 rewirings, D = 100 sequence-null redraws, Dk = 60 kappa redraws, alpha = 0.05, discovery and confirmation",
+ "hypotheses": {
+  "H4 (primary)": "GraphAudit certifies at most 1 of the 80 false claims.",
+  "H5": "GraphAudit certifies at least 24 of the 40 true claims of the two strong 'against' families (recall >= 0.6), i.e. it orients links that run against practice order.",
+  "H6": "No threshold: recall at the fitted strength (with_fitted, against_fitted) is reported for every rule, with and against practice order."},
+ "secondary": {
+  "KSS": "r43_kss.py: chunks 4-15 of test_kss_3101 (seeds 6161 + chunk), three further logs of 16,000 learners (i = 1, 2, 3); with log 0 of release 28 they form two discovery/confirmation pairs. Reported: every tier for the true and the reversed graph. Prediction: the reversed graph is certified on neither pair.",
+  "causal": "r43_causal.py: per-pair estimates of the ASSISTments 2009-10 causal tier (release 24 estimator) archived; robustness of Delta_int to (a) equal instead of Mantel-Haenszel pair weights, (b) at least 30, 60 or 80 students per pair instead of 40, (c) sets of at least 40 or 100 students instead of 60, (d) leaving out one randomised set at a time. Reported in full.",
+  "besag_clifford": "r43_bc.py: exact rewired p-values for the ASSISTments 2009-10 transition-built graph (the raw file is now in the workspace).",
+  "blim": "number of knowledge states of the quasi-orders of the DBE-KT22 relations and of the simulated true graphs, to state whether BLIM is computable."},
+ "reporting": "All hypotheses are reported whether they hold or not."
+}
