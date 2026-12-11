@@ -18,3 +18,4 @@ kt/results_r32/gkt_scores_*.npz
 kt/results_r33/dec_scores/
 kt/src/third_party/
 kt/results_r43/xeshf.parquet
+kt/results_r46/xeshf.parquet

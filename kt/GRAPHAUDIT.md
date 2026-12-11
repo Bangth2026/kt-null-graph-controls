@@ -96,3 +96,12 @@ Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M a
 | `r43_kss.py gen/audit/analyse` | the three 16,000-learner KSS logs registered with the fourth test; results in `results_r44/` |
 | `rebuild_worlds.py` | rebuilds every simulated world from `graphs_r20/sim_dbe_world.npz`; regenerated KSS chunk 0 equals the archived one |
 | `prep_xes_official.py`, `r45_xes_official.py` | XES3G5M rebuilt from the official release archive (SHA-256 62d145bd...5072f73) and the main audit on it (`results_r45/real_xes_official.json`) |
+
+## Release 31 (ESWA V12): re-analysis of the fifth test and Algorithm 6 on real answers
+
+No registered result changes. Both analyses below were added after the fifth held-out test and are not registered.
+
+| Script | What it does |
+|---|---|
+| `r46_reanalyse5.py` | From `results_r45/heldout5_cases.csv`: theta_min sensitivity (Supplementary S14.2; reproduces Table 9 and every registered n_hat), decisions by generator label, the t(19)-quantile variant of Algorithm 6, and the pilot-reference agreement (S14.5). Output `results_r46/reanalyse5.json` |
+| `r46_real_absence.py prep / run a09sb / run xeshf / analyse` | Algorithm 6 on real answers (S15): ASSISTments skill builder (archived frame) and XES3G5M (Hugging Face copy, train split SHA-256 0be9cb7fed2951ac28ecc0410df3fd075489cdddcafeb3f809fcd4cba817485d), mined graph M, its reversal and 20 rewirings, disjoint 500-learner pilots. Output `results_r46/real_absence*.json`, `real_absence_cases.csv`. The XES3G5M frame (`results_r46/xeshf.parquet`) is rebuilt by `prep` and not committed |

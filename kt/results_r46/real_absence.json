@@ -1,0 +1,204 @@
+{
+ "a09sb": {
+  "mined": {
+   "cases": 3,
+   "classes": {
+    "ambiguous": 3
+   },
+   "alg6": {
+    "undecided": 2,
+    "dependence": 1
+   },
+   "calibrated": {
+    "absent": 2,
+    "dependence": 1
+   },
+   "alg6_rejected_by_class": {},
+   "calibrated_rejected_by_class": {
+    "ambiguous": 2
+   },
+   "n_hat_median_undecided": 3692.5
+  },
+  "reversed": {
+   "cases": 3,
+   "classes": {
+    "ambiguous": 3
+   },
+   "alg6": {
+    "undecided": 3
+   },
+   "calibrated": {
+    "absent": 3
+   },
+   "alg6_rejected_by_class": {},
+   "calibrated_rejected_by_class": {
+    "ambiguous": 3
+   },
+   "n_hat_median_undecided": 2516.0
+  },
+  "rewired": {
+   "cases": 60,
+   "classes": {
+    "ambiguous": 34,
+    "DEP-": 26
+   },
+   "alg6": {
+    "undecided": 37,
+    "absent": 18,
+    "dependence": 5
+   },
+   "calibrated": {
+    "absent": 55,
+    "dependence": 5
+   },
+   "alg6_rejected_by_class": {
+    "DEP-": 11,
+    "ambiguous": 7
+   },
+   "calibrated_rejected_by_class": {
+    "ambiguous": 31,
+    "DEP-": 24
+   },
+   "n_hat_median_undecided": 3170.0
+  },
+  "full_log": {
+   "mined": {
+    "undecided": 1
+   },
+   "reversed": {
+    "undecided": 1
+   },
+   "rewired": {
+    "undecided": 10,
+    "absent": 9,
+    "dependence": 1
+   }
+  },
+  "full_theta_points": {
+   "mined": [
+    1.19,
+    0.48,
+    2452
+   ],
+   "reversed": [
+    0.97,
+    0.57,
+    3399
+   ]
+  },
+  "rewired_full": {
+   "theta_mean_points": 0.028950498577847896,
+   "theta_sd_points": 0.6665768963887319,
+   "null_sd_points": 0.6796115578958061,
+   "overlap_median": 0.11499999836087227,
+   "n_hat_median": 2954.5
+  }
+ },
+ "xeshf": {
+  "mined": {
+   "cases": 8,
+   "classes": {
+    "DEP+": 8
+   },
+   "alg6": {
+    "dependence": 8
+   },
+   "calibrated": {
+    "dependence": 8
+   },
+   "alg6_rejected_by_class": {},
+   "calibrated_rejected_by_class": {},
+   "n_hat_median_undecided": null
+  },
+  "reversed": {
+   "cases": 8,
+   "classes": {
+    "DEP+": 8
+   },
+   "alg6": {
+    "dependence": 8
+   },
+   "calibrated": {
+    "dependence": 8
+   },
+   "alg6_rejected_by_class": {},
+   "calibrated_rejected_by_class": {},
+   "n_hat_median_undecided": null
+  },
+  "rewired": {
+   "cases": 160,
+   "classes": {
+    "ambiguous": 93,
+    "DEP-": 67
+   },
+   "alg6": {
+    "undecided": 100,
+    "absent": 51,
+    "dependence": 9
+   },
+   "calibrated": {
+    "absent": 151,
+    "dependence": 9
+   },
+   "alg6_rejected_by_class": {
+    "ambiguous": 32,
+    "DEP-": 19
+   },
+   "calibrated_rejected_by_class": {
+    "ambiguous": 90,
+    "DEP-": 61
+   },
+   "n_hat_median_undecided": 2418.5
+  },
+  "full_log": {
+   "mined": {
+    "dependence": 1
+   },
+   "reversed": {
+    "dependence": 1
+   },
+   "rewired": {
+    "absent": 13,
+    "undecided": 7
+   }
+  },
+  "full_theta_points": {
+   "mined": [
+    5.61,
+    0.29,
+    2275
+   ],
+   "reversed": [
+    5.22,
+    0.32,
+    2643
+   ]
+  },
+  "rewired_full": {
+   "theta_mean_points": 0.048075232338416055,
+   "theta_sd_points": 0.47646748670361216,
+   "null_sd_points": 0.6122665989647825,
+   "overlap_median": 0.029999999329447746,
+   "n_hat_median": 6452.5
+  }
+ },
+ "pooled": {
+  "cases": 242,
+  "alg6_rejected": 69,
+  "alg6_unsupported": 39,
+  "alg6_wrong_DEP_plus": 0,
+  "calibrated_rejected": 211,
+  "calibrated_unsupported": 126,
+  "calibrated_wrong_DEP_plus": 0,
+  "classes": {
+   "ambiguous": 133,
+   "DEP-": 93,
+   "DEP+": 16
+  },
+  "mcnemar": {
+   "calib_only": 87,
+   "alg6_only": 0,
+   "p_one_sided": 6.462348535570529e-27
+  }
+ }
+}
