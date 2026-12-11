@@ -1,0 +1,44 @@
+{
+ "alg7_alone": {
+  "dependence_at_theta0": 0.048308,
+  "rejected_at_theta_min": 0.039283,
+  "dep_boundaries": [
+   1.96,
+   2.191,
+   2.133
+  ],
+  "rej_boundaries": [
+   1.96,
+   2.191,
+   2.133
+  ]
+ },
+ "rewired_test_at_alpha_then_alg7": {
+  "dependence_at_theta0": 0.071278,
+  "rejected_at_theta_min": 0.038533,
+  "dep_boundaries": [
+   1.645,
+   2.191,
+   2.133
+  ],
+  "rej_boundaries": [
+   1.96,
+   2.191,
+   2.133
+  ]
+ },
+ "alg6_at_alpha_then_alg7": {
+  "dependence_at_theta0": 0.0475995,
+  "rejected_at_theta_min": 0.062705,
+  "dep_boundaries": [
+   1.96,
+   2.191,
+   2.133
+  ],
+  "rej_boundaries": [
+   1.645,
+   2.191,
+   2.133
+  ]
+ }
+}

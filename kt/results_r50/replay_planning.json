@@ -1,0 +1,28 @@
+{
+ "registered": {
+  "decided": 0.9784977777777778,
+  "decided_by_look2": 0.9344661111111111,
+  "reach_look3": 0.06553388888888889,
+  "learners_mean": 3265.442088888889,
+  "dep_plus_rejected": 0.07640000000000001,
+  "ambiguous_rejected": 1.24675,
+  "per_case_learners_mean_by_class": {
+   "DEP+": 1024.4124104166667,
+   "ambiguous": 8807.246946666666,
+   "DEP-": 4170.714374074074
+  }
+ },
+ "next": {
+  "decided": 0.9922822222222222,
+  "decided_by_look2": 0.9573038888888888,
+  "reach_look3": 0.04269611111111111,
+  "learners_mean": 3942.4129444444443,
+  "dep_plus_rejected": 0.07404999999999999,
+  "ambiguous_rejected": 1.3481,
+  "per_case_learners_mean_by_class": {
+   "DEP+": 1253.04236875,
+   "ambiguous": 10674.6208,
+   "DEP-": 4983.400714814815
+  }
+ }
+}
