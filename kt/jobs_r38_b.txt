@@ -1,0 +1,40 @@
+r38_online.py kss
+r38_online.py loop sim_dbe
+r38_online.py loop sim_dbe_mix
+r38_online.py loop sim_pfa_mix
+r38_online.py loop sim_pfa_mix0
+r38_online.py loop sim_kss
+r38_online.py audit sim_dbe discovery
+r38_online.py audit sim_dbe confirmation
+r38_online.py audit sim_dbe_mix discovery
+r38_online.py audit sim_dbe_mix confirmation
+r38_online.py audit sim_pfa_mix discovery
+r38_online.py audit sim_pfa_mix confirmation
+r38_online.py audit sim_pfa_mix0 discovery
+r38_online.py audit sim_pfa_mix0 confirmation
+r38_online.py audit sim_kss discovery
+r38_online.py audit sim_kss confirmation
+r38_online.py gatedlog sim_dbe_mix 0
+r38_online.py gatedlog sim_dbe_mix 0.25
+r38_online.py gatedlog sim_pfa_mix 0
+r38_online.py gatedlog sim_pfa_mix 0.25
+r38_exp.py power sim_dbe_mix_g0 0.5 0
+r38_exp.py power sim_dbe_mix_g0 0.5 1
+r38_exp.py power sim_dbe_mix_g0 0.5 2
+r38_exp.py power sim_dbe_mix_g0 0.5 3
+r38_exp.py power sim_dbe_mix_g0 0.5 4
+r38_exp.py power sim_dbe_mix_g25 0.5 0
+r38_exp.py power sim_dbe_mix_g25 0.5 1
+r38_exp.py power sim_dbe_mix_g25 0.5 2
+r38_exp.py power sim_dbe_mix_g25 0.5 3
+r38_exp.py power sim_dbe_mix_g25 0.5 4
+r38_exp.py power sim_pfa_mix_g0 0.5 0
+r38_exp.py power sim_pfa_mix_g0 0.5 1
+r38_exp.py power sim_pfa_mix_g0 0.5 2
+r38_exp.py power sim_pfa_mix_g0 0.5 3
+r38_exp.py power sim_pfa_mix_g0 0.5 4
+r38_exp.py power sim_pfa_mix_g25 0.5 0
+r38_exp.py power sim_pfa_mix_g25 0.5 1
+r38_exp.py power sim_pfa_mix_g25 0.5 2
+r38_exp.py power sim_pfa_mix_g25 0.5 3
+r38_exp.py power sim_pfa_mix_g25 0.5 4

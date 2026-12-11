@@ -15,3 +15,74 @@ Model-free audit of a concept graph against a learner log. Scripts in `kt/src`:
 | `r35_tables.py` | builds every table of the article from `results_r35/*.json` |
 
 Results of every run are in `kt/results_r35/`. Typical cost on Junyi (385,766 training answers, 691 KCs): statistic 7.6 s, graph-level test with 500 rewirings 19.6 s, NG-Select 7.5 s, sequence null with 20 redraws about 3 min (one CPU core).
+
+# GraphAudit 2 (release 24, ESWA revision V4)
+
+| Script | What it does |
+|---|---|
+| `ga_core.py` | compiled Algorithm 1 (with mastery / comparison-group / grid / weight options), symmetric swap-and-triangle rewiring chain (uniform on the reachable class), Monte Carlo p-values, sequence null (Eq. 3), orientation tests ω (vs sequence null) and κ (Eq. 4, vs symmetric-dependence null, Algorithm 5), grouped jackknife, verdict rule |
+| `r38_exp.py` | power curves, corpus-matched controls, new negative controls (forget, slopes, bkt, sym), real audits (discovery/confirmation), sensitivity, POKS/IITA baselines, ASSISTments n*, sampler comparison |
+| `r38_online.py` | KSS world (EduSim learner), logs under graph gating, online study with 11 candidate graphs per world |
+| `r38_causal.py` | causal tier with training-only graphs, SE and MDE |
+| `r38_purity.py`, `r38_ngsel.py`, `r38_dberev.py` | edge purity, NG-Select BH vs BY, reversed DBE-KT22 relations |
+| `r38_tables.py`, `r38_build_tables.py` | aggregation; tables and figures of Manuscript V4 |
+| `ga_eq4_progress.py` | variant of Eq. (4) with progress covariates, tested and not used |
+
+Job lists: `kt/jobs_r38_*.txt` (run with `src/r38_runq.sh` / `src/r38_runq2.sh`). Results: `kt/results_r38/`. Data are rebuilt as in release 12+ (`prep_r20.py dbe`, `prep_junyi_lowmem.py`, simulated worlds, `r27_cmpc.py`, `r26_papfa.py`, `r28_bktgen.py`, `r29_bktcal.py`, `r30_orient_data.py`); the regenerated Junyi linear control has alpha_match = 2.22 (2.27 in release 12).
+
+# Release 25 (ESWA revision V6): decision benchmark on the release-24 audits
+
+| Script | What it does |
+|---|---|
+| `r39_benchmark.py` | 218 audits with a known correct decision (55 online-study graphs, 94 corpus-matched control cases, 69 transition-built graphs on real KC sequences without a prerequisite effect); five decision rules applied with Algorithm 6 (discovery and confirmation logs); MCC with cluster-bootstrap intervals, exact McNemar tests, per-test level 0.01/0.05/0.10, POKS and IITA on single logs |
+
+No new audit is run: the script reads `kt/results_r38/`. Output: `kt/results_r39/benchmark.json`, `benchmark_stdout.txt`. Run: `python kt/src/r39_benchmark.py`.
+
+# Release 26 (ESWA V7): pre-registered claim benchmark on held-out worlds
+
+| Script | What it does |
+|---|---|
+| `r40_worlds.py build` | ten held-out worlds (two new true graphs x five learner families), new random streams |
+| `r40_repair.py auditorig/looporig <world>` | release-24 audit (discovery, confirmation) and gating effects of the 11 candidates of a test world |
+| `r40_repair.py edges/loopgrid <world>` | development of edge-level repair (negative result, Appendix F) |
+| `r40_claims.py`, `r40_claims.py combined` | claim-level benchmark: 55 development + 110 held-out + 163 real-sequence cases; `results_r40/claims.json`, `claims_combined.json` |
+
+Pre-registration: `kt/prereg/r40_claim_benchmark.json` (commit fccd6bb, before any test world existed). Data for the test worlds are rebuilt from DBE-KT22 (`prep_r20.py dbe`) and `r20_sim.py`, `r22_sim.py`, `r25_sim.py`, `r33_sim0.py`, `r38_online.py kss`.
+
+# Release 27 (ESWA V8): XES3G5M, second pre-registered held-out test on real KC sequences
+
+| Script | What it does |
+|---|---|
+| `r41_xes.py real` | audit of the XES3G5M expert routes (sibling graph) and transition-built graph, discovery and confirmation |
+| `r41_xes.py ctl <family> <sub>` | real-sequence controls: forward effect (strong, fitted) and four negative families |
+| `r41_analyse.py` | registered analysis (`results_r41/summary.json`) |
+| `r41_combined.py` | claim benchmark with the 45 XES3G5M cases added (373 cases, `results_r41/combined.json`) |
+
+Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M audit). Data: XES3G5M official release (github.com/ai4ed/XES3G5M); `data/xes3g5m.parquet` is rebuilt from `kc_level/train_valid_sequences.csv` as described in the pre-registration.
+
+## Release 28 (ESWA V9): third held-out test, orientation diagnostics, KSS power, exact rewired p-values
+
+- Pre-registration `kt/prereg/r42_orientation.json` (commit 93f7ad0), pushed before any registered run.
+- `src/r42_heldout3.py`: answers redrawn on the real KC sequences of the ASSISTments 2009-10 skill builder and XES3G5M,
+  mined graph of 100 transitions, forward and symmetric dependence in share and count form (160 cases).
+  All three hypotheses held: GraphAudit 0/120 false and 40/40 true certifications; omega rule 22/80 symmetric cases
+  certified (McNemar 22:0, p = 2.4e-7).
+- `src/r42_combined.py`: 533-case benchmark; held-out tests pooled: GraphAudit 1/210 false certifications.
+- `src/ga_kappa2.py`: count-form and progress-adjusted kappa (diagnostics only, not part of any rule).
+- `src/r42_kss.py`: KSS world with 16,000 fresh learners (power of the dependence tier).
+- `src/r42_bc.py` and `ga_core.rewirings(exact=True)`: Besag-Clifford parallel construction; default unchanged.
+
+## Release 29 (ESWA V10): fourth held-out test (links against practice order, fitted strength), causal per-pair robustness
+
+- Pre-registration `kt/prereg/r43_heldout4.json` (commit 50b0edb), pushed before any registered run.
+- `src/r43_heldout4.py prep | fitted | run | analyse`: XES3G5M rebuilt from the public Hugging Face copy
+  (Atomi/XES3G5M_interaction_sequences; 6,000 learners, 704 KCs); mined graph M of 100 transitions; forward-only
+  effects along M' (against practice order; share and count form, lambda_f = 2) and along M or M' at the fitted strength
+  0.32. 160 cases. H4: GraphAudit certified 0/80 false claims; H5: 40/40 strong against-practice true claims; H6: 37/40
+  at the fitted strength. Output `results_r43/heldout4.json`.
+- `src/r43_combined.py`: 693-case benchmark; four held-out tests pooled: GraphAudit 1/290 false certifications.
+- `src/r43_causal.py`: per-pair estimates of the ASSISTments 2009-10 causal tier (`results_r43/causal_pairs_a09.csv`)
+  and robustness of Delta_int (`results_r43/causal_robust_a09.json`). Needs the public non-skill-builder 2009-10 file.
+- `src/r43_bc.py`: Besag-Clifford exact rewired p-value for the ASSISTments 2009-10 transition-built graph.
+- `src/r43_fig.py`: Fig. 4 of the manuscript.
+- Not run (registered secondary): three further 16,000-learner KSS logs; the KSS world file needs the DBE-KT22 release.

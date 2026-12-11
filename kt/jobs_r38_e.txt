@@ -1,0 +1,196 @@
+r38_exp.py sampler
+r38_exp.py baseline dbe_kt22
+r38_exp.py baseline junyi
+r38_exp.py baseline a09
+r38_exp.py baseline a09sb
+r38_exp.py baseline a12
+r38_exp.py baseline sim_dbe 0.5 0
+r38_exp.py baseline sim_dbe_mix 0.5 0
+r38_exp.py baseline sim_pfa_mix 0.5 0
+r38_exp.py baseline sim_pfa_mix0 0.5 0
+r38_exp.py baseline sim_kss 0.5 0
+r38_exp.py baseline dbe_kt22_c2t_a0 0.5 0
+r38_exp.py baseline dbe_kt22_c2t_a7p44 0.5 0
+r38_exp.py baseline dbe_kt22_bkc_free 0.5 0
+r38_exp.py baseline dbe_kt22_bkt_free 0.5 0
+r38_exp.py baseline dbe_kt22_bkc_gated 0.5 0
+r38_exp.py baseline junyi_c2t_a0 0.25 0
+r38_exp.py baseline junyi_c2t_a2p13 0.25 0
+r38_exp.py baseline negctl:sym:dbe_kt22 0.5 0
+r38_exp.py baseline negctl:bkt:dbe_kt22 0.5 0
+r38_exp.py baseline sim_dbe 0.5 1
+r38_exp.py baseline sim_dbe_mix 0.5 1
+r38_exp.py baseline sim_pfa_mix 0.5 1
+r38_exp.py baseline sim_pfa_mix0 0.5 1
+r38_exp.py baseline sim_kss 0.5 1
+r38_exp.py baseline dbe_kt22_c2t_a0 0.5 1
+r38_exp.py baseline dbe_kt22_c2t_a7p44 0.5 1
+r38_exp.py baseline dbe_kt22_bkc_free 0.5 1
+r38_exp.py baseline dbe_kt22_bkt_free 0.5 1
+r38_exp.py baseline dbe_kt22_bkc_gated 0.5 1
+r38_exp.py baseline junyi_c2t_a0 0.25 1
+r38_exp.py baseline junyi_c2t_a2p13 0.25 1
+r38_exp.py baseline negctl:sym:dbe_kt22 0.5 1
+r38_exp.py baseline negctl:bkt:dbe_kt22 0.5 1
+r38_exp.py baseline sim_dbe 0.5 2
+r38_exp.py baseline sim_dbe_mix 0.5 2
+r38_exp.py baseline sim_pfa_mix 0.5 2
+r38_exp.py baseline sim_pfa_mix0 0.5 2
+r38_exp.py baseline sim_kss 0.5 2
+r38_exp.py baseline dbe_kt22_c2t_a0 0.5 2
+r38_exp.py baseline dbe_kt22_c2t_a7p44 0.5 2
+r38_exp.py baseline dbe_kt22_bkc_free 0.5 2
+r38_exp.py baseline dbe_kt22_bkt_free 0.5 2
+r38_exp.py baseline dbe_kt22_bkc_gated 0.5 2
+r38_exp.py baseline junyi_c2t_a0 0.25 2
+r38_exp.py baseline junyi_c2t_a2p13 0.25 2
+r38_exp.py baseline negctl:sym:dbe_kt22 0.5 2
+r38_exp.py baseline negctl:bkt:dbe_kt22 0.5 2
+r38_exp.py baseline sim_dbe 0.5 3
+r38_exp.py baseline sim_dbe_mix 0.5 3
+r38_exp.py baseline sim_pfa_mix 0.5 3
+r38_exp.py baseline sim_pfa_mix0 0.5 3
+r38_exp.py baseline sim_kss 0.5 3
+r38_exp.py baseline dbe_kt22_c2t_a0 0.5 3
+r38_exp.py baseline dbe_kt22_c2t_a7p44 0.5 3
+r38_exp.py baseline dbe_kt22_bkc_free 0.5 3
+r38_exp.py baseline dbe_kt22_bkt_free 0.5 3
+r38_exp.py baseline dbe_kt22_bkc_gated 0.5 3
+r38_exp.py baseline junyi_c2t_a0 0.25 3
+r38_exp.py baseline junyi_c2t_a2p13 0.25 3
+r38_exp.py baseline negctl:sym:dbe_kt22 0.5 3
+r38_exp.py baseline negctl:bkt:dbe_kt22 0.5 3
+r38_exp.py baseline sim_dbe 0.5 4
+r38_exp.py baseline sim_dbe_mix 0.5 4
+r38_exp.py baseline sim_pfa_mix 0.5 4
+r38_exp.py baseline sim_pfa_mix0 0.5 4
+r38_exp.py baseline sim_kss 0.5 4
+r38_exp.py baseline dbe_kt22_c2t_a0 0.5 4
+r38_exp.py baseline dbe_kt22_c2t_a7p44 0.5 4
+r38_exp.py baseline dbe_kt22_bkc_free 0.5 4
+r38_exp.py baseline dbe_kt22_bkt_free 0.5 4
+r38_exp.py baseline dbe_kt22_bkc_gated 0.5 4
+r38_exp.py baseline junyi_c2t_a0 0.25 4
+r38_exp.py baseline junyi_c2t_a2p13 0.25 4
+r38_exp.py baseline negctl:sym:dbe_kt22 0.5 4
+r38_exp.py baseline negctl:bkt:dbe_kt22 0.5 4
+r38_exp.py nstar a09 0.1 0 match
+r38_exp.py nstar a09 0.1 1 match
+r38_exp.py nstar a09 0.1 2 match
+r38_exp.py nstar a09 0.1 3 match
+r38_exp.py nstar a09 0.1 4 match
+r38_exp.py nstar a09 0.1 5 match
+r38_exp.py nstar a09 0.1 6 match
+r38_exp.py nstar a09 0.1 7 match
+r38_exp.py nstar a09 0.1 8 match
+r38_exp.py nstar a09 0.1 9 match
+r38_exp.py nstar a09 0.25 0 match
+r38_exp.py nstar a09 0.25 1 match
+r38_exp.py nstar a09 0.25 2 match
+r38_exp.py nstar a09 0.25 3 match
+r38_exp.py nstar a09 0.25 4 match
+r38_exp.py nstar a09 0.25 5 match
+r38_exp.py nstar a09 0.25 6 match
+r38_exp.py nstar a09 0.25 7 match
+r38_exp.py nstar a09 0.25 8 match
+r38_exp.py nstar a09 0.25 9 match
+r38_exp.py nstar a09 0.5 0 match
+r38_exp.py nstar a09 0.5 1 match
+r38_exp.py nstar a09 0.5 2 match
+r38_exp.py nstar a09 0.5 3 match
+r38_exp.py nstar a09 0.5 4 match
+r38_exp.py nstar a09 0.5 5 match
+r38_exp.py nstar a09 0.5 6 match
+r38_exp.py nstar a09 0.5 7 match
+r38_exp.py nstar a09 0.5 8 match
+r38_exp.py nstar a09 0.5 9 match
+r38_exp.py nstar a09 1.0 0 match
+r38_exp.py nstar a09 1.0 1 match
+r38_exp.py nstar a09 1.0 2 match
+r38_exp.py nstar a09 1.0 3 match
+r38_exp.py nstar a09 1.0 4 match
+r38_exp.py nstar a09 1.0 5 match
+r38_exp.py nstar a09 1.0 6 match
+r38_exp.py nstar a09 1.0 7 match
+r38_exp.py nstar a09 1.0 8 match
+r38_exp.py nstar a09 1.0 9 match
+r38_exp.py nstar a09sb 0.1 0 match
+r38_exp.py nstar a09sb 0.1 1 match
+r38_exp.py nstar a09sb 0.1 2 match
+r38_exp.py nstar a09sb 0.1 3 match
+r38_exp.py nstar a09sb 0.1 4 match
+r38_exp.py nstar a09sb 0.1 5 match
+r38_exp.py nstar a09sb 0.1 6 match
+r38_exp.py nstar a09sb 0.1 7 match
+r38_exp.py nstar a09sb 0.1 8 match
+r38_exp.py nstar a09sb 0.1 9 match
+r38_exp.py nstar a09sb 0.25 0 match
+r38_exp.py nstar a09sb 0.25 1 match
+r38_exp.py nstar a09sb 0.25 2 match
+r38_exp.py nstar a09sb 0.25 3 match
+r38_exp.py nstar a09sb 0.25 4 match
+r38_exp.py nstar a09sb 0.25 5 match
+r38_exp.py nstar a09sb 0.25 6 match
+r38_exp.py nstar a09sb 0.25 7 match
+r38_exp.py nstar a09sb 0.25 8 match
+r38_exp.py nstar a09sb 0.25 9 match
+r38_exp.py nstar a09sb 0.5 0 match
+r38_exp.py nstar a09sb 0.5 1 match
+r38_exp.py nstar a09sb 0.5 2 match
+r38_exp.py nstar a09sb 0.5 3 match
+r38_exp.py nstar a09sb 0.5 4 match
+r38_exp.py nstar a09sb 0.5 5 match
+r38_exp.py nstar a09sb 0.5 6 match
+r38_exp.py nstar a09sb 0.5 7 match
+r38_exp.py nstar a09sb 0.5 8 match
+r38_exp.py nstar a09sb 0.5 9 match
+r38_exp.py nstar a09sb 1.0 0 match
+r38_exp.py nstar a09sb 1.0 1 match
+r38_exp.py nstar a09sb 1.0 2 match
+r38_exp.py nstar a09sb 1.0 3 match
+r38_exp.py nstar a09sb 1.0 4 match
+r38_exp.py nstar a09sb 1.0 5 match
+r38_exp.py nstar a09sb 1.0 6 match
+r38_exp.py nstar a09sb 1.0 7 match
+r38_exp.py nstar a09sb 1.0 8 match
+r38_exp.py nstar a09sb 1.0 9 match
+r38_exp.py nstar a12 0.05 0 match
+r38_exp.py nstar a12 0.05 1 match
+r38_exp.py nstar a12 0.05 2 match
+r38_exp.py nstar a12 0.05 3 match
+r38_exp.py nstar a12 0.05 4 match
+r38_exp.py nstar a12 0.05 5 match
+r38_exp.py nstar a12 0.05 6 match
+r38_exp.py nstar a12 0.05 7 match
+r38_exp.py nstar a12 0.05 8 match
+r38_exp.py nstar a12 0.05 9 match
+r38_exp.py nstar a12 0.1 0 match
+r38_exp.py nstar a12 0.1 1 match
+r38_exp.py nstar a12 0.1 2 match
+r38_exp.py nstar a12 0.1 3 match
+r38_exp.py nstar a12 0.1 4 match
+r38_exp.py nstar a12 0.1 5 match
+r38_exp.py nstar a12 0.1 6 match
+r38_exp.py nstar a12 0.1 7 match
+r38_exp.py nstar a12 0.1 8 match
+r38_exp.py nstar a12 0.1 9 match
+r38_exp.py nstar a12 0.25 0 match
+r38_exp.py nstar a12 0.25 1 match
+r38_exp.py nstar a12 0.25 2 match
+r38_exp.py nstar a12 0.25 3 match
+r38_exp.py nstar a12 0.25 4 match
+r38_exp.py nstar a12 0.25 5 match
+r38_exp.py nstar a12 0.25 6 match
+r38_exp.py nstar a12 0.25 7 match
+r38_exp.py nstar a12 0.25 8 match
+r38_exp.py nstar a12 0.25 9 match
+r38_exp.py nstar a12 0.5 0 match
+r38_exp.py nstar a12 0.5 1 match
+r38_exp.py nstar a12 0.5 2 match
+r38_exp.py nstar a12 0.5 3 match
+r38_exp.py nstar a12 0.5 4 match
+r38_exp.py nstar a12 0.5 5 match
+r38_exp.py nstar a12 0.5 6 match
+r38_exp.py nstar a12 0.5 7 match
+r38_exp.py nstar a12 0.5 8 match
+r38_exp.py nstar a12 0.5 9 match

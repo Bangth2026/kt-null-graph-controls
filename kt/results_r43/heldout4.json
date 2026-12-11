@@ -1,0 +1,3838 @@
+{
+ "n": 160,
+ "rules": {
+  "rewired": {
+   "tp": 79,
+   "fp": 26,
+   "positives": 80,
+   "negatives": 80,
+   "recall": 0.9875,
+   "fcr": 0.325,
+   "fcr_ci": [
+    0.22445958517745335,
+    0.4389370456044486
+   ],
+   "tp_by_family": {
+    "against_share": 20,
+    "against_count": 20,
+    "with_fitted": 19,
+    "against_fitted": 20
+   },
+   "fp_by_family": {
+    "against_share": 8,
+    "against_count": 6,
+    "with_fitted": 9,
+    "against_fitted": 3
+   },
+   "tp_by_corpus": {
+    "a09sb": 39,
+    "xeshf": 40
+   }
+  },
+  "+ sequence null": {
+   "tp": 77,
+   "fp": 0,
+   "positives": 80,
+   "negatives": 80,
+   "recall": 0.9625,
+   "fcr": 0.0,
+   "fcr_ci": [
+    0.0,
+    0.045064035067692285
+   ],
+   "tp_by_family": {
+    "against_share": 20,
+    "against_count": 20,
+    "with_fitted": 18,
+    "against_fitted": 19
+   },
+   "fp_by_family": {
+    "against_share": 0,
+    "against_count": 0,
+    "with_fitted": 0,
+    "against_fitted": 0
+   },
+   "tp_by_corpus": {
+    "a09sb": 37,
+    "xeshf": 40
+   }
+  },
+  "+ omega (V5 rule)": {
+   "tp": 77,
+   "fp": 0,
+   "positives": 80,
+   "negatives": 80,
+   "recall": 0.9625,
+   "fcr": 0.0,
+   "fcr_ci": [
+    0.0,
+    0.045064035067692285
+   ],
+   "tp_by_family": {
+    "against_share": 20,
+    "against_count": 20,
+    "with_fitted": 18,
+    "against_fitted": 19
+   },
+   "fp_by_family": {
+    "against_share": 0,
+    "against_count": 0,
+    "with_fitted": 0,
+    "against_fitted": 0
+   },
+   "tp_by_corpus": {
+    "a09sb": 37,
+    "xeshf": 40
+   }
+  },
+  "+ kappa only": {
+   "tp": 77,
+   "fp": 0,
+   "positives": 80,
+   "negatives": 80,
+   "recall": 0.9625,
+   "fcr": 0.0,
+   "fcr_ci": [
+    0.0,
+    0.045064035067692285
+   ],
+   "tp_by_family": {
+    "against_share": 20,
+    "against_count": 20,
+    "with_fitted": 18,
+    "against_fitted": 19
+   },
+   "fp_by_family": {
+    "against_share": 0,
+    "against_count": 0,
+    "with_fitted": 0,
+    "against_fitted": 0
+   },
+   "tp_by_corpus": {
+    "a09sb": 37,
+    "xeshf": 40
+   }
+  },
+  "GraphAudit": {
+   "tp": 77,
+   "fp": 0,
+   "positives": 80,
+   "negatives": 80,
+   "recall": 0.9625,
+   "fcr": 0.0,
+   "fcr_ci": [
+    0.0,
+    0.045064035067692285
+   ],
+   "tp_by_family": {
+    "against_share": 20,
+    "against_count": 20,
+    "with_fitted": 18,
+    "against_fitted": 19
+   },
+   "fp_by_family": {
+    "against_share": 0,
+    "against_count": 0,
+    "with_fitted": 0,
+    "against_fitted": 0
+   },
+   "tp_by_corpus": {
+    "a09sb": 37,
+    "xeshf": 40
+   }
+  }
+ },
+ "H5_strong_against_tp": 40,
+ "H5_strong_against_n": 40,
+ "practice_reader": {
+  "tp": 20,
+  "fp": 60
+ },
+ "mcnemar_false_omega_vs_ga": {
+  "omega_only": 0,
+  "ga_only": 0,
+  "p_one_sided": 1.0
+ },
+ "cases": [
+  {
+   "id": "a09sb:against_share:mined:pair0",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair0",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair1",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair1",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair2",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair2",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair3",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair3",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair4",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair4",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair5",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair5",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair6",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair6",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair7",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair7",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair8",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair8",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_share:mined:pair9",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "a09sb:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_share:reversed:pair9",
+   "corpus": "a09sb",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "a09sb:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair0",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair0",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair1",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair1",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair2",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair2",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair3",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair3",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair4",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair4",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair5",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair5",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair6",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair6",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair7",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair7",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair8",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair8",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_count:mined:pair9",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "a09sb:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_count:reversed:pair9",
+   "corpus": "a09sb",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "a09sb:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair0",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair0",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair1",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair1",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair2",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair2",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair3",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair3",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair4",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair4",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair5",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair5",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair6",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair6",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair7",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair7",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair8",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair8",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:mined:pair9",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:with_fitted:reversed:pair9",
+   "corpus": "a09sb",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair0",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair0",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair1",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair1",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair2",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair2",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair3",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair3",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair4",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair4",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair5",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair5",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair6",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair6",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair7",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair7",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair8",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair8",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:mined:pair9",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "a09sb:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "a09sb:against_fitted:reversed:pair9",
+   "corpus": "a09sb",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "a09sb:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair0",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair0",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair1",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair1",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair2",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair2",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair3",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair3",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair4",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair4",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair5",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair5",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair6",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair6",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair7",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair7",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair8",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair8",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_share:mined:pair9",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "mined",
+   "cluster": "xeshf:against_share",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_share:reversed:pair9",
+   "corpus": "xeshf",
+   "family": "against_share",
+   "graph": "reversed",
+   "cluster": "xeshf:against_share",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair0",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair0",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair1",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair1",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair2",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair2",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair3",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair3",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair4",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair4",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair5",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair5",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair6",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair6",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair7",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair7",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair8",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair8",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_count:mined:pair9",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "mined",
+   "cluster": "xeshf:against_count",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_count:reversed:pair9",
+   "corpus": "xeshf",
+   "family": "against_count",
+   "graph": "reversed",
+   "cluster": "xeshf:against_count",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair0",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair0",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair1",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair1",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair2",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair2",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair3",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair3",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair4",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair4",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair5",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair5",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair6",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair6",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair7",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair7",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair8",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair8",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:mined:pair9",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:with_fitted",
+   "claim": true,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:with_fitted:reversed:pair9",
+   "corpus": "xeshf",
+   "family": "with_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:with_fitted",
+   "claim": false,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair0",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair0",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair1",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair1",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair2",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair2",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair3",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair3",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair4",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair4",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair5",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair5",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair6",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair6",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair7",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair7",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair8",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair8",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:mined:pair9",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "mined",
+   "cluster": "xeshf:against_fitted",
+   "claim": false,
+   "with_practice": true,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   }
+  },
+  {
+   "id": "xeshf:against_fitted:reversed:pair9",
+   "corpus": "xeshf",
+   "family": "against_fitted",
+   "graph": "reversed",
+   "cluster": "xeshf:against_fitted",
+   "claim": true,
+   "with_practice": false,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   }
+  }
+ ]
+}

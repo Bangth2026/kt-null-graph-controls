@@ -1,0 +1,3 @@
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:252: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+{'graph': 'ASSISTments 2009-10 transition', 'edges': 1196, 'z_current': 3.4795161226055593, 'p_current': 0.001996007984031936, 'z_besag_clifford': 3.433078353325231, 'p_besag_clifford': 0.001996007984031936}

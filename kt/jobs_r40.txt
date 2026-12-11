@@ -1,0 +1,30 @@
+auditorig test_bkt_3101 discovery
+auditorig test_bkt_3101 confirmation
+looporig test_bkt_3101
+auditorig test_mix_3101 discovery
+auditorig test_mix_3101 confirmation
+looporig test_mix_3101
+auditorig test_pfa_3101 discovery
+auditorig test_pfa_3101 confirmation
+looporig test_pfa_3101
+auditorig test_pfa0_3101 discovery
+auditorig test_pfa0_3101 confirmation
+looporig test_pfa0_3101
+auditorig test_kss_3101 discovery
+auditorig test_kss_3101 confirmation
+looporig test_kss_3101
+auditorig test_bkt_3102 discovery
+auditorig test_bkt_3102 confirmation
+looporig test_bkt_3102
+auditorig test_mix_3102 discovery
+auditorig test_mix_3102 confirmation
+looporig test_mix_3102
+auditorig test_pfa_3102 discovery
+auditorig test_pfa_3102 confirmation
+looporig test_pfa_3102
+auditorig test_pfa0_3102 discovery
+auditorig test_pfa0_3102 confirmation
+looporig test_pfa0_3102
+auditorig test_kss_3102 discovery
+auditorig test_kss_3102 confirmation
+looporig test_kss_3102

@@ -1,0 +1,25 @@
+{
+ "release": 28,
+ "registered": "2026-12-11, before any audit of this test was run (two timing runs of a09sb and xes sym_count, subsample 20, were executed while the script was written; only their run time, learner count and edge count were read, and both output files were deleted unread; both are rerun)",
+ "purpose": "Third held-out test of the unchanged GraphAudit rule (Algorithm 6). Asks whether the kappa tier stops symmetric dependence that the omega tier lets through on corpora that no orientation test was designed on, and whether the rule holds when the dependence has a functional form other than the one Eq. (4) assumes (count of mastered neighbours instead of share).",
+ "motivation": "Reviewer report on V8 (R2: kappa changed no held-out decision; R3: kappa may be sensitive to practice order). Development diagnostic before registration (sim-PFA-mix, r42_diag): a count-form kappa orients the true graph that the share-form kappa does not, and falsely orients the share-form symmetric control of DBE-KT22 (p = 0.016); no rule was changed after this diagnostic.",
+ "corpora": {"a09sb": "ASSISTments 2009-10 skill-builder (corrected release), original problems, first 200 answers of learners with at least 15; 50% of discovery learners per subsample",
+             "xes": "XES3G5M as in release 27; 25% of discovery learners per subsample"},
+ "subsamples": "20-39 (earlier releases used 0-9); subsamples 2i and 2i+1 form one case (discovery, confirmation): 10 cases per corpus, family and graph",
+ "graph": "mined: the 100 most frequent unordered pairs of distinct consecutive KCs among all discovery learners, each oriented by its more frequent direction; reversed: its transpose",
+ "families": {
+  "fwd_share": "lambda_f = 2, lambda_b = 0, share of mastered in-neighbours (Eq. 4 form)",
+  "fwd_count": "lambda_f = 2 / mean degree, lambda_b = 0, number of mastered in-neighbours",
+  "sym_share": "lambda_f = lambda_b = 2, shares",
+  "sym_count": "lambda_f = lambda_b = 2 / mean degree, counts"},
+ "base": "theta_u + beta_k + gamma x fitted to the real answers of each subsample (additive model); answers redrawn sequentially on the real KC sequences",
+ "labels": "mined on fwd logs: true claim (40 cases). reversed on fwd logs and both graphs on sym logs: false claim (120 cases).",
+ "rules_compared": ["rewired", "+ sequence null", "+ omega", "+ kappa", "GraphAudit (omega and kappa)"],
+ "audit_settings": "M = 500 rewirings, D = 100 sequence-null redraws, Dk = 60 kappa redraws, alpha = 0.05; count-form kappa computed as a diagnostic only",
+ "hypotheses": {
+  "H1 (primary)": "GraphAudit certifies at most 1 of the 120 false claims (Clopper-Pearson upper bound 4.6% at 1/120).",
+  "H2": "On the 80 symmetric-dependence cases the omega-only rule certifies more cases than GraphAudit (one-sided exact McNemar, alpha = 0.05).",
+  "H3": "GraphAudit certifies at least 24 of the 40 true claims (recall >= 0.6)."},
+ "secondary": "KSS diagnostic (r42_kss.py): 16,000 fresh learners of test_kss_3101 (seeds 6161-6164); theta-hat of the true graph and pass rates of the tiers on logs of 2,000, 4,000, 8,000 and 16,000 learners. No hypothesis; reported in full.",
+ "reporting": "All three hypotheses are reported whether they hold or not."
+}

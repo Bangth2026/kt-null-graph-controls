@@ -1,0 +1,442 @@
+{
+ "sim_dbe|truth+distractors|BH": [
+  {
+   "selected": 1,
+   "true": 1
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 1,
+   "true": 1
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe|truth+distractors|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe|transition|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe|transition|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe_mix|truth+distractors|BH": [
+  {
+   "selected": 8,
+   "true": 8
+  },
+  {
+   "selected": 10,
+   "true": 10
+  },
+  {
+   "selected": 1,
+   "true": 1
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 1,
+   "true": 1
+  }
+ ],
+ "sim_dbe_mix|truth+distractors|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe_mix|transition|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_dbe_mix|transition|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix|truth+distractors|BH": [
+  {
+   "selected": 18,
+   "true": 18
+  },
+  {
+   "selected": 14,
+   "true": 14
+  },
+  {
+   "selected": 6,
+   "true": 6
+  },
+  {
+   "selected": 8,
+   "true": 8
+  },
+  {
+   "selected": 2,
+   "true": 2
+  }
+ ],
+ "sim_pfa_mix|truth+distractors|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix|transition|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix|transition|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix0|truth+distractors|BH": [
+  {
+   "selected": 1,
+   "true": 1
+  },
+  {
+   "selected": 2,
+   "true": 2
+  },
+  {
+   "selected": 1,
+   "true": 1
+  },
+  {
+   "selected": 3,
+   "true": 3
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix0|truth+distractors|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix0|transition|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_pfa_mix0|transition|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_kss|truth+distractors|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 2,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_kss|truth+distractors|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_kss|transition|BH": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ],
+ "sim_kss|transition|BY": [
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  },
+  {
+   "selected": 0,
+   "true": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "release": 26,
+ "registered": "2026-12-11, before any test world (r40_worlds.py) was generated or audited",
+ "purpose": "Evaluate GraphAudit against the claims it certifies, on ten held-out worlds with new true graphs and new random streams.",
+ "decision_rule": "Algorithm 6 of release 24 unchanged: dependence (rewired and sequence nulls) and orientation (omega and kappa) at alpha = 0.05 on discovery (70%) and confirmation (30%) learners; 500 rewirings, 200 redraws, 100 refits for kappa.",
+ "claim_labels": {
+  "link_precision": "share of the candidate's edges whose unordered pair is linked in the true graph",
+  "orientation_accuracy": "among those edges, share oriented as in the true graph",
+  "positive": "link_precision >= 0.5 and orientation_accuracy >= 0.75",
+  "negative": "link_precision < 0.2 or orientation_accuracy <= 0.6",
+  "excluded": "anything else"
+ },
+ "consequence_label": "as in release 25 (gating effect on 2,000 fresh learners against no gate and against the world's rewired graph); reported separately",
+ "development_result_that_motivated_this": "results_r40/log_grid_*.txt: edge-level pruning of candidate graphs (GraphAudit-R) changed gating effects non-monotonically (true graph of sim-PFA-mix0 +1.37 unpruned, about -2 pruned), so consequence cannot be used as the label of an audit of edges.",
+ "test_worlds": ["test_bkt_3101","test_mix_3101","test_pfa_3101","test_pfa0_3101","test_kss_3101","test_bkt_3102","test_mix_3102","test_pfa_3102","test_pfa0_3102","test_kss_3102"],
+ "rules_compared": ["rewired", "+ sequence null", "+ omega", "+ kappa", "GraphAudit (omega and kappa)"],
+ "statistics": "MCC with cluster bootstrap over worlds (2,000 replicates), exact McNemar against GraphAudit, Clopper-Pearson intervals for false-certification rates"
+}
