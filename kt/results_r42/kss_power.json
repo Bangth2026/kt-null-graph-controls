@@ -1,0 +1,42 @@
+{
+ "2000": {
+  "logs": 8,
+  "theta_true": 0.005096459950994704,
+  "z_rew": 0.5656803478295264,
+  "dependence_pass": 1,
+  "omega_pass": 0,
+  "kappa_pass": 0,
+  "reversed_omega": 0,
+  "reversed_kappa": 4
+ },
+ "4000": {
+  "logs": 4,
+  "theta_true": 0.006269452424261418,
+  "z_rew": 0.9520010263631498,
+  "dependence_pass": 0,
+  "omega_pass": 0,
+  "kappa_pass": 0,
+  "reversed_omega": 0,
+  "reversed_kappa": 3
+ },
+ "8000": {
+  "logs": 2,
+  "theta_true": 0.008833601804388008,
+  "z_rew": 1.6386252101394838,
+  "dependence_pass": 0,
+  "omega_pass": 0,
+  "kappa_pass": 0,
+  "reversed_omega": 0,
+  "reversed_kappa": 2
+ },
+ "16000": {
+  "logs": 1,
+  "theta_true": 0.0085754778574225,
+  "z_rew": 2.109745000010724,
+  "dependence_pass": 1,
+  "omega_pass": 0,
+  "kappa_pass": 0,
+  "reversed_omega": 0,
+  "reversed_kappa": 1
+ }
+}

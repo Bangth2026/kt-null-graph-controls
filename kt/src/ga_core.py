@@ -234,8 +234,14 @@ def rewire_old(G, seed):
     return r(G, seed)[0] > 0
 
 
-def rewirings(G, M=500, seed=7000, old=False):
-    """M rewirings of G as arrays of flat edge indices (row * K + col)."""
+def rewirings(G, M=500, seed=7000, old=False, exact=False):
+    """M rewirings of G as arrays of flat edge indices (row * K + col).
+    exact=True (release 28): parallel construction of Besag & Clifford (1989). The chain is reversible, so running it
+    from G to a hidden state H* and then M times from H* makes G, H_1..H_M exchangeable under the null and the rank
+    p-value exact. Default False reproduces every audit of releases 24-27."""
+    if exact and not old:
+        Hs = rewire(G, seed - 1)
+        return [np.flatnonzero(rewire(Hs, seed + r).ravel()) for r in range(M)]
     return [np.flatnonzero((rewire_old(G, seed + r) if old else rewire(G, seed + r)).ravel()) for r in range(M)]
 
 

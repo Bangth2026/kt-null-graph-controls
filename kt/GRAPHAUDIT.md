@@ -59,3 +59,15 @@ Pre-registration: `kt/prereg/r40_claim_benchmark.json` (commit fccd6bb, before a
 | `r41_combined.py` | claim benchmark with the 45 XES3G5M cases added (373 cases, `results_r41/combined.json`) |
 
 Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M audit). Data: XES3G5M official release (github.com/ai4ed/XES3G5M); `data/xes3g5m.parquet` is rebuilt from `kc_level/train_valid_sequences.csv` as described in the pre-registration.
+
+## Release 28 (ESWA V9): third held-out test, orientation diagnostics, KSS power, exact rewired p-values
+
+- Pre-registration `kt/prereg/r42_orientation.json` (commit 93f7ad0), pushed before any registered run.
+- `src/r42_heldout3.py`: answers redrawn on the real KC sequences of the ASSISTments 2009-10 skill builder and XES3G5M,
+  mined graph of 100 transitions, forward and symmetric dependence in share and count form (160 cases).
+  All three hypotheses held: GraphAudit 0/120 false and 40/40 true certifications; omega rule 22/80 symmetric cases
+  certified (McNemar 22:0, p = 2.4e-7).
+- `src/r42_combined.py`: 533-case benchmark; held-out tests pooled: GraphAudit 1/210 false certifications.
+- `src/ga_kappa2.py`: count-form and progress-adjusted kappa (diagnostics only, not part of any rule).
+- `src/r42_kss.py`: KSS world with 16,000 fresh learners (power of the dependence tier).
+- `src/r42_bc.py` and `ga_core.rewirings(exact=True)`: Besag-Clifford parallel construction; default unchanged.
