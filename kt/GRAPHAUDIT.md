@@ -86,3 +86,13 @@ Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M a
 - `src/r43_bc.py`: Besag-Clifford exact rewired p-value for the ASSISTments 2009-10 transition-built graph.
 - `src/r43_fig.py`: Fig. 4 of the manuscript.
 - Not run (registered secondary): three further 16,000-learner KSS logs; the KSS world file needs the DBE-KT22 release.
+
+## Release 30 (ESWA V11)
+
+| Script | What it does |
+|---|---|
+| `r45_absence.py` | Algorithm 6: decisive sample size (REJECTED when theta_hat + 1.645 SE < theta_min, else COLLECT-DATA with n_hat) |
+| `r45_heldout5.py pilot/follow/reference/analyse` | fifth held-out test, pre-registered in `prereg/r45_heldout5.json` (commit 0ad3dd2); results in `results_r45/` |
+| `r43_kss.py gen/audit/analyse` | the three 16,000-learner KSS logs registered with the fourth test; results in `results_r44/` |
+| `rebuild_worlds.py` | rebuilds every simulated world from `graphs_r20/sim_dbe_world.npz`; regenerated KSS chunk 0 equals the archived one |
+| `prep_xes_official.py`, `r45_xes_official.py` | XES3G5M rebuilt from the official release archive (SHA-256 62d145bd...5072f73) and the main audit on it (`results_r45/real_xes_official.json`) |

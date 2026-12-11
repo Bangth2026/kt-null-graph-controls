@@ -1,0 +1,119 @@
+{
+ "logs": {
+  "0": {
+   "true": {
+    "theta": 0.0085754778574225,
+    "z_rew": 2.109745000010724,
+    "p_rew": 0.029850746268656716,
+    "p_seq": 0.04950495049504951,
+    "p_omega": 0.7029702970297029,
+    "p_kappa": 1.0,
+    "rew": true,
+    "seq": true,
+    "omega": false,
+    "kappa": false
+   },
+   "reversed": {
+    "theta": 0.005349402759735678,
+    "z_rew": 2.0370426918053695,
+    "p_rew": 0.03482587064676617,
+    "p_seq": 0.04950495049504951,
+    "p_omega": 0.3069306930693069,
+    "p_kappa": 0.01639344262295082,
+    "rew": true,
+    "seq": true,
+    "omega": false,
+    "kappa": true
+   }
+  },
+  "1": {
+   "true": {
+    "theta": 0.01875976917956634,
+    "z_rew": 4.019578276640563,
+    "p_rew": 0.004975124378109453,
+    "p_seq": 0.009900990099009901,
+    "p_omega": 0.019801980198019802,
+    "p_kappa": 1.0,
+    "rew": true,
+    "seq": true,
+    "omega": true,
+    "kappa": false
+   },
+   "reversed": {
+    "theta": 0.0029263567207507353,
+    "z_rew": 1.17471421034787,
+    "p_rew": 0.12437810945273632,
+    "p_seq": 0.22772277227722773,
+    "p_omega": 0.9900990099009901,
+    "p_kappa": 0.01639344262295082,
+    "rew": false,
+    "seq": false,
+    "omega": false,
+    "kappa": true
+   }
+  },
+  "2": {
+   "true": {
+    "theta": 0.011032184761804136,
+    "z_rew": 2.471638422187675,
+    "p_rew": 0.009950248756218905,
+    "p_seq": 0.009900990099009901,
+    "p_omega": 0.6039603960396039,
+    "p_kappa": 1.0,
+    "rew": true,
+    "seq": true,
+    "omega": false,
+    "kappa": false
+   },
+   "reversed": {
+    "theta": 0.011822186835396974,
+    "z_rew": 4.564410184990748,
+    "p_rew": 0.004975124378109453,
+    "p_seq": 0.009900990099009901,
+    "p_omega": 0.40594059405940597,
+    "p_kappa": 0.01639344262295082,
+    "rew": true,
+    "seq": true,
+    "omega": false,
+    "kappa": true
+   }
+  },
+  "3": {
+   "true": {
+    "theta": 0.01717220360123625,
+    "z_rew": 4.335888619054014,
+    "p_rew": 0.004975124378109453,
+    "p_seq": 0.009900990099009901,
+    "p_omega": 0.019801980198019802,
+    "p_kappa": 1.0,
+    "rew": true,
+    "seq": true,
+    "omega": true,
+    "kappa": false
+   },
+   "reversed": {
+    "theta": 0.00048364266409113316,
+    "z_rew": 0.17147777703241873,
+    "p_rew": 0.42786069651741293,
+    "p_seq": 0.504950495049505,
+    "p_omega": 0.9900990099009901,
+    "p_kappa": 0.01639344262295082,
+    "rew": false,
+    "seq": false,
+    "omega": false,
+    "kappa": true
+   }
+  }
+ },
+ "pairs": {
+  "0-1": {
+   "true": false,
+   "reversed": false
+  },
+  "2-3": {
+   "true": false,
+   "reversed": false
+  }
+ },
+ "prediction_reversed_certified_on_neither_pair": true
+}

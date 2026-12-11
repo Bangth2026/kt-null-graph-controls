@@ -1,0 +1,216 @@
+{
+ "H7_wrong_rejections": 1,
+ "H7_DEP+_cases": {
+  "pilot": 48,
+  "follow": 2
+ },
+ "H7_holds": true,
+ "H8": {
+  "unsupported_alg6": 1,
+  "unsupported_calibrated": 14,
+  "discordant_calib_only": 13,
+  "discordant_alg6_only": 0,
+  "p_one_sided": 0.0001220703125
+ },
+ "H8_holds": true,
+ "H9": {
+  "undecided": 23,
+  "with_n_hat_le_cap": 18,
+  "decided": 14
+ },
+ "H9_holds": true,
+ "pilot_outcomes_by_class": {
+  "DEP+": {
+   "dependence": 45,
+   "undecided": 2,
+   "absent": 1
+  },
+  "DEP-": {
+   "absent": 14,
+   "undecided": 10,
+   "dependence": 3
+  },
+  "ambiguous": {
+   "undecided": 11,
+   "dependence": 4
+  }
+ },
+ "calibrated_outcomes_by_class": {
+  "DEP+": {
+   "dependence": 45,
+   "absent": 3
+  },
+  "DEP-": {
+   "absent": 24,
+   "dependence": 3
+  },
+  "ambiguous": {
+   "absent": 11,
+   "dependence": 4
+  }
+ },
+ "follow_outcomes_by_class": {
+  "DEP+": {
+   "dependence": 2
+  },
+  "DEP-": {
+   "absent": 10
+  },
+  "ambiguous": {
+   "undecided": 4,
+   "dependence": 4,
+   "absent": 3
+  }
+ },
+ "n_hat_median_by_family": {
+  "bkt": 9417.0,
+  "kss": 14545.0,
+  "mix": 1256.0,
+  "pfa": 575.0,
+  "pfa0": null
+ },
+ "capped": 5,
+ "jackknife_se_over_spread_median": 1.4830157735709681,
+ "ref": {
+  "test_bkt_3101": {
+   "true": [
+    7.5,
+    0.56
+   ],
+   "reversed": [
+    3.97,
+    0.92
+   ],
+   "rewired": [
+    1.72,
+    0.7
+   ]
+  },
+  "test_mix_3101": {
+   "true": [
+    5.57,
+    0.11
+   ],
+   "reversed": [
+    4.84,
+    0.11
+   ],
+   "rewired": [
+    0.13,
+    0.1
+   ]
+  },
+  "test_pfa_3101": {
+   "true": [
+    6.4,
+    0.1
+   ],
+   "reversed": [
+    4.82,
+    0.1
+   ],
+   "rewired": [
+    0.14,
+    0.07
+   ]
+  },
+  "test_pfa0_3101": {
+   "true": [
+    1.29,
+    0.05
+   ],
+   "reversed": [
+    1.18,
+    0.07
+   ],
+   "rewired": [
+    0.12,
+    0.05
+   ]
+  },
+  "test_kss_3101": {
+   "true": [
+    1.55,
+    0.46
+   ],
+   "reversed": [
+    0.72,
+    0.29
+   ],
+   "rewired": [
+    0.74,
+    0.4
+   ]
+  },
+  "test_bkt_3102": {
+   "true": [
+    8.0,
+    0.44
+   ],
+   "reversed": [
+    4.82,
+    0.7
+   ],
+   "rewired": [
+    -1.17,
+    0.61
+   ]
+  },
+  "test_mix_3102": {
+   "true": [
+    5.38,
+    0.08
+   ],
+   "reversed": [
+    4.65,
+    0.11
+   ],
+   "rewired": [
+    -0.48,
+    0.09
+   ]
+  },
+  "test_pfa_3102": {
+   "true": [
+    6.36,
+    0.09
+   ],
+   "reversed": [
+    4.67,
+    0.09
+   ],
+   "rewired": [
+    -0.56,
+    0.06
+   ]
+  },
+  "test_pfa0_3102": {
+   "true": [
+    1.35,
+    0.06
+   ],
+   "reversed": [
+    1.07,
+    0.06
+   ],
+   "rewired": [
+    -0.03,
+    0.06
+   ]
+  },
+  "test_kss_3102": {
+   "true": [
+    2.24,
+    0.36
+   ],
+   "reversed": [
+    0.2,
+    0.19
+   ],
+   "rewired": [
+    -0.34,
+    0.36
+   ]
+  }
+ }
+}

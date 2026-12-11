@@ -1,0 +1,26 @@
+{
+ "0.005": {
+  "rejected": 7,
+  "undecided": 31,
+  "wrong": 1,
+  "unsupported": 1,
+  "calib_unsupported": 16,
+  "nhat_median": 36587.0
+ },
+ "0.01": {
+  "rejected": 15,
+  "undecided": 23,
+  "wrong": 1,
+  "unsupported": 1,
+  "calib_unsupported": 14,
+  "nhat_median": 10874.0
+ },
+ "0.02": {
+  "rejected": 22,
+  "undecided": 16,
+  "wrong": 0,
+  "unsupported": 2,
+  "calib_unsupported": 9,
+  "nhat_median": 3613.0
+ }
+}

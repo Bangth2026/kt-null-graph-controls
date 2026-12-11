@@ -1,3 +1,8 @@
+"""Release 30: rebuild every simulated world (sim_kss and the ten held-out worlds) from the archived file
+graphs_r20/sim_dbe_world.npz, then check that chunk 0 of the KSS logs of release 28 is reproduced exactly.
+Usage: KT_ROOT=<dir> python rebuild_worlds.py   (copies graphs_r20/sim_dbe_world.npz and sim_dbe_true.json into $KT_ROOT/data first;
+       sim_dbe.parquet only supplies KC names, which a stub with names k0..k58 replaces)
+"""
 import sys, os, time, numpy as np, pandas as pd
 sys.path.insert(0,'/home/claude/repo/kt/src')
 import r38_online as O, r20_sim as S, r40_worlds as TW, r25_sim as P
