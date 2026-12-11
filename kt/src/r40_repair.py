@@ -153,6 +153,11 @@ def cmd_auditorig(world, part):
     jdump(r, f'audit_orig_{world}_{part}')
 
 
+def cmd_looporig(world):
+    _, K, names, tr, _ = world_parts(world); G = get_candidates(world, names, K, tr)
+    jdump(dict(world=world, effect=gating_effects(world, G), edges={g: int(A.sum()) for g, A in G.items()}), f'loop_orig_{world}')
+
+
 def cmd_loop(world):
     c_dep, c_or = frozen(); zu, zd, G = load_pairz(world)
     H = {f'repaired:{g}': repair(A, zu, zd, c_dep, c_or)[0] for g, A in G.items()}
@@ -164,4 +169,4 @@ def cmd_loop(world):
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'auditorig': cmd_auditorig(a[1], a[2])
-    else: {'edges': cmd_edges, 'loopgrid': cmd_loopgrid, 'confirm': cmd_confirm, 'loop': cmd_loop}[a[0]](a[1])
+    else: {'edges': cmd_edges, 'looporig': cmd_looporig, 'loopgrid': cmd_loopgrid, 'confirm': cmd_confirm, 'loop': cmd_loop}[a[0]](a[1])

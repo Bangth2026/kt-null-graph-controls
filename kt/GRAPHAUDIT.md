@@ -37,3 +37,14 @@ Job lists: `kt/jobs_r38_*.txt` (run with `src/r38_runq.sh` / `src/r38_runq2.sh`)
 | `r39_benchmark.py` | 218 audits with a known correct decision (55 online-study graphs, 94 corpus-matched control cases, 69 transition-built graphs on real KC sequences without a prerequisite effect); five decision rules applied with Algorithm 6 (discovery and confirmation logs); MCC with cluster-bootstrap intervals, exact McNemar tests, per-test level 0.01/0.05/0.10, POKS and IITA on single logs |
 
 No new audit is run: the script reads `kt/results_r38/`. Output: `kt/results_r39/benchmark.json`, `benchmark_stdout.txt`. Run: `python kt/src/r39_benchmark.py`.
+
+# Release 26 (ESWA V7): pre-registered claim benchmark on held-out worlds
+
+| Script | What it does |
+|---|---|
+| `r40_worlds.py build` | ten held-out worlds (two new true graphs x five learner families), new random streams |
+| `r40_repair.py auditorig/looporig <world>` | release-24 audit (discovery, confirmation) and gating effects of the 11 candidates of a test world |
+| `r40_repair.py edges/loopgrid <world>` | development of edge-level repair (negative result, Appendix F) |
+| `r40_claims.py`, `r40_claims.py combined` | claim-level benchmark: 55 development + 110 held-out + 163 real-sequence cases; `results_r40/claims.json`, `claims_combined.json` |
+
+Pre-registration: `kt/prereg/r40_claim_benchmark.json` (commit fccd6bb, before any test world existed). Data for the test worlds are rebuilt from DBE-KT22 (`prep_r20.py dbe`) and `r20_sim.py`, `r22_sim.py`, `r25_sim.py`, `r33_sim0.py`, `r38_online.py kss`.
