@@ -1,0 +1,21 @@
+sim_dbe_mix 0.0 0.0 {'true': 0.51, 'reversed': -0.51, 'random_orientation': -0.42, 'transition': -0.14, 'rewired': 0.2, 'drop20': 0.29, 'drop50': 0.05, 'add20': 0.51, 'add50': 0.51, 'flip20': -0.25, 'flip50': -0.43}
+sim_dbe_mix 0.0 0.5 {'true': 0.79, 'reversed': -0.73, 'random_orientation': -0.29, 'transition': -0.0, 'rewired': 0.34, 'drop20': 0.56, 'drop50': 0.18, 'add20': 0.82, 'add50': 0.88, 'flip20': 0.01, 'flip50': -0.53}
+sim_dbe_mix 0.0 1.0 {'true': 0.74, 'reversed': -0.74, 'random_orientation': -0.34, 'transition': 0.0, 'rewired': 0.23, 'drop20': 0.53, 'drop50': 0.1, 'add20': 0.76, 'add50': 0.83, 'flip20': -0.07, 'flip50': -0.55}
+sim_dbe_mix 0.0 2.0 {'true': 0.87, 'reversed': -0.77, 'random_orientation': -0.4, 'transition': 0.0, 'rewired': 0.24, 'drop20': 0.57, 'drop50': 0.12, 'add20': 0.92, 'add50': 1.01, 'flip20': -0.06, 'flip50': -0.55}
+sim_dbe_mix 0.0 99.0 {'true': 0.91, 'reversed': -0.81, 'random_orientation': -0.42, 'transition': 0.0, 'rewired': 0.25, 'drop20': 0.59, 'drop50': 0.12, 'add20': 0.94, 'add50': 1.02, 'flip20': 0.03, 'flip50': -0.6}
+sim_dbe_mix 1.0 0.0 {'true': 0.51, 'reversed': -0.51, 'random_orientation': -0.42, 'transition': -0.36, 'rewired': 0.07, 'drop20': 0.29, 'drop50': 0.05, 'add20': 0.5, 'add50': 0.5, 'flip20': -0.25, 'flip50': -0.43}
+sim_dbe_mix 1.0 0.5 {'true': 0.79, 'reversed': -0.73, 'random_orientation': -0.29, 'transition': -0.18, 'rewired': 0.08, 'drop20': 0.56, 'drop50': 0.18, 'add20': 0.84, 'add50': 0.79, 'flip20': 0.01, 'flip50': -0.53}
+sim_dbe_mix 1.0 1.0 {'true': 0.74, 'reversed': -0.74, 'random_orientation': -0.34, 'transition': 0.02, 'rewired': 0.0, 'drop20': 0.53, 'drop50': 0.1, 'add20': 0.78, 'add50': 0.76, 'flip20': -0.07, 'flip50': -0.55}
+sim_dbe_mix 1.0 2.0 {'true': 0.87, 'reversed': -0.77, 'random_orientation': -0.4, 'transition': 0.0, 'rewired': 0.02, 'drop20': 0.57, 'drop50': 0.12, 'add20': 0.93, 'add50': 0.88, 'flip20': -0.06, 'flip50': -0.55}
+sim_dbe_mix 1.0 99.0 {'true': 0.91, 'reversed': -0.81, 'random_orientation': -0.42, 'transition': -0.01, 'rewired': 0.02, 'drop20': 0.59, 'drop50': 0.12, 'add20': 0.96, 'add50': 0.92, 'flip20': 0.03, 'flip50': -0.6}
+sim_dbe_mix 2.0 0.0 {'true': 0.33, 'reversed': -0.49, 'random_orientation': -0.45, 'transition': -0.4, 'rewired': 0.05, 'drop20': 0.21, 'drop50': 0.02, 'add20': 0.33, 'add50': 0.33, 'flip20': -0.31, 'flip50': -0.46}
+sim_dbe_mix 2.0 0.5 {'true': 0.59, 'reversed': -0.7, 'random_orientation': -0.39, 'transition': -1.05, 'rewired': 0.05, 'drop20': 0.47, 'drop50': 0.17, 'add20': 0.62, 'add50': 0.6, 'flip20': -0.09, 'flip50': -0.54}
+sim_dbe_mix 2.0 1.0 {'true': 0.59, 'reversed': -0.75, 'random_orientation': -0.41, 'transition': -1.45, 'rewired': -0.03, 'drop20': 0.42, 'drop50': 0.1, 'add20': 0.6, 'add50': 0.59, 'flip20': -0.18, 'flip50': -0.58}
+sim_dbe_mix 2.0 2.0 {'true': 0.66, 'reversed': -0.78, 'random_orientation': -0.49, 'transition': -1.55, 'rewired': -0.01, 'drop20': 0.44, 'drop50': 0.1, 'add20': 0.67, 'add50': 0.67, 'flip20': -0.17, 'flip50': -0.6}
+sim_dbe_mix 2.0 99.0 {'true': 0.67, 'reversed': -0.8, 'random_orientation': -0.54, 'transition': -1.51, 'rewired': -0.01, 'drop20': 0.47, 'drop50': 0.1, 'add20': 0.71, 'add50': 0.68, 'flip20': -0.14, 'flip50': -0.66}
+sim_dbe_mix 3.0 0.0 {'true': 0.4, 'reversed': -0.57, 'random_orientation': -0.43, 'transition': -0.6, 'rewired': 0.04, 'drop20': 0.29, 'drop50': 0.03, 'add20': 0.42, 'add50': 0.4, 'flip20': -0.24, 'flip50': -0.5}
+sim_dbe_mix 3.0 0.5 {'true': 0.6, 'reversed': -0.73, 'random_orientation': -0.38, 'transition': -0.88, 'rewired': 0.04, 'drop20': 0.47, 'drop50': 0.17, 'add20': 0.6, 'add50': 0.6, 'flip20': -0.1, 'flip50': -0.56}
+sim_dbe_mix 3.0 1.0 {'true': 0.65, 'reversed': -0.77, 'random_orientation': -0.46, 'transition': -1.06, 'rewired': 0.04, 'drop20': 0.41, 'drop50': 0.09, 'add20': 0.63, 'add50': 0.64, 'flip20': -0.15, 'flip50': -0.59}
+sim_dbe_mix 3.0 2.0 {'true': 0.69, 'reversed': -0.79, 'random_orientation': -0.53, 'transition': -0.99, 'rewired': 0.04, 'drop20': 0.41, 'drop50': 0.09, 'add20': 0.7, 'add50': 0.69, 'flip20': -0.2, 'flip50': -0.6}
+sim_dbe_mix 3.0 99.0 {'true': 0.69, 'reversed': -0.83, 'random_orientation': -0.6, 'transition': -1.34, 'rewired': 0.04, 'drop20': 0.41, 'drop50': 0.09, 'add20': 0.7, 'add50': 0.69, 'flip20': -0.17, 'flip50': -0.65}
+loopgrid_sim_dbe_mix written

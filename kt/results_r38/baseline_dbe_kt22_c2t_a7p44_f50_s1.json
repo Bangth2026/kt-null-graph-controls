@@ -1,0 +1,21 @@
+{
+ "transition": {
+  "poks_share": 0.0,
+  "poks_z": -0.8458993466142333,
+  "poks_p": 1.0,
+  "iita_fit": -3.125025412259834,
+  "iita_z": 3.0032960943390288,
+  "iita_p": 0.009900990099009901,
+  "iita_reversed_better": false
+ },
+ "planted": {
+  "poks_share": 0.02,
+  "poks_z": 0.6083790164535484,
+  "poks_p": 0.48756218905472637,
+  "iita_fit": -0.11695775576210941,
+  "iita_z": 1.5546864225996437,
+  "iita_p": 0.019801980198019802,
+  "iita_reversed_better": false
+ },
+ "learners": 387
+}

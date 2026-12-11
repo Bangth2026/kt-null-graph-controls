@@ -1,0 +1,2 @@
+sim_pfa_mix 0.0 0.0 {'true': 2.04, 'reversed': -1.1, 'random_orientation': -1.03, 'transition': 0.04, 'rewired': 0.36, 'drop20': 1.45, 'drop50': 0.65, 'add20': 1.79, 'add50': 0.56, 'flip20': 1.39, 'flip50': -0.18}
+sim_pfa_mix 0.0 0.5 {'true': 2.02, 'reversed': -1.59, 'random_orientation': -1.53, 'transition': -0.0, 'rewired': 0.13, 'drop20': 1.38, 'drop50': 0.52, 'add20': 1.85, 'add50': 0.36, 'flip20': 1.34, 'flip50': -0.31}

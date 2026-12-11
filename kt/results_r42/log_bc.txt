@@ -1,0 +1,10 @@
+{'graph': 'DBE-KT22 relations', 'edges': 50, 'z_current': 4.638300525768946, 'p_current': 0.001996007984031936, 'z_besag_clifford': 4.712040529053984, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'DBE-KT22 transition', 'edges': 165, 'z_current': 3.2294985526547855, 'p_current': 0.001996007984031936, 'z_besag_clifford': 3.0722967957287457, 'p_besag_clifford': 0.005988023952095809}
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+{'graph': 'XES3G5M hierarchy', 'edges': 774, 'z_current': 4.834098093221495, 'p_current': 0.001996007984031936, 'z_besag_clifford': 4.962732958102619, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'XES3G5M transition', 'edges': 3720, 'z_current': 13.79652123279583, 'p_current': 0.001996007984031936, 'z_besag_clifford': 13.645748954973206, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'sim_dbe true', 'edges': 50, 'z_current': 8.929325863630208, 'p_current': 0.001996007984031936, 'z_besag_clifford': 8.733294580294531, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'sim_dbe_mix true', 'edges': 50, 'z_current': 15.284231293622037, 'p_current': 0.001996007984031936, 'z_besag_clifford': 15.802159472560147, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'sim_pfa_mix true', 'edges': 50, 'z_current': 16.551494810315265, 'p_current': 0.001996007984031936, 'z_besag_clifford': 17.442278174909365, 'p_besag_clifford': 0.001996007984031936}
+{'graph': 'sim_pfa_mix0 true', 'edges': 50, 'z_current': 8.393334357355009, 'p_current': 0.001996007984031936, 'z_besag_clifford': 7.851791690773997, 'p_besag_clifford': 0.001996007984031936}

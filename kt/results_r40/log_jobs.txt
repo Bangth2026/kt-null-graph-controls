@@ -1,0 +1,34 @@
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+audit_orig_test_bkt_3101_confirmation written
+loop_orig_test_bkt_3101 written
+audit_orig_test_bkt_3101_discovery written
+audit_orig_test_mix_3101_confirmation written
+loop_orig_test_mix_3101 written
+audit_orig_test_mix_3101_discovery written
+audit_orig_test_pfa_3101_confirmation written
+loop_orig_test_pfa_3101 written
+audit_orig_test_pfa_3101_discovery written
+audit_orig_test_pfa0_3101_confirmation written
+loop_orig_test_pfa0_3101 written
+audit_orig_test_pfa0_3101_discovery written
+audit_orig_test_kss_3101_confirmation written
+loop_orig_test_kss_3101 written
+audit_orig_test_kss_3101_discovery written
+audit_orig_test_bkt_3102_confirmation written
+loop_orig_test_bkt_3102 written
+audit_orig_test_bkt_3102_discovery written
+audit_orig_test_mix_3102_confirmation written
+loop_orig_test_mix_3102 written
+audit_orig_test_mix_3102_discovery written
+audit_orig_test_pfa_3102_confirmation written
+loop_orig_test_pfa_3102 written
+audit_orig_test_pfa_3102_discovery written
+audit_orig_test_pfa0_3102_confirmation written
+loop_orig_test_pfa0_3102 written
+audit_orig_test_pfa0_3102_discovery written
+audit_orig_test_kss_3102_confirmation written
+loop_orig_test_kss_3102 written
+audit_orig_test_kss_3102_discovery written

@@ -1,0 +1,5899 @@
+{
+ "n_dev": 55,
+ "n_test": 110,
+ "test_worlds_done": [
+  "test_bkt_3101",
+  "test_bkt_3102",
+  "test_kss_3101",
+  "test_kss_3102",
+  "test_mix_3101",
+  "test_mix_3102",
+  "test_pfa0_3101",
+  "test_pfa0_3102",
+  "test_pfa_3101",
+  "test_pfa_3102"
+ ],
+ "test": {
+  "claim": {
+   "rewired": {
+    "n": 110,
+    "positives": 60,
+    "tp": 48,
+    "fp": 24,
+    "fn": 12,
+    "tn": 26,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.20254787341673333,
+     0.5163977794943222
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 23,
+     "other_only_right": 15,
+     "p_mcnemar": 0.2558750795433298
+    }
+   },
+   "+ sequence null": {
+    "n": 110,
+    "positives": 60,
+    "tp": 48,
+    "fp": 24,
+    "fn": 12,
+    "tn": 26,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.20254787341673333,
+     0.5163977794943222
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 23,
+     "other_only_right": 15,
+     "p_mcnemar": 0.2558750795433298
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 110,
+    "positives": 60,
+    "tp": 33,
+    "fp": 1,
+    "fn": 27,
+    "tn": 49,
+    "mcc": 0.5710711785948157,
+    "precision": 0.9705882352941176,
+    "recall": 0.55,
+    "false_certification": 0.02,
+    "mcc_ci": [
+     0.36273812505500586,
+     0.7967634085583365
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 0,
+     "p_mcnemar": 1.0
+    }
+   },
+   "+ kappa only": {
+    "n": 110,
+    "positives": 60,
+    "tp": 40,
+    "fp": 6,
+    "fn": 20,
+    "tn": 44,
+    "mcc": 0.5518414496096196,
+    "precision": 0.8695652173913043,
+    "recall": 0.6666666666666666,
+    "false_certification": 0.12,
+    "mcc_ci": [
+     0.3643742958154162,
+     0.7639973391564339
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 5,
+     "other_only_right": 7,
+     "p_mcnemar": 0.7744140625
+    }
+   },
+   "GraphAudit": {
+    "n": 110,
+    "positives": 60,
+    "tp": 33,
+    "fp": 1,
+    "fn": 27,
+    "tn": 49,
+    "mcc": 0.5710711785948157,
+    "precision": 0.9705882352941176,
+    "recall": 0.55,
+    "false_certification": 0.02,
+    "mcc_ci": [
+     0.36273812505500586,
+     0.7967634085583365
+    ]
+   }
+  },
+  "consequence": {
+   "rewired": {
+    "n": 110,
+    "positives": 55,
+    "tp": 32,
+    "fp": 40,
+    "fn": 23,
+    "tn": 15,
+    "mcc": -0.1529438225803745,
+    "precision": 0.4444444444444444,
+    "recall": 0.5818181818181818,
+    "false_certification": 0.7272727272727273,
+    "mcc_ci": [
+     -0.4693260312142275,
+     0.14658168406883954
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 27,
+     "other_only_right": 11,
+     "p_mcnemar": 0.013852965261321515
+    }
+   },
+   "+ sequence null": {
+    "n": 110,
+    "positives": 55,
+    "tp": 32,
+    "fp": 40,
+    "fn": 23,
+    "tn": 15,
+    "mcc": -0.1529438225803745,
+    "precision": 0.4444444444444444,
+    "recall": 0.5818181818181818,
+    "false_certification": 0.7272727272727273,
+    "mcc_ci": [
+     -0.4693260312142275,
+     0.14658168406883954
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 27,
+     "other_only_right": 11,
+     "p_mcnemar": 0.013852965261321515
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 110,
+    "positives": 55,
+    "tp": 21,
+    "fp": 13,
+    "fn": 34,
+    "tn": 42,
+    "mcc": 0.15737789507292674,
+    "precision": 0.6176470588235294,
+    "recall": 0.38181818181818183,
+    "false_certification": 0.23636363636363636,
+    "mcc_ci": [
+     -0.20428792919690833,
+     0.497391688814255
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 0,
+     "p_mcnemar": 1.0
+    }
+   },
+   "+ kappa only": {
+    "n": 110,
+    "positives": 55,
+    "tp": 26,
+    "fp": 20,
+    "fn": 29,
+    "tn": 35,
+    "mcc": 0.11058146711617285,
+    "precision": 0.5652173913043478,
+    "recall": 0.4727272727272727,
+    "false_certification": 0.36363636363636365,
+    "mcc_ci": [
+     -0.2541366019550692,
+     0.46079360270698816
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 7,
+     "other_only_right": 5,
+     "p_mcnemar": 0.7744140625
+    }
+   },
+   "GraphAudit": {
+    "n": 110,
+    "positives": 55,
+    "tp": 21,
+    "fp": 13,
+    "fn": 34,
+    "tn": 42,
+    "mcc": 0.15737789507292674,
+    "precision": 0.6176470588235294,
+    "recall": 0.38181818181818183,
+    "false_certification": 0.23636363636363636,
+    "mcc_ci": [
+     -0.20428792919690833,
+     0.497391688814255
+    ]
+   }
+  },
+  "link": {
+   "rewired": {
+    "n": 110,
+    "positives": 24,
+    "tp": 18,
+    "fp": 54,
+    "fn": 6,
+    "tn": 32,
+    "mcc": 0.10604437767613947,
+    "precision": 0.25,
+    "recall": 0.75,
+    "false_certification": 0.627906976744186,
+    "mcc_ci": [
+     -0.1472362800983249,
+     0.29056450007335677
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 32,
+     "other_only_right": 6,
+     "p_mcnemar": 2.4342560209333897e-05
+    }
+   },
+   "+ sequence null": {
+    "n": 110,
+    "positives": 24,
+    "tp": 18,
+    "fp": 54,
+    "fn": 6,
+    "tn": 32,
+    "mcc": 0.10604437767613947,
+    "precision": 0.25,
+    "recall": 0.75,
+    "false_certification": 0.627906976744186,
+    "mcc_ci": [
+     -0.1472362800983249,
+     0.29056450007335677
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 32,
+     "other_only_right": 6,
+     "p_mcnemar": 2.4342560209333897e-05
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 110,
+    "positives": 24,
+    "tp": 12,
+    "fp": 22,
+    "fn": 12,
+    "tn": 64,
+    "mcc": 0.21823752880530922,
+    "precision": 0.35294117647058826,
+    "recall": 0.5,
+    "false_certification": 0.2558139534883721,
+    "mcc_ci": [
+     -0.03955127996685516,
+     0.4372201906932704
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 0,
+     "p_mcnemar": 1.0
+    }
+   },
+   "+ kappa only": {
+    "n": 110,
+    "positives": 24,
+    "tp": 15,
+    "fp": 31,
+    "fn": 9,
+    "tn": 55,
+    "mcc": 0.22149753295044727,
+    "precision": 0.32608695652173914,
+    "recall": 0.625,
+    "false_certification": 0.36046511627906974,
+    "mcc_ci": [
+     -0.01696050767314503,
+     0.41023078005725827
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 9,
+     "other_only_right": 3,
+     "p_mcnemar": 0.14599609375
+    }
+   },
+   "GraphAudit": {
+    "n": 110,
+    "positives": 24,
+    "tp": 12,
+    "fp": 22,
+    "fn": 12,
+    "tn": 64,
+    "mcc": 0.21823752880530922,
+    "precision": 0.35294117647058826,
+    "recall": 0.5,
+    "false_certification": 0.2558139534883721,
+    "mcc_ci": [
+     -0.03955127996685516,
+     0.4372201906932704
+    ]
+   }
+  }
+ },
+ "dev": {
+  "claim": {
+   "rewired": {
+    "n": 55,
+    "positives": 30,
+    "tp": 24,
+    "fp": 12,
+    "fn": 6,
+    "tn": 13,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.16979054399120355,
+     0.5163977794943222
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 12,
+     "other_only_right": 12,
+     "p_mcnemar": 1.0
+    }
+   },
+   "+ sequence null": {
+    "n": 55,
+    "positives": 30,
+    "tp": 24,
+    "fp": 12,
+    "fn": 6,
+    "tn": 13,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.16979054399120355,
+     0.5163977794943222
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 12,
+     "other_only_right": 12,
+     "p_mcnemar": 1.0
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 55,
+    "positives": 30,
+    "tp": 20,
+    "fp": 0,
+    "fn": 10,
+    "tn": 25,
+    "mcc": 0.6900655593423541,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "false_certification": 0.0,
+    "mcc_ci": [
+     0.4037864265436241,
+     0.9640991543856781
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 8,
+     "p_mcnemar": 0.0078125
+    }
+   },
+   "+ kappa only": {
+    "n": 55,
+    "positives": 30,
+    "tp": 13,
+    "fp": 0,
+    "fn": 17,
+    "tn": 25,
+    "mcc": 0.5078745001833701,
+    "precision": 1.0,
+    "recall": 0.43333333333333335,
+    "false_certification": 0.0,
+    "mcc_ci": [
+     0.2886751345948129,
+     0.7453559924999299
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 1,
+     "p_mcnemar": 1.0
+    }
+   },
+   "GraphAudit": {
+    "n": 55,
+    "positives": 30,
+    "tp": 12,
+    "fp": 0,
+    "fn": 18,
+    "tn": 25,
+    "mcc": 0.48224282217041214,
+    "precision": 1.0,
+    "recall": 0.4,
+    "false_certification": 0.0,
+    "mcc_ci": [
+     0.2886751345948129,
+     0.6631853547951846
+    ]
+   }
+  },
+  "consequence": {
+   "rewired": {
+    "n": 55,
+    "positives": 28,
+    "tp": 19,
+    "fp": 17,
+    "fn": 9,
+    "tn": 10,
+    "mcc": 0.05145324569418078,
+    "precision": 0.5277777777777778,
+    "recall": 0.6785714285714286,
+    "false_certification": 0.6296296296296297,
+    "mcc_ci": [
+     -0.06327719971683327,
+     0.33565855667130945
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 14,
+     "other_only_right": 10,
+     "p_mcnemar": 0.5412561893463135
+    }
+   },
+   "+ sequence null": {
+    "n": 55,
+    "positives": 28,
+    "tp": 19,
+    "fp": 17,
+    "fn": 9,
+    "tn": 10,
+    "mcc": 0.05145324569418078,
+    "precision": 0.5277777777777778,
+    "recall": 0.6785714285714286,
+    "false_certification": 0.6296296296296297,
+    "mcc_ci": [
+     -0.06327719971683327,
+     0.33565855667130945
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 14,
+     "other_only_right": 10,
+     "p_mcnemar": 0.5412561893463135
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 55,
+    "positives": 28,
+    "tp": 16,
+    "fp": 4,
+    "fn": 12,
+    "tn": 23,
+    "mcc": 0.439885919382572,
+    "precision": 0.8,
+    "recall": 0.5714285714285714,
+    "false_certification": 0.14814814814814814,
+    "mcc_ci": [
+     0.09189323438868724,
+     0.7817460317460317
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 1,
+     "other_only_right": 7,
+     "p_mcnemar": 0.0703125
+    }
+   },
+   "+ kappa only": {
+    "n": 55,
+    "positives": 28,
+    "tp": 9,
+    "fp": 4,
+    "fn": 19,
+    "tn": 23,
+    "mcc": 0.20389852145319132,
+    "precision": 0.6923076923076923,
+    "recall": 0.32142857142857145,
+    "false_certification": 0.14814814814814814,
+    "mcc_ci": [
+     -0.22695994352880483,
+     0.48864522598466587
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 1,
+     "other_only_right": 0,
+     "p_mcnemar": 1.0
+    }
+   },
+   "GraphAudit": {
+    "n": 55,
+    "positives": 28,
+    "tp": 9,
+    "fp": 3,
+    "fn": 19,
+    "tn": 24,
+    "mcc": 0.2545724344860371,
+    "precision": 0.75,
+    "recall": 0.32142857142857145,
+    "false_certification": 0.1111111111111111,
+    "mcc_ci": [
+     -0.22695994352880483,
+     0.583017519884712
+    ]
+   }
+  },
+  "link": {
+   "rewired": {
+    "n": 55,
+    "positives": 18,
+    "tp": 17,
+    "fp": 19,
+    "fn": 1,
+    "tn": 18,
+    "mcc": 0.4252229844638468,
+    "precision": 0.4722222222222222,
+    "recall": 0.9444444444444444,
+    "false_certification": 0.5135135135135135,
+    "mcc_ci": [
+     0.3563483225498992,
+     0.49211149279445604
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 15,
+     "other_only_right": 9,
+     "p_mcnemar": 0.30745625495910645
+    }
+   },
+   "+ sequence null": {
+    "n": 55,
+    "positives": 18,
+    "tp": 17,
+    "fp": 19,
+    "fn": 1,
+    "tn": 18,
+    "mcc": 0.4252229844638468,
+    "precision": 0.4722222222222222,
+    "recall": 0.9444444444444444,
+    "false_certification": 0.5135135135135135,
+    "mcc_ci": [
+     0.3563483225498992,
+     0.49211149279445604
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 15,
+     "other_only_right": 9,
+     "p_mcnemar": 0.30745625495910645
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 55,
+    "positives": 18,
+    "tp": 14,
+    "fp": 6,
+    "fn": 4,
+    "tn": 31,
+    "mcc": 0.600478859390454,
+    "precision": 0.7,
+    "recall": 0.7777777777777778,
+    "false_certification": 0.16216216216216217,
+    "mcc_ci": [
+     0.26168185064383537,
+     0.8077351357313071
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 2,
+     "other_only_right": 6,
+     "p_mcnemar": 0.2890625
+    }
+   },
+   "+ kappa only": {
+    "n": 55,
+    "positives": 18,
+    "tp": 8,
+    "fp": 5,
+    "fn": 10,
+    "tn": 32,
+    "mcc": 0.341612524212911,
+    "precision": 0.6153846153846154,
+    "recall": 0.4444444444444444,
+    "false_certification": 0.13513513513513514,
+    "mcc_ci": [
+     -0.09511283662433509,
+     0.7073992694510777
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 1,
+     "other_only_right": 0,
+     "p_mcnemar": 1.0
+    }
+   },
+   "GraphAudit": {
+    "n": 55,
+    "positives": 18,
+    "tp": 8,
+    "fp": 4,
+    "fn": 10,
+    "tn": 33,
+    "mcc": 0.3821079318567817,
+    "precision": 0.6666666666666666,
+    "recall": 0.4444444444444444,
+    "false_certification": 0.10810810810810811,
+    "mcc_ci": [
+     -0.09495247298635533,
+     0.7843696643939827
+    ]
+   }
+  }
+ },
+ "all": {
+  "claim": {
+   "rewired": {
+    "n": 165,
+    "positives": 90,
+    "tp": 72,
+    "fp": 36,
+    "fn": 18,
+    "tn": 39,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.23904572186687875,
+     0.5163977794943223
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 35,
+     "other_only_right": 27,
+     "p_mcnemar": 0.3741517124047949
+    }
+   },
+   "+ sequence null": {
+    "n": 165,
+    "positives": 90,
+    "tp": 72,
+    "fp": 36,
+    "fn": 18,
+    "tn": 39,
+    "mcc": 0.33508312663335643,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "false_certification": 0.48,
+    "mcc_ci": [
+     0.23904572186687875,
+     0.5163977794943223
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 35,
+     "other_only_right": 27,
+     "p_mcnemar": 0.3741517124047949
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 165,
+    "positives": 90,
+    "tp": 53,
+    "fp": 1,
+    "fn": 37,
+    "tn": 74,
+    "mcc": 0.6107743179683572,
+    "precision": 0.9814814814814815,
+    "recall": 0.5888888888888889,
+    "false_certification": 0.013333333333333334,
+    "mcc_ci": [
+     0.43907410496605387,
+     0.7887196870824498
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 0,
+     "other_only_right": 8,
+     "p_mcnemar": 0.0078125
+    }
+   },
+   "+ kappa only": {
+    "n": 165,
+    "positives": 90,
+    "tp": 53,
+    "fp": 6,
+    "fn": 37,
+    "tn": 69,
+    "mcc": 0.5286836948552902,
+    "precision": 0.8983050847457628,
+    "recall": 0.5888888888888889,
+    "false_certification": 0.08,
+    "mcc_ci": [
+     0.3861583069190176,
+     0.6851201054713024
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 5,
+     "other_only_right": 8,
+     "p_mcnemar": 0.5810546875
+    }
+   },
+   "GraphAudit": {
+    "n": 165,
+    "positives": 90,
+    "tp": 45,
+    "fp": 1,
+    "fn": 45,
+    "tn": 74,
+    "mcc": 0.5404195990860814,
+    "precision": 0.9782608695652174,
+    "recall": 0.5,
+    "false_certification": 0.013333333333333334,
+    "mcc_ci": [
+     0.3857583749052298,
+     0.7053094471547455
+    ]
+   }
+  },
+  "consequence": {
+   "rewired": {
+    "n": 165,
+    "positives": 83,
+    "tp": 51,
+    "fp": 57,
+    "fn": 32,
+    "tn": 25,
+    "mcc": -0.08481585931042378,
+    "precision": 0.4722222222222222,
+    "recall": 0.6144578313253012,
+    "false_certification": 0.6951219512195121,
+    "mcc_ci": [
+     -0.29902063329257395,
+     0.1353666273285144
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 41,
+     "other_only_right": 21,
+     "p_mcnemar": 0.015134080997447081
+    }
+   },
+   "+ sequence null": {
+    "n": 165,
+    "positives": 83,
+    "tp": 51,
+    "fp": 57,
+    "fn": 32,
+    "tn": 25,
+    "mcc": -0.08481585931042378,
+    "precision": 0.4722222222222222,
+    "recall": 0.6144578313253012,
+    "false_certification": 0.6951219512195121,
+    "mcc_ci": [
+     -0.29902063329257395,
+     0.1353666273285144
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 41,
+     "other_only_right": 21,
+     "p_mcnemar": 0.015134080997447081
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 165,
+    "positives": 83,
+    "tp": 37,
+    "fp": 17,
+    "fn": 46,
+    "tn": 65,
+    "mcc": 0.2541055660457088,
+    "precision": 0.6851851851851852,
+    "recall": 0.4457831325301205,
+    "false_certification": 0.2073170731707317,
+    "mcc_ci": [
+     -0.02503220407999256,
+     0.5192052285552707
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 1,
+     "other_only_right": 7,
+     "p_mcnemar": 0.0703125
+    }
+   },
+   "+ kappa only": {
+    "n": 165,
+    "positives": 83,
+    "tp": 35,
+    "fp": 24,
+    "fn": 48,
+    "tn": 58,
+    "mcc": 0.1345766164749385,
+    "precision": 0.5932203389830508,
+    "recall": 0.42168674698795183,
+    "false_certification": 0.2926829268292683,
+    "mcc_ci": [
+     -0.14070046352919044,
+     0.3953155439665267
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 8,
+     "other_only_right": 5,
+     "p_mcnemar": 0.5810546875
+    }
+   },
+   "GraphAudit": {
+    "n": 165,
+    "positives": 83,
+    "tp": 30,
+    "fp": 16,
+    "fn": 53,
+    "tn": 66,
+    "mcc": 0.18545906158264652,
+    "precision": 0.6521739130434783,
+    "recall": 0.3614457831325301,
+    "false_certification": 0.1951219512195122,
+    "mcc_ci": [
+     -0.09465440077848689,
+     0.46176769719397825
+    ]
+   }
+  },
+  "link": {
+   "rewired": {
+    "n": 165,
+    "positives": 42,
+    "tp": 35,
+    "fp": 73,
+    "fn": 7,
+    "tn": 50,
+    "mcc": 0.21970745826347393,
+    "precision": 0.32407407407407407,
+    "recall": 0.8333333333333334,
+    "false_certification": 0.5934959349593496,
+    "mcc_ci": [
+     0.06898921549574394,
+     0.34786348169913806
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 47,
+     "other_only_right": 15,
+     "p_mcnemar": 5.778372004920304e-05
+    }
+   },
+   "+ sequence null": {
+    "n": 165,
+    "positives": 42,
+    "tp": 35,
+    "fp": 73,
+    "fn": 7,
+    "tn": 50,
+    "mcc": 0.21970745826347393,
+    "precision": 0.32407407407407407,
+    "recall": 0.8333333333333334,
+    "false_certification": 0.5934959349593496,
+    "mcc_ci": [
+     0.06898921549574394,
+     0.34786348169913806
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 47,
+     "other_only_right": 15,
+     "p_mcnemar": 5.778372004920304e-05
+    }
+   },
+   "+ omega (V5 rule)": {
+    "n": 165,
+    "positives": 42,
+    "tp": 26,
+    "fp": 28,
+    "fn": 16,
+    "tn": 95,
+    "mcc": 0.3633670817516038,
+    "precision": 0.48148148148148145,
+    "recall": 0.6190476190476191,
+    "false_certification": 0.22764227642276422,
+    "mcc_ci": [
+     0.1287590756200132,
+     0.5759857262833878
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 2,
+     "other_only_right": 6,
+     "p_mcnemar": 0.2890625
+    }
+   },
+   "+ kappa only": {
+    "n": 165,
+    "positives": 42,
+    "tp": 23,
+    "fp": 36,
+    "fn": 19,
+    "tn": 87,
+    "mcc": 0.23170192160040318,
+    "precision": 0.3898305084745763,
+    "recall": 0.5476190476190477,
+    "false_certification": 0.2926829268292683,
+    "mcc_ci": [
+     0.005910473117874452,
+     0.431377648850943
+    ],
+    "vs_graphaudit": {
+     "graphaudit_only_right": 10,
+     "other_only_right": 3,
+     "p_mcnemar": 0.09228515625
+    }
+   },
+   "GraphAudit": {
+    "n": 165,
+    "positives": 42,
+    "tp": 20,
+    "fp": 26,
+    "fn": 22,
+    "tn": 97,
+    "mcc": 0.25725066134487873,
+    "precision": 0.43478260869565216,
+    "recall": 0.47619047619047616,
+    "false_certification": 0.21138211382113822,
+    "mcc_ci": [
+     0.02219541430787194,
+     0.4876176142202652
+    ]
+   }
+  }
+ },
+ "claim_vs_consequence": {
+  "n": 165,
+  "claim_true_helped": 61,
+  "claim_true_not_helped": 29,
+  "claim_false_helped": 22,
+  "claim_false_not_helped": 53
+ },
+ "cases": [
+  {
+   "id": "dev:sim_dbe:true",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.89,
+   "effect_ci": [
+    0.8054269438833475,
+    0.9745730561166526
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe:reversed",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.7515,
+   "effect_ci": [
+    -0.8310479340719013,
+    -0.6719520659280986
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:random_orientation",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.42,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -0.404,
+   "effect_ci": [
+    -0.48746237530316056,
+    -0.3205376246968395
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:transition",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.03665413533834586,
+   "orientation_accuracy": 0.7692307692307693,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.208,
+   "effect_ci": [
+    -1.3085478823602146,
+    -1.1074521176397853
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:rewired",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.06,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.3865,
+   "effect_ci": [
+    0.30347239877316257,
+    0.46952760122683745
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:drop20",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.5465,
+   "effect_ci": [
+    0.4648880437319203,
+    0.6281119562680797
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe:drop50",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.177,
+   "effect_ci": [
+    0.10191462083812892,
+    0.25208537916187107
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:add20",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.45,
+   "effect_ci": [
+    1.3611971522253568,
+    1.5388028477746432
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe:add50",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.8635,
+   "effect_ci": [
+    1.7731804518136174,
+    1.9538195481863825
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe:flip20",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.06,
+   "effect_ci": [
+    -0.027185623737478903,
+    0.1471856237374789
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe:flip50",
+   "split": "dev",
+   "cluster": "sim_dbe",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.5435,
+   "effect_ci": [
+    -0.6254206693346198,
+    -0.4615793306653802
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:true",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.905,
+   "effect_ci": [
+    0.8181946063416329,
+    0.9918053936583672
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe_mix:reversed",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.8115,
+   "effect_ci": [
+    -0.8896860561986084,
+    -0.7333139438013916
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:random_orientation",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.42,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.4195,
+   "effect_ci": [
+    -0.5009432049566862,
+    -0.3380567950433137
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:transition",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.029538461538461538,
+   "orientation_accuracy": 0.4791666666666667,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:rewired",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.06,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.4495,
+   "effect_ci": [
+    0.3677514410325991,
+    0.5312485589674009
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:drop20",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.5895,
+   "effect_ci": [
+    0.507019615551882,
+    0.671980384448118
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe_mix:drop50",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.1165,
+   "effect_ci": [
+    0.04186056039081895,
+    0.19113943960918106
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:add20",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.3205,
+   "effect_ci": [
+    1.2312408416885345,
+    1.4097591583114655
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe_mix:add50",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.6875,
+   "effect_ci": [
+    1.5944454232607226,
+    1.7805545767392774
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_dbe_mix:flip20",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.025,
+   "effect_ci": [
+    -0.06184302133837576,
+    0.11184302133837576
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_dbe_mix:flip50",
+   "split": "dev",
+   "cluster": "sim_dbe_mix",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.6,
+   "effect_ci": [
+    -0.6799606056081656,
+    -0.5200393943918343
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:true",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 2.151,
+   "effect_ci": [
+    2.007889594601697,
+    2.294110405398303
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix:reversed",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -3.3935,
+   "effect_ci": [
+    -3.496641701127409,
+    -3.290358298872591
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:random_orientation",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.42,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.8215,
+   "effect_ci": [
+    -2.9631285420109803,
+    -2.6798714579890195
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:transition",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.02983219390926041,
+   "orientation_accuracy": 0.5416666666666666,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:rewired",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.06,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.296,
+   "effect_ci": [
+    -1.4335656837509738,
+    -1.1584343162490263
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:drop20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.7225,
+   "effect_ci": [
+    1.5903631524962316,
+    1.8546368475037682
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix:drop50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.358,
+   "effect_ci": [
+    0.25735564381438963,
+    0.45864435618561034
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix:add20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.331,
+   "effect_ci": [
+    0.1793725979061408,
+    0.48262740209385924
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix:add50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -2.36,
+   "effect_ci": [
+    -2.5267419664082227,
+    -2.193258033591777
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix:flip20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 1.4225,
+   "effect_ci": [
+    1.2821639978774304,
+    1.5628360021225698
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix:flip50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.8955,
+   "effect_ci": [
+    -2.0243161386728823,
+    -1.7666838613271174
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:true",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 1.3725,
+   "effect_ci": [
+    1.231128784028174,
+    1.5138712159718262
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix0:reversed",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.8565,
+   "effect_ci": [
+    -2.9564072005941777,
+    -2.7565927994058224
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:random_orientation",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.42,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -2.2135,
+   "effect_ci": [
+    -2.3508177326278257,
+    -2.076182267372174
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:transition",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.029721362229102165,
+   "orientation_accuracy": 0.5416666666666666,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:rewired",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.06,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.58,
+   "effect_ci": [
+    -1.7114230500674996,
+    -1.4485769499325005
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:drop20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 1.18,
+   "effect_ci": [
+    1.0492733737702884,
+    1.3107266262297115
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix0:drop50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.1755,
+   "effect_ci": [
+    0.07660012197815225,
+    0.27439987802184773
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix0:add20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.372,
+   "effect_ci": [
+    -0.5206461188431221,
+    -0.22335388115687796
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:add50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -3.038,
+   "effect_ci": [
+    -3.2002212693666197,
+    -2.87577873063338
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_pfa_mix0:flip20",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 1.045,
+   "effect_ci": [
+    0.9038380698443711,
+    1.1861619301556288
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_pfa_mix0:flip50",
+   "split": "dev",
+   "cluster": "sim_pfa_mix0",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.5915,
+   "effect_ci": [
+    -1.7164466686919206,
+    -1.4665533313080792
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:true",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 9.9295,
+   "effect_ci": [
+    9.783423550466361,
+    10.07557644953364
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "dev:sim_kss:reversed",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -5.1645,
+   "effect_ci": [
+    -5.286716081826937,
+    -5.042283918173063
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:random_orientation",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.42,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -3.7755,
+   "effect_ci": [
+    -3.9037818386010175,
+    -3.6472181613989827
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:transition",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.026923076923076925,
+   "orientation_accuracy": 0.5714285714285714,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.0005,
+   "effect_ci": [
+    -0.0014800000000000002,
+    0.0004800000000000002
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:rewired",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.06,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 8.7715,
+   "effect_ci": [
+    8.626899476605777,
+    8.916100523394222
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:drop20",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.484,
+   "effect_ci": [
+    7.3525320366481095,
+    7.6154679633518905
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:drop50",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 3.3275,
+   "effect_ci": [
+    3.232297622186362,
+    3.4227023778136383
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:add20",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.722,
+   "effect_ci": [
+    7.577250516065343,
+    7.866749483934658
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:add50",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 8.638,
+   "effect_ci": [
+    8.494181267566775,
+    8.781818732433225
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:flip20",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 3.1155,
+   "effect_ci": [
+    2.982879252833165,
+    3.2481207471668347
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "dev:sim_kss:flip50",
+   "split": "dev",
+   "cluster": "sim_kss",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.0575,
+   "effect_ci": [
+    -2.184161881286698,
+    -1.9308381187133024
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:true",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.5355,
+   "effect_ci": [
+    0.46229282168203284,
+    0.6087071783179672
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3101:reversed",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.641,
+   "effect_ci": [
+    -0.7218463817614738,
+    -0.5601536182385263
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:random_orientation",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.0555,
+   "effect_ci": [
+    -0.017439980642910045,
+    0.12843998064291004
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:transition",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.0315031503150315,
+   "orientation_accuracy": 0.7714285714285715,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.578,
+   "effect_ci": [
+    -0.66823491243699,
+    -0.48776508756300996
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:rewired",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.14,
+   "orientation_accuracy": 0.8571428571428571,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.247,
+   "effect_ci": [
+    0.1741315705067798,
+    0.3198684294932202
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:drop20",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.3315,
+   "effect_ci": [
+    0.2613510455950907,
+    0.40164895440490933
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:drop50",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.256,
+   "effect_ci": [
+    0.1899884584863639,
+    0.3220115415136361
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:add20",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.568,
+   "effect_ci": [
+    0.4931106093547583,
+    0.6428893906452416
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3101:add50",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.3605,
+   "effect_ci": [
+    0.2817314695294101,
+    0.4392685304705899
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3101:flip20",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.269,
+   "effect_ci": [
+    0.19683852668968604,
+    0.341161473310314
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3101:flip50",
+   "split": "test",
+   "cluster": "test_bkt_3101",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.3375,
+   "effect_ci": [
+    0.26194359153301283,
+    0.4130564084669872
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:true",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.4375,
+   "effect_ci": [
+    0.3640784811195154,
+    0.5109215188804846
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3101:reversed",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.6235,
+   "effect_ci": [
+    -0.7052520616130811,
+    -0.541747938386919
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:random_orientation",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0275,
+   "effect_ci": [
+    -0.04725284736446196,
+    0.10225284736446195
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:transition",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.029538461538461538,
+   "orientation_accuracy": 0.3958333333333333,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:rewired",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.14,
+   "orientation_accuracy": 0.8571428571428571,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.19,
+   "effect_ci": [
+    0.11559300489564014,
+    0.26440699510435983
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:drop20",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.29,
+   "effect_ci": [
+    0.21894879552865823,
+    0.36105120447134176
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:drop50",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.282,
+   "effect_ci": [
+    0.21563985431550323,
+    0.3483601456844967
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:add20",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.4315,
+   "effect_ci": [
+    0.3559090844118175,
+    0.5070909155881824
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3101:add50",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.276,
+   "effect_ci": [
+    0.1988425183297897,
+    0.3531574816702103
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:flip20",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.208,
+   "effect_ci": [
+    0.13562450127834969,
+    0.2803754987216503
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3101:flip50",
+   "split": "test",
+   "cluster": "test_mix_3101",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.2805,
+   "effect_ci": [
+    0.2044842873473843,
+    0.3565157126526157
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:true",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.9955,
+   "effect_ci": [
+    -1.1508215577341037,
+    -0.8401784422658964
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:reversed",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -6.0325,
+   "effect_ci": [
+    -6.194162855951815,
+    -5.870837144048185
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:random_orientation",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -2.3765,
+   "effect_ci": [
+    -2.5252245204049584,
+    -2.2277754795950417
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:transition",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.029721362229102165,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:rewired",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.14,
+   "orientation_accuracy": 0.8571428571428571,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.238,
+   "effect_ci": [
+    -2.3867995001686,
+    -2.0892004998313998
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:drop20",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.62,
+   "effect_ci": [
+    -0.7589502172054103,
+    -0.48104978279458965
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:drop50",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.7485,
+   "effect_ci": [
+    -0.8599573391366568,
+    -0.6370426608633433
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:add20",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -1.4865,
+   "effect_ci": [
+    -1.6484501227394646,
+    -1.3245498772605353
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:add50",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -1.646,
+   "effect_ci": [
+    -1.8133992529318486,
+    -1.4786007470681513
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:flip20",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -1.156,
+   "effect_ci": [
+    -1.3033022619968704,
+    -1.0086977380031295
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3101:flip50",
+   "split": "test",
+   "cluster": "test_pfa_3101",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -3.346,
+   "effect_ci": [
+    -3.489493177026389,
+    -3.202506822973611
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:true",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -1.9155,
+   "effect_ci": [
+    -2.0659499617922905,
+    -1.7650500382077094
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:reversed",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -5.3635,
+   "effect_ci": [
+    -5.511314769821181,
+    -5.21568523017882
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:random_orientation",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.491,
+   "effect_ci": [
+    -2.6343031091977873,
+    -2.347696890802213
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:transition",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.029556650246305417,
+   "orientation_accuracy": 0.4375,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:rewired",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.14,
+   "orientation_accuracy": 0.8571428571428571,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.848,
+   "effect_ci": [
+    -2.991477185253071,
+    -2.704522814746929
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:drop20",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -1.284,
+   "effect_ci": [
+    -1.4187068198676647,
+    -1.1492931801323354
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:drop50",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -1.1475,
+   "effect_ci": [
+    -1.2562740285621747,
+    -1.0387259714378252
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:add20",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -2.388,
+   "effect_ci": [
+    -2.544780732182854,
+    -2.2312192678171456
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:add50",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -2.524,
+   "effect_ci": [
+    -2.687336154506234,
+    -2.360663845493766
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:flip20",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -1.769,
+   "effect_ci": [
+    -1.912247579126709,
+    -1.6257524208732907
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3101:flip50",
+   "split": "test",
+   "cluster": "test_pfa0_3101",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -3.3345,
+   "effect_ci": [
+    -3.4720951969616434,
+    -3.1969048030383562
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:true",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 9.211,
+   "effect_ci": [
+    9.080575975847093,
+    9.341424024152907
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_kss_3101:reversed",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -3.38,
+   "effect_ci": [
+    -3.4941268002849095,
+    -3.2658731997150903
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:random_orientation",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 1.807,
+   "effect_ci": [
+    1.6888753741406255,
+    1.9251246258593744
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:transition",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.034139402560455195,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0015,
+   "effect_ci": [
+    -0.0014400000000000003,
+    0.00444
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:rewired",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.14,
+   "orientation_accuracy": 0.8571428571428571,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 8.2805,
+   "effect_ci": [
+    8.155121941295128,
+    8.405878058704872
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:drop20",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 6.5645,
+   "effect_ci": [
+    6.4486995705468635,
+    6.680300429453136
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:drop50",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 3.478,
+   "effect_ci": [
+    3.387079786761207,
+    3.5689202132387936
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:add20",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 10.405,
+   "effect_ci": [
+    10.272062176140473,
+    10.537937823859526
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_kss_3101:add50",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 8.7835,
+   "effect_ci": [
+    8.645744153231671,
+    8.921255846768329
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_kss_3101:flip20",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 6.7725,
+   "effect_ci": [
+    6.653694102774282,
+    6.891305897225718
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3101:flip50",
+   "split": "test",
+   "cluster": "test_kss_3101",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.3855,
+   "effect_ci": [
+    0.2700565080582025,
+    0.5009434919417974
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3102:true",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.555,
+   "effect_ci": [
+    0.4850242993651392,
+    0.624975700634861
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:reversed",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.464,
+   "effect_ci": [
+    0.39037447044332213,
+    0.5376255295566779
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:random_orientation",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.44,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.239,
+   "effect_ci": [
+    0.16856028066332096,
+    0.309439719336679
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3102:transition",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.039126478616924476,
+   "orientation_accuracy": 0.8372093023255814,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.6465,
+   "effect_ci": [
+    0.5696955888702706,
+    0.7233044111297293
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:rewired",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.04,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.258,
+   "effect_ci": [
+    0.186335622794305,
+    0.329664377205695
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3102:drop20",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.437,
+   "effect_ci": [
+    0.36871931846755435,
+    0.5052806815324457
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:drop50",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.167,
+   "effect_ci": [
+    0.10176970102205284,
+    0.23223029897794717
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_bkt_3102:add20",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.6945,
+   "effect_ci": [
+    0.6226517157910373,
+    0.7663482842089627
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:add50",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.8565,
+   "effect_ci": [
+    0.7823127647156226,
+    0.9306872352843775
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:flip20",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.554,
+   "effect_ci": [
+    0.48391303802903746,
+    0.6240869619709627
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_bkt_3102:flip50",
+   "split": "test",
+   "cluster": "test_bkt_3102",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.6055,
+   "effect_ci": [
+    0.5308484344174755,
+    0.6801515655825245
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:true",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.4665,
+   "effect_ci": [
+    0.39660807469520243,
+    0.5363919253047976
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:reversed",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.405,
+   "effect_ci": [
+    0.3313839851742883,
+    0.47861601482571176
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:random_orientation",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.44,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.237,
+   "effect_ci": [
+    0.16628863575551198,
+    0.307711364244488
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3102:transition",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.02875,
+   "orientation_accuracy": 0.43478260869565216,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3102:rewired",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.04,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.298,
+   "effect_ci": [
+    0.22762419127266093,
+    0.36837580872733905
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3102:drop20",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.382,
+   "effect_ci": [
+    0.31287949940429177,
+    0.45112050059570824
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3102:drop50",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.166,
+   "effect_ci": [
+    0.09907798483864502,
+    0.232922015161355
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_mix_3102:add20",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.574,
+   "effect_ci": [
+    0.5031977445352943,
+    0.6448022554647056
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:add50",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.699,
+   "effect_ci": [
+    0.6256923591683503,
+    0.7723076408316496
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:flip20",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": 0.527,
+   "effect_ci": [
+    0.4571164168463208,
+    0.5968835831536793
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_mix_3102:flip50",
+   "split": "test",
+   "cluster": "test_mix_3102",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": 0.5495,
+   "effect_ci": [
+    0.47657148126951904,
+    0.622428518730481
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_pfa_3102:true",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.8195,
+   "effect_ci": [
+    -0.9872217384436892,
+    -0.6517782615563108
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:reversed",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -4.9705,
+   "effect_ci": [
+    -5.13492208043346,
+    -4.80607791956654
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:random_orientation",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.44,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -3.1645,
+   "effect_ci": [
+    -3.3145795875964033,
+    -3.0144204124035965
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:transition",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.030061349693251534,
+   "orientation_accuracy": 0.46938775510204084,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:rewired",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.04,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -1.8805,
+   "effect_ci": [
+    -2.043952568247897,
+    -1.7170474317521032
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:drop20",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.73,
+   "effect_ci": [
+    -0.8813969424958725,
+    -0.5786030575041274
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:drop50",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -0.376,
+   "effect_ci": [
+    -0.49445663918448574,
+    -0.25754336081551427
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:add20",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -2.148,
+   "effect_ci": [
+    -2.321761243324399,
+    -1.9742387566756017
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:add50",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -3.3475,
+   "effect_ci": [
+    -3.52162388968628,
+    -3.17337611031372
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:flip20",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": true,
+    "+ kappa only": true,
+    "GraphAudit": true
+   },
+   "effect": -2.078,
+   "effect_ci": [
+    -2.2407792296074525,
+    -1.9152207703925472
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa_3102:flip50",
+   "split": "test",
+   "cluster": "test_pfa_3102",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -3.7445,
+   "effect_ci": [
+    -3.915289077374038,
+    -3.573710922625962
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:true",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -2.156,
+   "effect_ci": [
+    -2.3171998911713554,
+    -1.9948001088286447
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:reversed",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -4.867,
+   "effect_ci": [
+    -5.021694421847963,
+    -4.712305578152037
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:random_orientation",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.44,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -3.1805,
+   "effect_ci": [
+    -3.3230231850785774,
+    -3.0379768149214224
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:transition",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.030191004313000615,
+   "orientation_accuracy": 0.42857142857142855,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 0.0,
+   "effect_ci": [
+    0.0,
+    0.0
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:rewired",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.04,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -2.8085,
+   "effect_ci": [
+    -2.962325585315151,
+    -2.654674414684849
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:drop20",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -1.8075,
+   "effect_ci": [
+    -1.9539241003509389,
+    -1.6610758996490613
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:drop50",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.988,
+   "effect_ci": [
+    -1.1002271984718428,
+    -0.8757728015281571
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:add20",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -3.459,
+   "effect_ci": [
+    -3.6265463345534936,
+    -3.2914536654465065
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:add50",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -4.6075,
+   "effect_ci": [
+    -4.775270565464619,
+    -4.439729434535381
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:flip20",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": true,
+    "GraphAudit": false
+   },
+   "effect": -3.0635,
+   "effect_ci": [
+    -3.220010904047427,
+    -2.906989095952573
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_pfa0_3102:flip50",
+   "split": "test",
+   "cluster": "test_pfa0_3102",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": true,
+    "+ sequence null": true,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -4.209,
+   "effect_ci": [
+    -4.36902523792698,
+    -4.048974762073019
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:true",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "true",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.886,
+   "effect_ci": [
+    7.7797439278928975,
+    7.992256072107103
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_kss_3102:reversed",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "reversed",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.369,
+   "effect_ci": [
+    -0.47984867913526535,
+    -0.25815132086473463
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:random_orientation",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "random_orientation",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.44,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 2.3885,
+   "effect_ci": [
+    2.284699794915965,
+    2.4923002050840353
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:transition",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "transition",
+   "claim": false,
+   "link_precision": 0.031496062992125984,
+   "orientation_accuracy": 0.45,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": -0.322,
+   "effect_ci": [
+    -0.3659761153600575,
+    -0.27802388463994254
+   ],
+   "consequence": false,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:rewired",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "rewired",
+   "claim": false,
+   "link_precision": 0.04,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.066,
+   "effect_ci": [
+    6.959503293151926,
+    7.172496706848074
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:drop20",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "drop20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 6.064,
+   "effect_ci": [
+    5.963030910761309,
+    6.164969089238691
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:drop50",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "drop50",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 3.944,
+   "effect_ci": [
+    3.8577845157407147,
+    4.030215484259285
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:add20",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "add20",
+   "claim": true,
+   "link_precision": 0.8333333333333334,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.4505,
+   "effect_ci": [
+    7.341754190032936,
+    7.559245809967064
+   ],
+   "consequence": true,
+   "link": true
+  },
+  {
+   "id": "test:test_kss_3102:add50",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "add50",
+   "claim": true,
+   "link_precision": 0.6666666666666666,
+   "orientation_accuracy": 1.0,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 7.104,
+   "effect_ci": [
+    6.994473815826033,
+    7.2135261841739675
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:flip20",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "flip20",
+   "claim": true,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.8,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 4.35,
+   "effect_ci": [
+    4.243721358802498,
+    4.4562786411975015
+   ],
+   "consequence": true,
+   "link": false
+  },
+  {
+   "id": "test:test_kss_3102:flip50",
+   "split": "test",
+   "cluster": "test_kss_3102",
+   "graph": "flip50",
+   "claim": false,
+   "link_precision": 1.0,
+   "orientation_accuracy": 0.5,
+   "dec": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "single": {
+    "rewired": false,
+    "+ sequence null": false,
+    "+ omega (V5 rule)": false,
+    "+ kappa only": false,
+    "GraphAudit": false
+   },
+   "effect": 3.221,
+   "effect_ci": [
+    3.114905424093791,
+    3.327094575906209
+   ],
+   "consequence": true,
+   "link": false
+  }
+ ]
+}

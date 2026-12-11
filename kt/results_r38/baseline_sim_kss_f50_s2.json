@@ -1,0 +1,39 @@
+{
+ "true": {
+  "poks_share": 0.0,
+  "poks_z": -0.600956028464769,
+  "poks_p": 1.0,
+  "iita_fit": -0.23947316264422303,
+  "iita_z": 0.08204199084273188,
+  "iita_p": 0.5841584158415841,
+  "iita_reversed_better": true
+ },
+ "reversed": {
+  "poks_share": 0.0,
+  "poks_z": -0.31369825215737723,
+  "poks_p": 1.0,
+  "iita_fit": -0.21230098398015596,
+  "iita_z": -1.9199089274918208,
+  "iita_p": 0.9801980198019802,
+  "iita_reversed_better": false
+ },
+ "random_orientation": {
+  "poks_share": 0.0,
+  "poks_z": -0.454480600736966,
+  "poks_p": 1.0,
+  "iita_fit": -0.3384524656502157,
+  "iita_z": 1.9842152380197295,
+  "iita_p": 0.019801980198019802,
+  "iita_reversed_better": true
+ },
+ "transition": {
+  "poks_share": 0.001282051282051282,
+  "poks_z": -0.9352318040355901,
+  "poks_p": 0.945273631840796,
+  "iita_fit": -3.673288746861127,
+  "iita_z": -0.99498743710662,
+  "iita_p": 1.0,
+  "iita_reversed_better": false
+ },
+ "learners": 1024
+}

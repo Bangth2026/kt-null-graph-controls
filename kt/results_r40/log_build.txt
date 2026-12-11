@@ -1,0 +1,10 @@
+test_bkt_3101 edges 50 shared with G* 0 correct 0.686
+test_mix_3101 edges 50 shared with G* 0 correct 0.651
+test_pfa_3101 edges 50 shared with G* 0 correct 0.726
+test_pfa0_3101 edges 50 shared with G* 0 correct 0.761
+test_kss_3101 edges 50 shared with G* 0 correct 0.345
+test_bkt_3102 edges 50 shared with G* 0 correct 0.685
+test_mix_3102 edges 50 shared with G* 0 correct 0.648
+test_pfa_3102 edges 50 shared with G* 0 correct 0.722
+test_pfa0_3102 edges 50 shared with G* 0 correct 0.76
+test_kss_3102 edges 50 shared with G* 0 correct 0.343

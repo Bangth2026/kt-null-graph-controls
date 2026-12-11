@@ -1,0 +1,40 @@
+== consequence
+  -- all
+    rewired              TP  44 FP  56 FN   9 TN 109 MCC 0.42 [0.19,0.63]  McNemar 53:19 p=7.56e-05 dMCC -0.09,+0.39
+    + sequence null      TP  44 FP  40 FN   9 TN 125 MCC 0.52 [0.30,0.73]  McNemar 37:19 p=0.0222 dMCC -0.17,+0.29
+    + omega (V5 rule)    TP  33 FP   8 FN  20 TN 157 MCC 0.63 [0.42,0.82]  McNemar 5:8 p=0.581 dMCC -0.22,+0.12
+    + kappa only         TP  31 FP   8 FN  22 TN 157 MCC 0.60 [0.36,0.80]  McNemar 5:6 p=1 dMCC -0.13,+0.09
+    GraphAudit           TP  25 FP   3 FN  28 TN 162 MCC 0.58 [0.36,0.78]
+  -- online
+    rewired              TP  19 FP  17 FN   9 TN  10 MCC 0.05
+    + sequence null      TP  19 FP  17 FN   9 TN  10 MCC 0.05
+    + omega (V5 rule)    TP  16 FP   4 FN  12 TN  23 MCC 0.44
+    + kappa only         TP   9 FP   4 FN  19 TN  23 MCC 0.20
+    GraphAudit           TP   9 FP   3 FN  19 TN  24 MCC 0.25
+  -- real sequences
+    rewired              TP  25 FP  39 FN   0 TN  99 MCC 0.53
+    + sequence null      TP  25 FP  23 FN   0 TN 115 MCC 0.66
+    + omega (V5 rule)    TP  17 FP   4 FN   8 TN 134 MCC 0.70
+    + kappa only         TP  22 FP   4 FN   3 TN 134 MCC 0.84
+    GraphAudit           TP  16 FP   0 FN   9 TN 138 MCC 0.78
+== link
+  -- all
+    rewired              TP  42 FP  58 FN   1 TN 117 MCC 0.52 [0.36,0.67]  McNemar 54:18 p=2.57e-05 dMCC -0.13,+0.36
+    + sequence null      TP  42 FP  42 FN   1 TN 133 MCC 0.60 [0.46,0.76]  McNemar 38:18 p=0.0105 dMCC -0.20,+0.27
+    + omega (V5 rule)    TP  31 FP  10 FN  12 TN 165 MCC 0.68 [0.49,0.83]  McNemar 6:7 p=1 dMCC -0.23,+0.13
+    + kappa only         TP  30 FP   9 FN  13 TN 166 MCC 0.67 [0.44,0.85]  McNemar 5:6 p=1 dMCC -0.15,+0.09
+    GraphAudit           TP  24 FP   4 FN  19 TN 171 MCC 0.64 [0.42,0.82]
+  -- online
+    rewired              TP  17 FP  19 FN   1 TN  18 MCC 0.43
+    + sequence null      TP  17 FP  19 FN   1 TN  18 MCC 0.43
+    + omega (V5 rule)    TP  14 FP   6 FN   4 TN  31 MCC 0.60
+    + kappa only         TP   8 FP   5 FN  10 TN  32 MCC 0.34
+    GraphAudit           TP   8 FP   4 FN  10 TN  33 MCC 0.38
+  -- real sequences
+    rewired              TP  25 FP  39 FN   0 TN  99 MCC 0.53
+    + sequence null      TP  25 FP  23 FN   0 TN 115 MCC 0.66
+    + omega (V5 rule)    TP  17 FP   4 FN   8 TN 134 MCC 0.70
+    + kappa only         TP  22 FP   4 FN   3 TN 134 MCC 0.84
+    GraphAudit           TP  16 FP   0 FN   9 TN 138 MCC 0.78
+wrong deployments of GraphAudit: ['online:sim_dbe:drop50', 'online:sim_pfa_mix:add50', 'online:sim_pfa_mix0:add20', 'online:sim_pfa_mix0:add50']
+missed by GraphAudit: ['online:sim_dbe_mix:true', 'online:sim_pfa_mix:true', 'online:sim_pfa_mix:drop20', 'online:sim_pfa_mix:drop50', 'online:sim_pfa_mix:flip20', 'online:sim_pfa_mix0:true', 'online:sim_pfa_mix0:drop20', 'online:sim_pfa_mix0:drop50', 'online:sim_pfa_mix0:flip20', 'online:sim_kss:true', 'control:dbe_kt22_bkc_gated:planted:pair2', 'control:dbe_kt22_bkt_gated:planted:pair2', 'control:dbe_kt22_c2l_a12:planted:pair0', 'control:dbe_kt22_c2l_a12:planted:pair2', 'control:dbe_kt22_c2l_a12:planted:pair3', 'control:dbe_kt22_c2t_a7p44:planted:pair0', 'control:dbe_kt22_c2t_a7p44:planted:pair1', 'control:dbe_kt22_c2t_a7p44:planted:pair4', 'control:junyi_c2t_a2p13:planted:pair2']

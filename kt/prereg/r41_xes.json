@@ -1,0 +1,17 @@
+{
+ "release": 27,
+ "registered": "2026-12-11, before any XES3G5M audit or control was run",
+ "purpose": "Second held-out test of the unchanged GraphAudit rule (Algorithm 6, release 24) on the real KC sequences of a third corpus, XES3G5M (primary-school mathematics), and audit of its expert KC routes.",
+ "data": "XES3G5M official release (Google Drive link of github.com/ai4ed/XES3G5M); kc_level/train_valid_sequences.csv; first window per learner, first concept of each question; 6,000 learners sampled with seed 2026; discovery/confirmation split by the hash used for every corpus.",
+ "graphs": {"hierarchy": "leaf KCs sharing a parent in the KC routes, oriented by median first-encounter rank of discovery learners", "transition": "as for the other corpora"},
+ "controls": {
+  "positive (true claims)": "plant_strong: answers redrawn on the real sequences with a forward-only effect of the hierarchy graph, lambda_f = 2.0, lambda_b = 0 (Eq. 4)",
+  "sensitivity (true claims of small effect)": "plant_matched: lambda_f = the lambda_f fitted on the real discovery log (0 if negative), lambda_b = 0",
+  "negative (false claims)": "forget, slopes, bkt, sym (as release 24): the hierarchy graph and the transition-built graph"
+ },
+ "design": "10 subsamples of 25% of discovery learners per family; subsamples 2i and 2i+1 form one case (discovery, confirmation); 5 cases per family and graph.",
+ "rules_compared": ["rewired", "+ sequence null", "+ omega", "+ kappa", "GraphAudit (omega and kappa)"],
+ "alpha": 0.05,
+ "statistics": "false-certification rate with Clopper-Pearson interval; recall on plant_strong; McNemar against GraphAudit",
+ "prediction_stated_in_advance": "GraphAudit certifies no negative case; recall on plant_strong at least 3 of 5; the real hierarchy graph, which claims no order, is not certified."
+}
