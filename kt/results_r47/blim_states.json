@@ -1,0 +1,13 @@
+{
+ "K": 59,
+ "edges": 50,
+ "kcs_in_relations": 53,
+ "free_kcs": 6,
+ "components": 15,
+ "largest_component": 11,
+ "height": null,
+ "states": 118340925696000,
+ "states_sci": "1.183e+14",
+ "log2_states": 46.74994241383409,
+ "unconstrained_2^K": "5.765e+17"
+}

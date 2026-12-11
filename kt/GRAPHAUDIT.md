@@ -105,3 +105,12 @@ No registered result changes. Both analyses below were added after the fifth hel
 |---|---|
 | `r46_reanalyse5.py` | From `results_r45/heldout5_cases.csv`: theta_min sensitivity (Supplementary S14.2; reproduces Table 9 and every registered n_hat), decisions by generator label, the t(19)-quantile variant of Algorithm 6, and the pilot-reference agreement (S14.5). Output `results_r46/reanalyse5.json` |
 | `r46_real_absence.py prep / run a09sb / run xeshf / analyse` | Algorithm 6 on real answers (S15): ASSISTments skill builder (archived frame) and XES3G5M (Hugging Face copy, train split SHA-256 0be9cb7fed2951ac28ecc0410df3fd075489cdddcafeb3f809fcd4cba817485d), mined graph M, its reversal and 20 rewirings, disjoint 500-learner pilots. Output `results_r46/real_absence*.json`, `real_absence_cases.csv`. The XES3G5M frame (`results_r46/xeshf.parquet`) is rebuilt by `prep` and not committed |
+
+## Release 32 (ESWA V13): BLIM state count and probability of rejection
+
+No audit is re-run and no registered result changes.
+
+| Script | What it does |
+|---|---|
+| `r47_blim_states.py` | Counts the knowledge states BLIM would parametrise for the 50 DBE-KT22 relations: downsets of the partial order they generate on the 59 KCs, each relation oriented from the KC that discovery learners meet first, as in the audit. Needs `data/dbe_kt22.parquet` and `data/dbe_kt22_expert.json` (`prep_r20.py dbe`). Result: 118,340,925,696,000 states (15 components, largest 11 KCs, 6 free KCs); `results_r47/blim_states.json` (main Section 2.3, Supplementary S3) |
+| `r47_reject_prob.py` | Main Eq. (6), Pr(REJECTED given theta) = Phi((theta_min - theta)/SE - z_0.95), with the full-log standard errors of the skill-builder mined graph and its reversal from `results_r46/real_absence_a09sb.json`; `results_r47/reject_prob.json` (main Section 6.6, Supplementary S15) |
