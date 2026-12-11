@@ -71,3 +71,18 @@ Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M a
 - `src/ga_kappa2.py`: count-form and progress-adjusted kappa (diagnostics only, not part of any rule).
 - `src/r42_kss.py`: KSS world with 16,000 fresh learners (power of the dependence tier).
 - `src/r42_bc.py` and `ga_core.rewirings(exact=True)`: Besag-Clifford parallel construction; default unchanged.
+
+## Release 29 (ESWA V10): fourth held-out test (links against practice order, fitted strength), causal per-pair robustness
+
+- Pre-registration `kt/prereg/r43_heldout4.json` (commit 50b0edb), pushed before any registered run.
+- `src/r43_heldout4.py prep | fitted | run | analyse`: XES3G5M rebuilt from the public Hugging Face copy
+  (Atomi/XES3G5M_interaction_sequences; 6,000 learners, 704 KCs); mined graph M of 100 transitions; forward-only
+  effects along M' (against practice order; share and count form, lambda_f = 2) and along M or M' at the fitted strength
+  0.32. 160 cases. H4: GraphAudit certified 0/80 false claims; H5: 40/40 strong against-practice true claims; H6: 37/40
+  at the fitted strength. Output `results_r43/heldout4.json`.
+- `src/r43_combined.py`: 693-case benchmark; four held-out tests pooled: GraphAudit 1/290 false certifications.
+- `src/r43_causal.py`: per-pair estimates of the ASSISTments 2009-10 causal tier (`results_r43/causal_pairs_a09.csv`)
+  and robustness of Delta_int (`results_r43/causal_robust_a09.json`). Needs the public non-skill-builder 2009-10 file.
+- `src/r43_bc.py`: Besag-Clifford exact rewired p-value for the ASSISTments 2009-10 transition-built graph.
+- `src/r43_fig.py`: Fig. 4 of the manuscript.
+- Not run (registered secondary): three further 16,000-learner KSS logs; the KSS world file needs the DBE-KT22 release.
