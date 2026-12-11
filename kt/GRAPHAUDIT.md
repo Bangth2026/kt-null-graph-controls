@@ -48,3 +48,14 @@ No new audit is run: the script reads `kt/results_r38/`. Output: `kt/results_r39
 | `r40_claims.py`, `r40_claims.py combined` | claim-level benchmark: 55 development + 110 held-out + 163 real-sequence cases; `results_r40/claims.json`, `claims_combined.json` |
 
 Pre-registration: `kt/prereg/r40_claim_benchmark.json` (commit fccd6bb, before any test world existed). Data for the test worlds are rebuilt from DBE-KT22 (`prep_r20.py dbe`) and `r20_sim.py`, `r22_sim.py`, `r25_sim.py`, `r33_sim0.py`, `r38_online.py kss`.
+
+# Release 27 (ESWA V8): XES3G5M, second pre-registered held-out test on real KC sequences
+
+| Script | What it does |
+|---|---|
+| `r41_xes.py real` | audit of the XES3G5M expert routes (sibling graph) and transition-built graph, discovery and confirmation |
+| `r41_xes.py ctl <family> <sub>` | real-sequence controls: forward effect (strong, fitted) and four negative families |
+| `r41_analyse.py` | registered analysis (`results_r41/summary.json`) |
+| `r41_combined.py` | claim benchmark with the 45 XES3G5M cases added (373 cases, `results_r41/combined.json`) |
+
+Pre-registration: `kt/prereg/r41_xes.json` (commit 6cee465, before any XES3G5M audit). Data: XES3G5M official release (github.com/ai4ed/XES3G5M); `data/xes3g5m.parquet` is rebuilt from `kc_level/train_valid_sequences.csv` as described in the pre-registration.

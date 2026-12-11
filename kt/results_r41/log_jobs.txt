@@ -1,0 +1,185 @@
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_strong_s0 written
+ctl_plant_strong_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_strong_s2 written
+ctl_plant_strong_s3 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_strong_s4 written
+ctl_plant_strong_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_strong_s6 written
+ctl_plant_strong_s7 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_strong_s8 written
+ctl_plant_strong_s9 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_matched_s0 written
+ctl_plant_matched_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_matched_s2 written
+ctl_plant_matched_s3 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_matched_s4 written
+ctl_plant_matched_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_matched_s7 written
+ctl_plant_matched_s6 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_plant_matched_s9 written
+ctl_plant_matched_s8 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_forget_s0 written
+ctl_forget_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_forget_s3 written
+ctl_forget_s2 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_forget_s4 written
+ctl_forget_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_forget_s6 written
+ctl_forget_s7 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_forget_s8 written
+ctl_forget_s9 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_slopes_s0 written
+ctl_slopes_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_slopes_s2 written
+ctl_slopes_s3 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_slopes_s4 written
+ctl_slopes_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_slopes_s6 written
+ctl_slopes_s7 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_slopes_s8 written
+ctl_slopes_s9 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_bkt_s0 written
+ctl_bkt_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_bkt_s2 written
+ctl_bkt_s3 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_bkt_s4 written
+ctl_bkt_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_bkt_s6 written
+ctl_bkt_s7 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_bkt_s8 written
+ctl_bkt_s9 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_sym_s0 written
+ctl_sym_s1 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_sym_s3 written
+ctl_sym_s2 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_sym_s4 written
+ctl_sym_s5 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_sym_s6 written
+ctl_sym_s7 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+ctl_sym_s8 written
+ctl_sym_s9 written
+/home/claude/kt-null-graph-controls/kt/src/ga_core.py:246: RuntimeWarning: Mean of empty slice
+  return Tm - np.nanmean(Tm, 1, keepdims=True) - np.nanmean(Tm, 0, keepdims=True) + np.nanmean(Tm)
+discovery 191
+confirmation 95
+real_xes3g5m written
