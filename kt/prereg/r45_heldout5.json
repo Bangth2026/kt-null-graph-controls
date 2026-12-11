@@ -1,0 +1,28 @@
+{
+ "release": 30,
+ "registered": "2026-12-11, before any log of this test was generated. Development data used to write the rule: the archived KSS logs of release 28 (results_r42/kss_chunk0-3) and three 500-learner logs drawn with seed 11 (worlds test_bkt_3102, test_pfa_3102, test_pfa0_3102); none of them is reused below.",
+ "purpose": "Fifth held-out test. It evaluates Algorithm 6, which replaces the calibrated n* of Algorithm 5 (line 8) by a decision taken from the log itself, and compares it with the calibrated rule of V10. Certification (Algorithm 5 lines 1-7) is unchanged.",
+ "rule": {
+  "inputs": "theta_hat (dependence beyond 500 rewirings, discovery log) and its grouped-jackknife SE over learners (20 groups, 200 rewirings)",
+  "dependence": "p_rew <= 0.05",
+  "absent (REJECTED)": "p_rew > 0.05 and theta_hat + 1.645 SE < theta_min",
+  "undecided (COLLECT-DATA)": "otherwise; n_hat = ceil(n (1.645 + 0.842)^2 SE^2 / theta_min^2)",
+  "theta_min": 0.01, "alpha": 0.05, "power": 0.8},
+ "calibrated_rule_V10": "REJECTED when p_rew > 0.05 and the log has at least n* = 205 discovery learners (the larger calibrated threshold of Section 6.1)",
+ "worlds": "the ten held-out worlds of the first held-out test (test_{bkt,mix,pfa,pfa0,kss}_{3101,3102}), rebuilt by rebuild_worlds.py",
+ "graphs": "true graph, its reversal, and one degree-preserving rewiring of it (ga_core.rewire, seed 1)",
+ "logs": {
+  "pilot": "3 per world, 500 fresh learners each, learner seed 45000 + 10 * world index + pilot (200 answers, walk policy of release 26)",
+  "follow_up": "for each pilot, a fresh log of min(max n_hat over its undecided graphs, 16000) learners, seed 46000 + 10 * world index + pilot; each undecided graph is audited on the first min(n_hat, 16000) learners of it",
+  "reference": "one fresh log of 16,000 learners per world, seed 47000 + world index; theta and jackknife SE of every graph"},
+ "reference_classes": {
+  "DEP+": "reference theta - 1.96 SE > theta_min",
+  "DEP-": "reference theta + 1.96 SE < theta_min",
+  "ambiguous": "otherwise"},
+ "hypotheses": {
+  "H7 (primary)": "Algorithm 6 returns REJECTED for at most 1 of the pilot and follow-up cases whose graph is DEP+ (wrong rejections).",
+  "H8": "Unsupported rejections (REJECTED for a graph that is DEP+ or ambiguous) are fewer under Algorithm 6 than under the calibrated rule on the 90 pilot cases (one-sided exact McNemar on discordant cases); counts reported in any case.",
+  "H9": "Of the pilot cases left undecided with n_hat <= 16,000, at least 70% are decided (dependence or REJECTED) on their follow-up log.",
+  "reported_without_threshold": "n_hat by world family; share of undecided pilot cases with n_hat > 16,000; agreement of follow-up decisions with the reference class; ratio of jackknife SE to the spread of theta_hat across the three pilots."},
+ "reporting": "All hypotheses are reported whether they hold or not."
+}
