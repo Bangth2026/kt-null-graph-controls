@@ -146,3 +146,14 @@ Not registered; no registered decision is overwritten (`r45_absence.py` and `r49
 
 Outputs: `kt/results_r51/inflation.json`, `levels.json`, `recheck.json`, `continued.json`.
 
+## Release 37 (ESWA V18): calibrating the jackknife SE on the log itself
+
+Not registered; no registered result changes.
+
+| Script | What it does |
+|---|---|
+| `graphaudit_reject.py` | `se_ratio(theta_hat, se)` estimates the ratio f of the jackknife SE to the spread of theta_hat from disjoint pilots of one log; `algorithm6(..., f=)` and `algorithm7_look(..., f=)` divide the SE by f when f < 1 (never shrink it) |
+| `r52_calibrate.py` | Level of REJECTED (Algorithm 6, t boundary) at theta_min with and without calibration, 22 graphs on 3, 5 or 8 pilots, 400,000 draws per cell: f = 0.93 gives 0.062 without and 0.049 with calibration (3 pilots); unchanged for f >= 1.1; cost at f = 1: level 0.044, power 0.61 to 0.58. Eq. (5) with t quantiles: n_hat x 1.085. Output `kt/results_r52/calibration.json` |
+
+Tables 9 and 10 of the article follow the registered normal rules (`r45_absence.py`, `r49_seqaudit.py`); the release default (t quantiles, optional calibration) is `graphaudit_reject.py`, and `r51_tdefault.py recheck` / `continue` re-decide every registered rejection with it.
+
