@@ -131,3 +131,18 @@ No audit is re-run and no registered result changes.
 | `r49_level_quartiles.py` | Level of the two-look rule at the minimum, quartiles and maximum of the correlations observed in the fifth test (Supplementary S16) |
 
 | `r50_levels.py composition / adaptive / replay / finite / normal` | Release 35 (ESWA V16), simulations only, no registered result changes (Supplementary S18): level of Algorithm 7 alone vs. after a fixed-level first test (0.048 vs 0.071 for DEPENDENCE; 0.039 vs 0.063 for REJECTED after Algorithm 6); levels with stage sizes planned from the data for the 90 cases of the sixth test; registered vs next-boundary planning; jackknife-SE scenarios and t quantiles (`look_t`, release option); normal approximation of the rewired p-value on 319 archived stage audits. Algorithm 5 now takes the mode (single log / sequential) as an input fixed before the pilot is read |
+
+## Release 36 (ESWA V17): jackknife SE on real pilots; t quantile as the default rejection boundary
+
+Not registered; no registered decision is overwritten (`r45_absence.py` and `r49_seqaudit.py` still reproduce every registered table).
+
+| Script | What it does |
+|---|---|
+| `r51_tdefault.py inflation` | Ratio of the grouped-jackknife SE to the spread of theta_hat across disjoint 500-learner pilots, pooled over graphs: skill builder 1.13 (95% 0.93-1.42), XES3G5M 1.09 (0.97-1.24), fifth held-out test 1.27. The "1.5" of V16 was a median of per-graph ratios over three pilots, biased upward by about 1.2 |
+| `r51_tdefault.py levels` | Level of REJECTED at theta_min for Algorithm 6 (exact) and Algorithm 7 (90 cases of the sixth test, 20,000 draws each), normal vs t quantiles, SE/spread 0.93-1.5. Unbiased SE: normal 0.058 / 0.059, t 0.050 / 0.049 |
+| `r51_tdefault.py recheck` | Every registered rejection re-decided with t quantiles: fifth test none of 15 + 13 changes; S15 pilots 60 instead of 69 rejections of rewirings, full logs unchanged; sixth test 1 of 29 moves to look 2; Eq. (6) under the t boundary |
+| `KT_ROOT=<rebuilt worlds> r51_tdefault.py continue` | The postponed sixth-test case (test_pfa0_3101, pilot 1, rewired, DEP-) continued as the protocol prescribes: pilot reproduced exactly, 598 further learners (seed 49000 + 10w + p), REJECTED at look 2 |
+| `graphaudit_reject.py` | Release defaults: `algorithm6(...)` and `algorithm7_look(...)` with t quantiles (19 and 19k degrees of freedom); `quantile='normal'` restores the registered rules |
+
+Outputs: `kt/results_r51/inflation.json`, `levels.json`, `recheck.json`, `continued.json`.
+

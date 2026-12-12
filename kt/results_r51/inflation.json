@@ -1,0 +1,40 @@
+{
+ "a09sb": {
+  "pilots": 3,
+  "graphs": 22,
+  "learners_per_pilot": 500,
+  "pooled_ratio": 1.1266006790234557,
+  "ci95_graph_bootstrap": [
+   0.9289922208378336,
+   1.416445401359317
+  ],
+  "delete_one_pilot_range": [
+   0.9420400098436817,
+   1.3266714049792003
+  ],
+  "median_of_per_graph_ratios": 1.1144777343350576
+ },
+ "xeshf": {
+  "pilots": 8,
+  "graphs": 22,
+  "learners_per_pilot": 500,
+  "pooled_ratio": 1.0867800114934512,
+  "ci95_graph_bootstrap": [
+   0.9700541430486156,
+   1.2366270284454233
+  ],
+  "delete_one_pilot_range": [
+   1.0466361923363432,
+   1.1639155842796245
+  ],
+  "median_of_per_graph_ratios": 1.0508772678406215
+ },
+ "real_pooled_both": 1.10864899564132,
+ "simulated_fifth_test": {
+  "graphs": 30,
+  "pilots_per_graph": 3,
+  "pooled_ratio": 1.274523488748685,
+  "median_of_per_graph_ratios": 1.4299912317226968
+ },
+ "median_ratio_bias_3_pilots_if_true_ratio_1": 1.201569185703645
+}

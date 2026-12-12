@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
 title: "kt-null-graph-controls: code and run files for null-graph controls in knowledge tracing"
-version: 20.0.0
-date-released: 2026-12-02
+version: 36.0.0
+date-released: 2026-12-12
 license: MIT
 doi: 10.5281/zenodo.24492979
 repository-code: "https://github.com/Bangth2026/kt-null-graph-controls"
@@ -13,8 +13,9 @@ authors:
     affiliation: "Saigon International University"
 preferred-citation:
   type: article
-  title: "Can offline evaluation show that a concept graph changes what an adaptive system decides? A null-graph audit of KC-level learner models"
+  title: "GraphAudit: certifying the claims of concept graphs before they drive adaptive learning systems"
   authors:
     - family-names: Truong
       given-names: Hai Bang
-  notes: "manuscript under revision for User Modeling and User-Adapted Interaction (revised version, null-graph audit in decision units)"
+      orcid: "https://orcid.org/0000-0001-5094-3128"
+  notes: "manuscript submitted to Expert Systems with Applications"
