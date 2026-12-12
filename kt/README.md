@@ -4,6 +4,26 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 38.0.0: re-analysis for the Computers & Education manuscript
+
+No new training runs. `src/r38_ce.py` re-analyses archived outputs (`results_r33/ladder_*.json`, `results_r30/simdec.json`,
+`results_r31/simdec_pfa.json`, `runs_r13/junyi__f25__s0__*__steps_cand.npz`) and writes `results_r38/ce_r1.json` and
+`results_r38/cells.csv` (every decision-ladder cell with absolute, relative and seed-SD effects, unadjusted status, Benjamini–Hochberg
+status within the analysis and the crediting flag), `results_r38/gate_gain.csv` and `results_r38/dbe_rel_dp.csv`.
+`src/r38_figs.py` draws Figs. 2 to 4 of the manuscript (`results_r38/fig*.png`). Part SI of Supplementary Material 1 reports these
+analyses; Table S0c there maps every earlier release named in the supplements to its folders.
+
+| Analysis | Output key in `ce_r1.json` |
+|---|---|
+| BH-adjusted cells and credited contrasts | `cells_summary` |
+| Passed gate under the gain rule, against no gate and null gates | `gate_gain_none`, `gate_gain_null` |
+| DBE-KT22 relations against their rewiring | `dbe_rel_dp` |
+| d80 with bootstrap intervals and correlated judges | `d80` |
+| Worked example of two training seeds | `example` |
+| Absolute units | `units_per100`, `units_note` |
+
+Run: `python src/r38_ce.py` then `python src/r38_figs.py` from `kt/` (about one minute on one CPU core).
+
 # Release 19.0.0: sensitivity of the decision ladder, symmetric judges, undirected DBE-KT22 relations (UMUAI 30.11 V9)
 
 Reviewer report on V8. New training runs in `runs_r33/` (`jobs_r33*.txt`, CPU, one thread, `bash src/r32_runq.sh <jobs> 2`):
