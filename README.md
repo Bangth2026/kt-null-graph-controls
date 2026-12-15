@@ -90,6 +90,21 @@ Public copies on Hugging Face: `Lucy9999/assist2009` (`skill_builder_data.csv`, 
 (`ednet_content/questions.csv`), `Atomi/XES3G5M_interaction_sequences` and, from release 6.0.0, `Unggi/dbe-kt22_raw_data` (DBE-KT22). Release 7.0.0 uses the KC routes of the original XES3G5M release (`metadata/questions.json`, `kc_routes_map.json`; github.com/ai4ed/XES3G5M). Every rebuilt corpus matches Table 1 of the
 manuscript, and the empty-graph control on subsample 0 reproduces its archived test AUC to the last digit (`kt/runs_r19/repro/`).
 
+## Related conference paper (ICCCI 2027)
+
+H. B. Truong, Thai Chuong. *Where Does a Graph Prior Act Inside a Neural Knowledge Tracer? Null-Graph Controls on Ten
+Corpora.* Submitted to ICCCI 2027. Every number in that paper comes from release 3.9.0 of the earlier archive
+(https://doi.org/10.5281/zenodo.24212530; the same files are under `kt/` here, releases 3.6.0 to 3.9.0 in `kt/README.md`).
+Its sections map to the run sets as follows:
+
+| Paper | Run and result files |
+|---|---|
+| Sect. 5.1 (Q1), Table 3, Fig. 2 | `kt/r2/`, `kt/runs_r5/`, `kt/runs_r6/`, `kt/results_r6/` |
+| Sect. 5.2 (Q2) | `kt/results_r6/r33_results.json`, `kt/runs_r7/`, `kt/src/r34_analyse.py` |
+| Sect. 5.3 (Q3), Table 4 | `kt/runs_r9/`, `kt/results_r9/`, `kt/runs_r10/`, `kt/runs_r11/`, `kt/results_r11/` |
+| Sect. 5.4 (sparse mixing) | `kt/results_r9/`, `kt/results_r10/`, `kt/results_r12/` |
+| Sect. 5.5 (GKT, SAKT-E), Table 5 | `kt/runs_r8/`, `kt/results_r8/`, `kt/runs_r9/` |
+
 ## Citation
 
 See `CITATION.cff`. License: MIT (code); the corpora keep their own licenses.
