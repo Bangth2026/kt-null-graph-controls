@@ -4,6 +4,24 @@ From version 4.0.0 this directory is the content of the repository `kt-null-grap
 written when each release was made, inside the earlier repository; paths are relative to `kt/`. Notes that mention the
 manuscript's earlier titles or the earlier repository describe the history of the code.
 
+# Release 39.0.0: pre-submission revision for Computers & Education
+
+New training runs (CPU, `python src/r39_runq.py <jobs> <workers>`; the runner skips finished runs and retries out-of-memory failures)
+and analyses for the second revision. Part SI.7 to SI.10 of Supplementary Material 1 reports them.
+
+| Analysis | Runs | Scripts | Output |
+|---|---|---|---|
+| Positive control on training subsamples 1 and 2 of both simulated worlds (probe and anchored model; GKT not retrained) | `jobs_r39_m5*.txt`, `runs_r39/simdec`, `runs_r39/judge` | `src/r39_simsub.py`, `src/r39_sens.py` | `results_r39/simdec_<world>_s<sub>.json`, `sensitivity_subsamples.json` |
+| Minimal tuning: probe at four learning rates per input (empty, ER, DP, G) on ASSISTments 2009, Algebra 2005, ASSISTments 2017, rate chosen by validation AUC, three-seed ensembles at the chosen rate | `jobs_r39_m2a.txt`, `jobs_r39_m2b.txt`, `runs_r39/m2` (144 runs) | `src/r39_m2.py` | `results_r39/m2_tuning.json` |
+| Target rule at tau = 0.55 and 0.75 on the Junyi and DBE-KT22 decision ladders (archived decision models rescored) | none | `src/r39_tau.py`, `src/r39_tau_summary.py` | `results_r39/ladder_tau*.json`, `tau_summary.json` |
+| XES3G5M with every multi-KC answer duplicated once per KC (support against empty, five subsamples); rebuild of the replication corpus from the pyKT CSV release, checked against Table 1 and one archived run | `jobs_r39_xes.txt`, `runs_r39/xes`, `runs_r39/xes_repro` | `src/prep_r39_xes.py`, `src/r39_xes.py` | `results_r39/xes_multikc.json` |
+
+`src/prep_junyi_lowmem.py` rebuilds `data/junyi.parquet` in chunks (it reproduces Table 1). `src/r20_sim.py` and `src/r22_sim.py`
+gain a simulated world on the Junyi map (`sim_junyi`, `sim_junyi_mix`; `r20_sim.load_world` now names KCs that the log never visits);
+the existing worlds are unchanged (identical files). The decision analysis of that world was not completed and is not reported;
+its partial runs are not tracked. Score caches `results_r39/dec_scores_s*/` are rebuilt by the scripts and are not tracked.
+`docs/Supplementary_Material_1_full.docx` is the untrimmed Supplementary Material 1 with the per-judge tables.
+
 # Release 38.0.0: re-analysis for the Computers & Education manuscript
 
 No new training runs. `src/r38_ce.py` re-analyses archived outputs (`results_r33/ladder_*.json`, `results_r30/simdec.json`,

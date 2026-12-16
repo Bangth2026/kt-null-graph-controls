@@ -4,7 +4,7 @@
 
 Code, run files and analysis scripts for
 
-> Hai Bang Truong. *Prerequisite graphs in adaptive practice: what model-based offline evaluation can and cannot show about next-step decisions.* Manuscript submitted to Computers & Education. Release 38.0.0 is the version cited by the manuscript; see `kt/README.md`.
+> Hai Bang Truong. *Prerequisite graphs in adaptive practice: what model-based offline evaluation can and cannot show about next-step decisions.* Manuscript submitted to Computers & Education. Release 39.0.0 is the version cited by the manuscript; see `kt/README.md`.
 
 The study fixes a KC-level probe tracer, changes only the graph it receives and measures the graph against an empty-graph
 control that keeps every other parameter, a ladder of null graphs (uniform mixing, Erdős–Rényi, degree-preserving and

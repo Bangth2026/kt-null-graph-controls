@@ -13,7 +13,7 @@ import os, sys, json, shutil, numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import r20_sim as S
 DATA = S.DATA; OUT = f'{S.ROOT}/results_r22'; os.makedirs(OUT, exist_ok=True)
-MIX = {'sim_dbe_mix': ('sim_dbe', 1 / 3)}
+MIX = {'sim_dbe_mix': ('sim_dbe', 1 / 3), 'sim_junyi_mix': ('sim_junyi', 1 / 3)}   # sim_junyi_mix: release 39.0.0
 
 
 class MixLearners(S.Learners):

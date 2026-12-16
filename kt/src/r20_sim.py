@@ -72,6 +72,12 @@ def build_world(name, seed=20):
         names = [None] * K
         for k, n in df[['kc', 'kc_name']].drop_duplicates('kc').itertuples(index=False): names[k] = n
         G = np.load(f'{ROOT}/graphs_r19/assist09__g100.npz')['A'][:K, :K] > 0; S = G | G.T
+    elif name == 'sim_junyi':   # release 39.0.0: a world of Junyi's size on the published Junyi map (691 KCs)
+        from r14_controls import junyi_map
+        df = pd.read_parquet(f'{DATA}/junyi.parquet'); rank, K = rank_of(df)
+        names = [None] * K
+        for k, n in df[['kc', 'kc_name']].drop_duplicates('kc').itertuples(index=False): names[k] = n
+        G = junyi_map(names) > 0; S = G | G.T
     else:
         raise SystemExit(name)
     rank = np.where(np.isfinite(rank), rank, 2.0)
@@ -93,7 +99,10 @@ def build_world(name, seed=20):
 
 def load_world(name):
     z = np.load(f'{DATA}/{name}_world.npz'); W = {k: z[k] for k in z.files}; W['K'] = len(W['g'])
-    W['names'] = [p for p in pd.read_parquet(f'{DATA}/{name}.parquet').drop_duplicates('kc').sort_values('kc').kc_name]
+    src = 'junyi' if name.startswith('sim_junyi') else name           # release 39.0.0: not every Junyi KC is visited in the log
+    names = [None] * W['K']
+    for k, n in pd.read_parquet(f'{DATA}/{src}.parquet')[['kc', 'kc_name']].drop_duplicates('kc').itertuples(index=False): names[k] = n
+    W['names'] = names
     return W
 
 

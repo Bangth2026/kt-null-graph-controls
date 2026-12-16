@@ -17,3 +17,7 @@ kt/results_r31/dec_scores_*.npz
 kt/results_r32/gkt_scores_*.npz
 kt/results_r33/dec_scores/
 kt/src/third_party/
+kt/results_r39/dec_scores_s*/
+kt/runs_r39/simdec/sim_junyi_mix*
+kt/runs_r39/judge/sim_junyi_mix*
+kt/results_r39_simsub_sim_junyi_mix_s*.log
