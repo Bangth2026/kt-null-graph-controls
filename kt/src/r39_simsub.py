@@ -10,7 +10,9 @@ W = sys.argv[1]; SUB = int(sys.argv[2]); HERE = os.path.dirname(os.path.abspath(
 SRC = {'sim_dbe_mix': 'r30_simdec.py', 'sim_pfa_mix': 'r31_simdec.py', 'sim_junyi_mix': 'r30_simdec.py'}[W]
 s = open(os.path.join(HERE, SRC)).read()
 if W == 'sim_junyi_mix':   # the all-or-none world of Junyi's size (r20_sim.py sim_junyi, r22_sim.py sim_junyi_mix)
-    for a_, b_ in (("C = 'sim_dbe_mix'", "C = 'sim_junyi_mix'"), ("S.load_world('sim_dbe')", "S.load_world('sim_junyi')")):
+    for a_, b_ in (("C = 'sim_dbe_mix'", "C = 'sim_junyi_mix'"), ("S.load_world('sim_dbe')", "S.load_world('sim_junyi')"),
+                   # KCs never visited in the log have no name in the corpus; the corpus KC index is the world KC index
+                   ("perm = np.array([W['names'].index(nm) for nm in names])", "perm = np.array([W['names'].index(nm) if nm != '__none__' else k for k, nm in enumerate(names)])")):
         assert a_ in s, a_; s = s.replace(a_, b_)
 rep = [
     ("OUT = f'{ROOT}/results_r30'", "OUT = f'{ROOT}/results_r39'"), ("OUT = f'{ROOT}/results_r31'", "OUT = f'{ROOT}/results_r39'"),

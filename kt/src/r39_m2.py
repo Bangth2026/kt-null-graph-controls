@@ -8,13 +8,15 @@ the three seeds' predicted probabilities averaged.
 Reported on first attempts: test AUC of every input, untuned (lr 0.002, seed 0) and tuned (chosen lr, seed 0) and
 tuned-ensembled (chosen lr, mean of three seeds); ladder steps ER - empty, DP - ER, G - DP, G - empty in each setting,
 per unit and as mean over units with a t interval over the six units (corpus x subsample).
-Usage: python r39_m2.py select ; python r39_m2.py analyse   Output: results_r39/m2_tuning.json"""
+Usage: python r39_m2.py select|analyse [gkt]   (gkt: GKT on DBE-KT22, 50%, empty / rewired relations / relations)   Output: results_r39/m2_tuning.json"""
 import os, sys, json, numpy as np
 from scipy import stats
 from sklearn.metrics import roc_auc_score
-ROOT = os.environ.get('KT_ROOT', '/home/claude/kt'); RUNS = f'{ROOT}/runs_r39/m2'; OUT = f'{ROOT}/results_r39'
-DATA = ('assist09', 'algebra05', 'assist17'); SUBS = (0, 1); CONDS = ('empty', 'er_emb', 'dp_emb', 'support_emb'); LRS = (0.001, 0.002, 0.005, 0.01)
-tag = lambda d, s, c, lr, rep=0: f'{d}__f10__s{s}__{c}' + (f'__rep{rep}' if rep else '') + ('' if lr == 0.002 else f'__lr{lr:g}') + '__steps'
+ROOT = os.environ.get('KT_ROOT', '/home/claude/kt'); OUT = f'{ROOT}/results_r39'; LRS = (0.001, 0.002, 0.005, 0.01); SUBS = (0, 1)
+GKT = len(sys.argv) > 2 and sys.argv[2] == 'gkt'          # GKT on DBE-KT22 (50%), empty / relations / rewired relations
+if GKT: RUNS = f'{ROOT}/runs_r39/gkt_m2'; SUBS = (0,); DATA = ('dbe_kt22',); CONDS = ('gkt_empty', 'gkt_authdp', 'gkt_auth'); F = 50
+else: RUNS = f'{ROOT}/runs_r39/m2'; DATA = ('assist09', 'algebra05', 'assist17'); CONDS = ('empty', 'er_emb', 'dp_emb', 'support_emb'); F = 10
+tag = lambda d, s, c, lr, rep=0: f'{d}__f{F}__s{s}__{c}' + (f'__rep{rep}' if rep else '') + ('' if lr == 0.002 else f'__lr{lr:g}') + '__steps'
 
 
 def best_lr(d, s, c):
@@ -37,10 +39,10 @@ if sys.argv[1] == 'select':
         for s in SUBS:
             for c in CONDS:
                 lr, _ = best_lr(d, s, c); assert lr is not None, (d, s, c)
-                for rep in (1, 2): J.append(f'r13_controls.py --data {d} --frac 0.1 --sub {s} --cond {c} --rep {rep} --lr {lr} --out runs_r39/m2')
-    open(f'{ROOT}/jobs_r39_m2b.txt', 'w').write('\n'.join(J) + '\n'); print(len(J), 'jobs')
+                for rep in (1, 2): J.append(f'r32_gkt.py --data {d} --frac 0.5 --sub {s} --cond {c} --rep {rep} --lr {lr} --out runs_r39/gkt_m2' if GKT else f'r13_controls.py --data {d} --frac 0.1 --sub {s} --cond {c} --rep {rep} --lr {lr} --out runs_r39/m2')
+    open(f'{ROOT}/jobs_r39_' + ('g2b' if GKT else 'm2b') + '.txt', 'w').write('\n'.join(J) + '\n'); print(len(J), 'jobs')
 else:
-    units = {}; LAD = {'ER - empty': ('er_emb', 'empty'), 'DP - ER': ('dp_emb', 'er_emb'), 'G - DP (edge term)': ('support_emb', 'dp_emb'), 'G - empty (total)': ('support_emb', 'empty')}
+    units = {}; LAD = {'DP - empty': ('gkt_authdp', 'gkt_empty'), 'G - DP (edge term)': ('gkt_auth', 'gkt_authdp'), 'G - empty (total)': ('gkt_auth', 'gkt_empty')} if GKT else {'ER - empty': ('er_emb', 'empty'), 'DP - ER': ('dp_emb', 'er_emb'), 'G - DP (edge term)': ('support_emb', 'dp_emb'), 'G - empty (total)': ('support_emb', 'empty')}
     for d in DATA:
         for s in SUBS:
             U = {'lr': {}, 'valid': {}, 'auc': {'untuned': {}, 'tuned': {}, 'tuned_ensemble': {}}}
@@ -60,9 +62,9 @@ else:
             if len(x) < 2: continue
             m = x.mean(); h = stats.t.ppf(0.975, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x))
             summ[st][k] = dict(mean=float(m), lo=float(m - h), hi=float(m + h), n=len(x), positive=int((x > 0).sum()))
-        summ[st]['control_auc_mean'] = float(np.mean([u['auc'][st]['empty'] for u in units.values() if u['auc'][st]['empty'] is not None]))
-    gain = [u['auc']['tuned']['empty'] - u['auc']['untuned']['empty'] for u in units.values()]
+        summ[st]['control_auc_mean'] = float(np.mean([u['auc'][st][CONDS[0]] for u in units.values() if u['auc'][st]['empty'] is not None]))
+    gain = [u['auc']['tuned'][CONDS[0]] - u['auc']['untuned'][CONDS[0]] for u in units.values()]
     summ['tuning_gain_of_control'] = dict(mean=float(np.mean(gain)), min=float(np.min(gain)), max=float(np.max(gain)))
-    json.dump(dict(units=units, summary=summ), open(f'{OUT}/m2_tuning.json', 'w'), indent=1)
+    json.dump(dict(units=units, summary=summ), open(f'{OUT}/' + ('m2_tuning_gkt.json' if GKT else 'm2_tuning.json'), 'w'), indent=1)
     for st in summ: print(st, json.dumps(summ[st]))
     for k, u in units.items(): print(k, u['lr'])
