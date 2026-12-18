@@ -31,6 +31,9 @@ rep = [
     ("json.dump(out, open(f'{OUT}/simdec_pfa.json', 'w'), indent=1)", f"json.dump(out, open(f'{{OUT}}/simdec_{{C}}_s{SUB}.json', 'w'), indent=1)"),
     ("json.dump(out, open(f'{OUT}/simdec_gkt_{C}.json', 'w'), indent=1)", f"json.dump(out, open(f'{{OUT}}/simdec_{{C}}_s{SUB}.json', 'w'), indent=1)"),
 ]
+if os.environ.get('GSDUMP'):   # also write the per-learner loss sums of every policy (design analysis, r39_design.py)
+    _g = "GS = {k_: np.bincount(gi, weights=v, minlength=NG) for k_, v in Q.items()}"
+    rep.append((_g, _g + f"; np.savez_compressed(f'{{OUT}}/gs_{{C}}_s{SUB}_{{jn}}_{{rule}}.npz', cnt=cnt, **{{f'{{k[0][0]}}|{{k[0][1]}}|{{k[1]}}': v for k, v in GS.items()}})"))
 done = []
 for a, b in rep:
     if a in s: s = s.replace(a, b); done.append(a)
